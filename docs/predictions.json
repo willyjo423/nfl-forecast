@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T14:45:42.212179-05:00",
+  "generated_at": "2026-11-28T13:37:57.353424-05:00",
   "season": 2026,
   "week": 12,
   "games": [
@@ -280,17 +280,17 @@
       "away_team": "DEN",
       "neutral_site": false,
       "forecast": {
-        "home_points": 19,
+        "home_points": 20,
         "away_points": 23,
-        "margin": -3.6,
-        "total": 41.9,
-        "home_win_prob": 0.3577,
+        "margin": -3.4,
+        "total": 42.8,
+        "home_win_prob": 0.365,
         "sigma": 11.2,
-        "margin_p25": -11.2,
-        "margin_p75": 4.0,
+        "margin_p25": -10.9,
+        "margin_p75": 4.2,
         "total_sigma": 11.4,
-        "total_p25": 34.2,
-        "total_p75": 49.6
+        "total_p25": 35.1,
+        "total_p75": 50.5
       },
       "quarterbacks": {
         "home": "Mason Rudolph",
@@ -310,10 +310,10 @@
         "games_played": 10
       },
       "weather": {
-        "temp_f": 37.6,
-        "wind_mph": 10.3
+        "temp_f": null,
+        "wind_mph": null
       },
-      "weather_text": "38\u00b0F, breezy 10 mph",
+      "weather_text": "",
       "dfs": {
         "home_core": null,
         "away_core": null,
@@ -322,7 +322,7 @@
       },
       "market_margin": -4.5,
       "market_total": 36.5,
-      "vs_market": 0.9,
+      "vs_market": 1.1,
       "flags": [
         {
           "market": "Spread",
@@ -331,14 +331,6 @@
           "hit": 0.552,
           "n": 163,
           "gap": "0\u20132 pts"
-        },
-        {
-          "market": "Total",
-          "take": "Under 36.5",
-          "why": "market",
-          "hit": 0.545,
-          "n": 99,
-          "gap": "3\u20136 pts"
         }
       ]
     },
@@ -352,16 +344,16 @@
       "neutral_site": false,
       "forecast": {
         "home_points": 28,
-        "away_points": 20,
-        "margin": 7.5,
-        "total": 47.6,
-        "home_win_prob": 0.7119,
+        "away_points": 21,
+        "margin": 7.6,
+        "total": 48.6,
+        "home_win_prob": 0.7128,
         "sigma": 11.2,
         "margin_p25": -0.0,
         "margin_p75": 15.1,
         "total_sigma": 11.4,
-        "total_p25": 39.9,
-        "total_p75": 55.3
+        "total_p25": 40.9,
+        "total_p75": 56.2
       },
       "quarterbacks": {
         "home": "Joe Burrow",
@@ -381,27 +373,27 @@
         "games_played": 10
       },
       "weather": {
-        "temp_f": 43.3,
-        "wind_mph": 8.6
+        "temp_f": 38.3,
+        "wind_mph": 2.2
       },
-      "weather_text": "43\u00b0F",
+      "weather_text": "38\u00b0F",
       "dfs": {
         "home_core": null,
         "away_core": null,
         "home_change": null,
         "away_change": null
       },
-      "market_margin": 10.0,
+      "market_margin": 9.5,
       "market_total": 48.5,
-      "vs_market": -2.5,
+      "vs_market": -1.9,
       "flags": [
         {
           "market": "Spread",
-          "take": "CIN -10",
-          "why": "market",
-          "hit": 0.547,
-          "n": 150,
-          "gap": "2\u20134 pts"
+          "take": "NO +9.5",
+          "why": "model",
+          "hit": 0.552,
+          "n": 163,
+          "gap": "0\u20132 pts"
         }
       ]
     },
@@ -517,13 +509,13 @@
         "home_change": null,
         "away_change": null
       },
-      "market_margin": -6.0,
+      "market_margin": -5.5,
       "market_total": 41.5,
-      "vs_market": 3.2,
+      "vs_market": 2.7,
       "flags": [
         {
           "market": "Spread",
-          "take": "NYG -6",
+          "take": "NYG -5.5",
           "why": "market",
           "hit": 0.547,
           "n": 150,
@@ -542,12 +534,12 @@
       "forecast": {
         "home_points": 32,
         "away_points": 18,
-        "margin": 13.8,
+        "margin": 13.9,
         "total": 49.5,
-        "home_win_prob": 0.8505,
+        "home_win_prob": 0.8523,
         "sigma": 11.2,
-        "margin_p25": 6.2,
-        "margin_p75": 21.3,
+        "margin_p25": 6.3,
+        "margin_p75": 21.4,
         "total_sigma": 11.4,
         "total_p25": 41.8,
         "total_p75": 57.2
@@ -570,10 +562,10 @@
         "games_played": 10
       },
       "weather": {
-        "temp_f": 58.9,
-        "wind_mph": 3.0
+        "temp_f": 56.1,
+        "wind_mph": 4.5
       },
-      "weather_text": "59\u00b0F",
+      "weather_text": "56\u00b0F",
       "dfs": {
         "home_core": null,
         "away_core": null,
@@ -582,7 +574,7 @@
       },
       "market_margin": 14.0,
       "market_total": 48.5,
-      "vs_market": -0.2,
+      "vs_market": -0.1,
       "flags": [
         {
           "market": "Spread",
@@ -603,17 +595,17 @@
       "away_team": "NYJ",
       "neutral_site": false,
       "forecast": {
-        "home_points": 20,
+        "home_points": 21,
         "away_points": 22,
         "margin": -1.5,
-        "total": 42.1,
+        "total": 42.6,
         "home_win_prob": 0.426,
         "sigma": 11.2,
         "margin_p25": -9.0,
         "margin_p75": 6.1,
         "total_sigma": 11.4,
-        "total_p25": 34.4,
-        "total_p75": 49.8
+        "total_p25": 35.0,
+        "total_p75": 50.3
       },
       "quarterbacks": {
         "home": "Kyle McCord",
@@ -633,10 +625,10 @@
         "games_played": 10
       },
       "weather": {
-        "temp_f": 73.6,
-        "wind_mph": 7.1
+        "temp_f": 62.7,
+        "wind_mph": 4.5
       },
-      "weather_text": "74\u00b0F",
+      "weather_text": "63\u00b0F",
       "dfs": {
         "home_core": null,
         "away_core": null,
@@ -654,6 +646,14 @@
           "hit": 0.562,
           "n": 64,
           "gap": "4\u20136 pts"
+        },
+        {
+          "market": "Total",
+          "take": "Under 39.5",
+          "why": "market",
+          "hit": 0.545,
+          "n": 99,
+          "gap": "3\u20136 pts"
         }
       ]
     },
@@ -729,26 +729,26 @@
       "away_team": "NE",
       "neutral_site": false,
       "forecast": {
-        "home_points": 18,
+        "home_points": 17,
         "away_points": 25,
-        "margin": -7.3,
-        "total": 42.6,
-        "home_win_prob": 0.253,
+        "margin": -7.6,
+        "total": 42.1,
+        "home_win_prob": 0.2454,
         "sigma": 11.2,
-        "margin_p25": -14.9,
-        "margin_p75": 0.2,
+        "margin_p25": -15.2,
+        "margin_p75": -0.1,
         "total_sigma": 11.4,
-        "total_p25": 34.9,
-        "total_p75": 50.3
+        "total_p25": 34.4,
+        "total_p75": 49.8
       },
       "quarterbacks": {
-        "home": "Justin Herbert",
+        "home": "DJ Uiagalelei",
         "away": "Drake Maye",
-        "home_new": 0.0,
+        "home_new": 1.0,
         "away_new": 0.0,
-        "home_first": 0.0,
+        "home_first": 1.0,
         "away_first": 0.0,
-        "home_starts": 108.0,
+        "home_starts": 0.0,
         "away_starts": 42.0
       },
       "context": {
@@ -769,13 +769,13 @@
         "home_change": null,
         "away_change": null
       },
-      "market_margin": -2.5,
+      "market_margin": -3.0,
       "market_total": 35.5,
-      "vs_market": -4.8,
+      "vs_market": -4.6,
       "flags": [
         {
           "market": "Spread",
-          "take": "NE -2.5",
+          "take": "NE -3",
           "why": "model",
           "hit": 0.562,
           "n": 64,
@@ -863,26 +863,26 @@
       "away_team": "SEA",
       "neutral_site": false,
       "forecast": {
-        "home_points": 26,
-        "away_points": 23,
-        "margin": 2.9,
-        "total": 48.6,
-        "home_win_prob": 0.5708,
+        "home_points": 23,
+        "away_points": 22,
+        "margin": 1.0,
+        "total": 45.4,
+        "home_win_prob": 0.5074,
         "sigma": 11.2,
-        "margin_p25": -4.7,
-        "margin_p75": 10.5,
+        "margin_p25": -6.6,
+        "margin_p75": 8.6,
         "total_sigma": 11.4,
-        "total_p25": 40.9,
-        "total_p75": 56.2
+        "total_p25": 37.7,
+        "total_p75": 53.0
       },
       "quarterbacks": {
-        "home": "Brock Purdy",
+        "home": "Mac Jones",
         "away": "Sam Darnold",
-        "home_new": 0.0,
+        "home_new": 1.0,
         "away_new": 0.0,
         "home_first": 0.0,
         "away_first": 0.0,
-        "home_starts": 63.0,
+        "home_starts": 58.0,
         "away_starts": 99.0
       },
       "context": {
@@ -893,35 +893,27 @@
         "games_played": 10
       },
       "weather": {
-        "temp_f": 59.2,
-        "wind_mph": 6.5
+        "temp_f": 55.4,
+        "wind_mph": 9.3
       },
-      "weather_text": "59\u00b0F",
+      "weather_text": "55\u00b0F",
       "dfs": {
         "home_core": null,
         "away_core": null,
         "home_change": null,
         "away_change": null
       },
-      "market_margin": 3.0,
-      "market_total": 43.5,
-      "vs_market": -0.1,
+      "market_margin": -1.5,
+      "market_total": 42.5,
+      "vs_market": 2.5,
       "flags": [
         {
           "market": "Spread",
-          "take": "SEA +3",
-          "why": "model",
-          "hit": 0.552,
-          "n": 163,
-          "gap": "0\u20132 pts"
-        },
-        {
-          "market": "Total",
-          "take": "Under 43.5",
+          "take": "SEA -1.5",
           "why": "market",
-          "hit": 0.545,
-          "n": 99,
-          "gap": "3\u20136 pts"
+          "hit": 0.547,
+          "n": 150,
+          "gap": "2\u20134 pts"
         }
       ]
     },
@@ -937,14 +929,14 @@
         "home_points": 21,
         "away_points": 22,
         "margin": -0.8,
-        "total": 42.8,
+        "total": 42.4,
         "home_win_prob": 0.4487,
         "sigma": 11.2,
         "margin_p25": -8.3,
         "margin_p75": 6.8,
         "total_sigma": 11.4,
-        "total_p25": 35.1,
-        "total_p75": 50.5
+        "total_p25": 34.7,
+        "total_p75": 50.1
       },
       "quarterbacks": {
         "home": "Deshaun Watson",
@@ -964,10 +956,10 @@
         "games_played": 10
       },
       "weather": {
-        "temp_f": 48.0,
-        "wind_mph": 8.4
+        "temp_f": 45.9,
+        "wind_mph": 9.9
       },
-      "weather_text": "48\u00b0F",
+      "weather_text": "46\u00b0F",
       "dfs": {
         "home_core": null,
         "away_core": null,
@@ -975,7 +967,7 @@
         "away_change": null
       },
       "market_margin": 4.5,
-      "market_total": 39.5,
+      "market_total": 38.5,
       "vs_market": -5.3,
       "flags": [
         {
@@ -988,7 +980,7 @@
         },
         {
           "market": "Total",
-          "take": "Under 39.5",
+          "take": "Under 38.5",
           "why": "market",
           "hit": 0.545,
           "n": 99,
@@ -1005,7 +997,7 @@
       "away_team": "CAR",
       "neutral_site": false,
       "forecast": {
-        "home_points": 25,
+        "home_points": 24,
         "away_points": 22,
         "margin": 2.1,
         "total": 46.9,
@@ -1014,7 +1006,7 @@
         "margin_p25": -5.5,
         "margin_p75": 9.7,
         "total_sigma": 11.4,
-        "total_p25": 39.3,
+        "total_p25": 39.2,
         "total_p75": 54.6
       },
       "quarterbacks": {
@@ -1035,10 +1027,10 @@
         "games_played": 10
       },
       "weather": {
-        "temp_f": 72.0,
-        "wind_mph": 4.0
+        "temp_f": 69.6,
+        "wind_mph": 6.5
       },
-      "weather_text": "72\u00b0F",
+      "weather_text": "70\u00b0F",
       "dfs": {
         "home_core": null,
         "away_core": null,
