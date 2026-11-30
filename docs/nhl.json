@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated_at": "2026-11-29T21:14:52.570855-05:00",
+ "generated_at": "2026-11-29T23:09:11.820984-05:00",
  "games": [
   {
    "game_id": "2026020430",
@@ -106,10 +106,10 @@
     }
    ],
    "skaters": {
-    "home_avail": 107.1,
-    "away_avail": 138.0,
-    "home_change": 6.5,
-    "away_change": 8.9,
+    "home_avail": 106.8,
+    "away_avail": 137.7,
+    "home_change": 6.1,
+    "away_change": 8.6,
     "home_out": [],
     "away_out": [
      "Nikolaj Ehlers"
@@ -141,7 +141,7 @@
     "away_points": 3.1,
     "margin": 0.0,
     "total": 6.3,
-    "home_win_prob": 0.5023,
+    "home_win_prob": 0.5024,
     "margin_p25": -1.7,
     "margin_p75": 1.7,
     "total_p25": 4.8,
@@ -161,10 +161,10 @@
    },
    "flags": [],
    "skaters": {
-    "home_avail": 132.5,
-    "away_avail": 124.3,
-    "home_change": 16.9,
-    "away_change": 17.2,
+    "home_avail": 132.7,
+    "away_avail": 124.4,
+    "home_change": 17.1,
+    "away_change": 17.3,
     "home_out": [],
     "away_out": []
    },
@@ -194,7 +194,7 @@
     "away_points": 3.1,
     "margin": 0.2,
     "total": 6.4,
-    "home_win_prob": 0.5257,
+    "home_win_prob": 0.5254,
     "margin_p25": -1.5,
     "margin_p75": 1.9,
     "total_p25": 4.9,
@@ -215,9 +215,9 @@
    "flags": [],
    "skaters": {
     "home_avail": 129.4,
-    "away_avail": 127.5,
+    "away_avail": 127.7,
     "home_change": 19.3,
-    "away_change": 14.2,
+    "away_change": 14.4,
     "home_out": [],
     "away_out": []
    },
@@ -247,7 +247,7 @@
     "away_points": 2.6,
     "margin": 1.1,
     "total": 6.4,
-    "home_win_prob": 0.6891,
+    "home_win_prob": 0.6887,
     "margin_p25": -0.5,
     "margin_p75": 2.8,
     "total_p25": 4.9,
@@ -267,9 +267,9 @@
    },
    "flags": [],
    "skaters": {
-    "home_avail": 157.4,
+    "home_avail": 157.0,
     "away_avail": 98.0,
-    "home_change": 48.1,
+    "home_change": 47.7,
     "away_change": 1.7,
     "home_out": [],
     "away_out": []
@@ -300,7 +300,7 @@
     "away_points": 3.3,
     "margin": -0.0,
     "total": 6.5,
-    "home_win_prob": 0.4904,
+    "home_win_prob": 0.491,
     "margin_p25": -1.7,
     "margin_p75": 1.7,
     "total_p25": 5.0,
@@ -320,10 +320,10 @@
    },
    "flags": [],
    "skaters": {
-    "home_avail": 126.5,
-    "away_avail": 113.2,
-    "home_change": 11.2,
-    "away_change": 7.8,
+    "home_avail": 126.8,
+    "away_avail": 113.1,
+    "home_change": 11.5,
+    "away_change": 7.6,
     "home_out": [],
     "away_out": []
    },
