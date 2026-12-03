@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated_at": "2026-12-03T15:45:19.455966-05:00",
+ "generated_at": "2026-12-03T17:04:55.299242-05:00",
  "games": [
   {
    "game_id": "401910086",
@@ -11,13 +11,13 @@
    "forecast": {
     "home_points": 122.0,
     "away_points": 113.0,
-    "margin": 9.2,
-    "total": 234.3,
-    "home_win_prob": 0.7705,
-    "margin_p25": 0.0,
-    "margin_p75": 18.4,
-    "total_p25": 221.7,
-    "total_p75": 246.8
+    "margin": 9.5,
+    "total": 234.5,
+    "home_win_prob": 0.7756,
+    "margin_p25": 0.3,
+    "margin_p75": 18.7,
+    "total_p25": 222.0,
+    "total_p75": 247.1
    },
    "rest": {
     "home": 2.0,
@@ -30,10 +30,10 @@
    },
    "flags": [],
    "dfs": {
-    "home_avail": 224.8,
-    "away_avail": 205.5,
-    "home_change": 6.1,
-    "away_change": -4.6,
+    "home_avail": 230.1,
+    "away_avail": 206.0,
+    "home_change": 10.4,
+    "away_change": -4.2,
     "home_out": [],
     "away_out": []
    }
@@ -48,8 +48,8 @@
     "home_points": 119.0,
     "away_points": 120.0,
     "margin": -0.4,
-    "total": 239.2,
-    "home_win_prob": 0.485,
+    "total": 239.3,
+    "home_win_prob": 0.4854,
     "margin_p25": -9.6,
     "margin_p75": 8.8,
     "total_p25": 226.7,
@@ -61,7 +61,7 @@
    },
    "market": {
     "margin": -4.5,
-    "total": 236.5,
+    "total": 235.5,
     "moneyline": null
    },
    "flags": [
@@ -75,10 +75,10 @@
     }
    ],
    "dfs": {
-    "home_avail": 200.4,
-    "away_avail": 198.3,
-    "home_change": 2.0,
-    "away_change": -4.4,
+    "home_avail": 201.0,
+    "away_avail": 199.2,
+    "home_change": 2.4,
+    "away_change": -3.6,
     "home_out": [
      "Norman Powell",
      "Caleb Wilson"
@@ -95,15 +95,15 @@
    "home": "POR",
    "away": "UTA",
    "forecast": {
-    "home_points": 117.0,
-    "away_points": 106.0,
+    "home_points": 118.0,
+    "away_points": 107.0,
     "margin": 11.0,
-    "total": 223.9,
-    "home_win_prob": 0.8093,
+    "total": 224.1,
+    "home_win_prob": 0.8082,
     "margin_p25": 1.8,
     "margin_p75": 20.2,
-    "total_p25": 211.4,
-    "total_p75": 236.5
+    "total_p25": 211.5,
+    "total_p75": 236.6
    },
    "rest": {
     "home": 2.0,
@@ -116,10 +116,10 @@
    },
    "flags": [],
    "dfs": {
-    "home_avail": 222.9,
-    "away_avail": 200.8,
-    "home_change": 2.3,
-    "away_change": -4.1,
+    "home_avail": 224.3,
+    "away_avail": 201.9,
+    "home_change": 3.7,
+    "away_change": -3.2,
     "home_out": [
      "Damian Lillard"
     ],
@@ -196,8 +196,8 @@
     "away": 2.0
    },
    "market": {
-    "margin": -8.5,
-    "total": 222.5,
+    "margin": null,
+    "total": null,
     "moneyline": null
    },
    "flags": [],
@@ -213,10 +213,10 @@
  ],
  "model_metrics": {
   "n_games": 9669,
-  "margin_mae": 10.882894874673163,
-  "total_mae": 14.864161899004761,
+  "margin_mae": 10.88288809380906,
+  "total_mae": 14.864160337622922,
   "win_accuracy": 0.6552901023890785,
-  "win_brier": 0.21547141267898776,
+  "win_brier": 0.21547106307734076,
   "seasons": [
    2018,
    2019,
@@ -526,8 +526,8 @@
     "away_b2b": 0.321,
     "dfs_avail_sum": 0.027,
     "dfs_change_sum": 0.022,
-    "dfs_avail_sum_na": 5.361,
-    "dfs_change_sum_na": 5.361
+    "dfs_avail_sum_na": 5.356,
+    "dfs_change_sum_na": 5.356
    }
   }
  }
