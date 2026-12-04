@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated_at": "2026-12-04T06:31:27.089796-05:00",
+ "generated_at": "2026-12-04T17:32:54.706973-05:00",
  "games": [
   {
    "game_id": "2026020460",
@@ -9,15 +9,15 @@
    "home": "NYI",
    "away": "SJS",
    "forecast": {
-    "home_points": 3.5,
-    "away_points": 2.6,
-    "margin": 0.9,
-    "total": 6.1,
-    "home_win_prob": 0.6497,
-    "margin_p25": -0.8,
-    "margin_p75": 2.6,
-    "total_p25": 4.6,
-    "total_p75": 7.7
+    "home_points": 3.7,
+    "away_points": 2.7,
+    "margin": 1.0,
+    "total": 6.3,
+    "home_win_prob": 0.6609,
+    "margin_p25": -0.7,
+    "margin_p75": 2.7,
+    "total_p25": 4.8,
+    "total_p75": 7.9
    },
    "rest": {
     "home": 1.0,
@@ -30,25 +30,25 @@
    },
    "flags": [],
    "skaters": {
-    "home_avail": null,
-    "away_avail": null,
-    "home_change": null,
-    "away_change": null,
+    "home_avail": 116.6,
+    "away_avail": 106.3,
+    "home_change": -5.8,
+    "away_change": -7.7,
     "home_out": [],
     "away_out": []
    },
    "goalies": {
     "home": {
-     "name": "Ilya Sorokin",
-     "start_prob": null,
-     "status": "regular starter",
-     "quality": 0.23
+     "name": "Semyon Varlamov",
+     "start_prob": 1.0,
+     "status": "Confirmed",
+     "quality": 0.14
     },
     "away": {
      "name": "Alex Nedeljkovic",
-     "start_prob": null,
-     "status": "regular starter",
-     "quality": -0.08
+     "start_prob": 0.6,
+     "status": "Unconfirmed",
+     "quality": -0.11
     }
    }
   },
@@ -59,15 +59,15 @@
    "home": "STL",
    "away": "CHI",
    "forecast": {
-    "home_points": 3.5,
+    "home_points": 3.7,
     "away_points": 2.6,
-    "margin": 0.9,
-    "total": 6.2,
-    "home_win_prob": 0.6546,
-    "margin_p25": -0.8,
-    "margin_p75": 2.6,
-    "total_p25": 4.6,
-    "total_p75": 7.7
+    "margin": 1.1,
+    "total": 6.4,
+    "home_win_prob": 0.6774,
+    "margin_p25": -0.6,
+    "margin_p75": 2.8,
+    "total_p25": 4.8,
+    "total_p75": 7.9
    },
    "rest": {
     "home": 2.0,
@@ -80,25 +80,25 @@
    },
    "flags": [],
    "skaters": {
-    "home_avail": null,
-    "away_avail": null,
-    "home_change": null,
-    "away_change": null,
+    "home_avail": 127.8,
+    "away_avail": 95.2,
+    "home_change": 9.7,
+    "away_change": -11.7,
     "home_out": [],
     "away_out": []
    },
    "goalies": {
     "home": {
      "name": "Joel Hofer",
-     "start_prob": null,
-     "status": "regular starter",
-     "quality": 0.23
+     "start_prob": 0.6,
+     "status": "Unconfirmed",
+     "quality": 0.09
     },
     "away": {
-     "name": "Spencer Knight",
-     "start_prob": null,
-     "status": "regular starter",
-     "quality": 0.04
+     "name": "Drew Commesso",
+     "start_prob": 0.85,
+     "status": "Likely",
+     "quality": 0.01
     }
    }
   },
@@ -109,64 +109,14 @@
    "home": "VAN",
    "away": "BUF",
    "forecast": {
-    "home_points": 3.0,
-    "away_points": 3.5,
-    "margin": -0.6,
-    "total": 6.5,
-    "home_win_prob": 0.3981,
-    "margin_p25": -2.2,
-    "margin_p75": 1.1,
-    "total_p25": 4.9,
-    "total_p75": 8.0
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 1.0
-   },
-   "market": {
-    "margin": null,
-    "total": null,
-    "moneyline": null
-   },
-   "flags": [],
-   "skaters": {
-    "home_avail": null,
-    "away_avail": null,
-    "home_change": null,
-    "away_change": null,
-    "home_out": [],
-    "away_out": []
-   },
-   "goalies": {
-    "home": {
-     "name": "Leevi Merilainen",
-     "start_prob": null,
-     "status": "regular starter",
-     "quality": -0.14
-    },
-    "away": {
-     "name": "Ukko-Pekka Luukkonen",
-     "start_prob": null,
-     "status": "regular starter",
-     "quality": -0.03
-    }
-   }
-  },
-  {
-   "game_id": "2026020463",
-   "date": "2026-12-04",
-   "when": "Fri 10:00 PM ET",
-   "home": "ANA",
-   "away": "SEA",
-   "forecast": {
-    "home_points": 3.5,
-    "away_points": 3.2,
-    "margin": 0.3,
-    "total": 6.7,
-    "home_win_prob": 0.5419,
-    "margin_p25": -1.4,
-    "margin_p75": 2.0,
-    "total_p25": 5.2,
+    "home_points": 2.9,
+    "away_points": 3.7,
+    "margin": -0.8,
+    "total": 6.6,
+    "home_win_prob": 0.3586,
+    "margin_p25": -2.5,
+    "margin_p75": 0.9,
+    "total_p25": 5.1,
     "total_p75": 8.2
    },
    "rest": {
@@ -180,24 +130,74 @@
    },
    "flags": [],
    "skaters": {
-    "home_avail": null,
-    "away_avail": null,
-    "home_change": null,
-    "away_change": null,
+    "home_avail": 88.0,
+    "away_avail": 117.4,
+    "home_change": -8.2,
+    "away_change": -3.4,
+    "home_out": [],
+    "away_out": []
+   },
+   "goalies": {
+    "home": {
+     "name": "Kevin Lankinen",
+     "start_prob": 0.6,
+     "status": "Unconfirmed",
+     "quality": -0.19
+    },
+    "away": {
+     "name": "Ukko-Pekka Luukkonen",
+     "start_prob": 0.6,
+     "status": "Unconfirmed",
+     "quality": -0.01
+    }
+   }
+  },
+  {
+   "game_id": "2026020463",
+   "date": "2026-12-04",
+   "when": "Fri 10:00 PM ET",
+   "home": "ANA",
+   "away": "SEA",
+   "forecast": {
+    "home_points": 3.6,
+    "away_points": 3.2,
+    "margin": 0.4,
+    "total": 6.8,
+    "home_win_prob": 0.5636,
+    "margin_p25": -1.3,
+    "margin_p75": 2.1,
+    "total_p25": 5.3,
+    "total_p75": 8.4
+   },
+   "rest": {
+    "home": 3.0,
+    "away": 1.0
+   },
+   "market": {
+    "margin": null,
+    "total": null,
+    "moneyline": null
+   },
+   "flags": [],
+   "skaters": {
+    "home_avail": 111.1,
+    "away_avail": 95.9,
+    "home_change": -9.5,
+    "away_change": -14.7,
     "home_out": [],
     "away_out": []
    },
    "goalies": {
     "home": {
      "name": "Lukas Dostal",
-     "start_prob": null,
-     "status": "regular starter",
-     "quality": -0.18
+     "start_prob": 0.6,
+     "status": "Unconfirmed",
+     "quality": -0.14
     },
     "away": {
      "name": "Joey Daccord",
-     "start_prob": null,
-     "status": "regular starter",
+     "start_prob": 1.0,
+     "status": "Unconfirmed",
      "quality": 0.02
     }
    }
@@ -213,7 +213,7 @@
     "away_points": 2.7,
     "margin": 0.6,
     "total": 5.9,
-    "home_win_prob": 0.598,
+    "home_win_prob": 0.5978,
     "margin_p25": -1.1,
     "margin_p75": 2.3,
     "total_p25": 4.4,
@@ -263,7 +263,7 @@
     "away_points": 3.0,
     "margin": -0.1,
     "total": 5.9,
-    "home_win_prob": 0.4713,
+    "home_win_prob": 0.4715,
     "margin_p25": -1.8,
     "margin_p75": 1.6,
     "total_p25": 4.4,
@@ -363,7 +363,7 @@
     "away_points": 3.7,
     "margin": -0.9,
     "total": 6.5,
-    "home_win_prob": 0.3444,
+    "home_win_prob": 0.3451,
     "margin_p25": -2.6,
     "margin_p75": 0.8,
     "total_p25": 4.9,
@@ -413,7 +413,7 @@
     "away_points": 3.3,
     "margin": -0.4,
     "total": 6.2,
-    "home_win_prob": 0.4191,
+    "home_win_prob": 0.4196,
     "margin_p25": -2.1,
     "margin_p75": 1.3,
     "total_p25": 4.6,
@@ -463,11 +463,11 @@
     "away_points": 3.0,
     "margin": -0.1,
     "total": 6.0,
-    "home_win_prob": 0.4828,
+    "home_win_prob": 0.4831,
     "margin_p25": -1.8,
     "margin_p75": 1.6,
     "total_p25": 4.5,
-    "total_p75": 7.6
+    "total_p75": 7.5
    },
    "rest": {
     "home": 2.0,
@@ -513,7 +513,7 @@
     "away_points": 3.5,
     "margin": -0.8,
     "total": 6.3,
-    "home_win_prob": 0.3622,
+    "home_win_prob": 0.3628,
     "margin_p25": -2.5,
     "margin_p75": 0.9,
     "total_p25": 4.7,
@@ -613,7 +613,7 @@
     "away_points": 3.1,
     "margin": 0.3,
     "total": 6.4,
-    "home_win_prob": 0.5437,
+    "home_win_prob": 0.5438,
     "margin_p25": -1.4,
     "margin_p75": 2.0,
     "total_p25": 4.9,
@@ -663,7 +663,7 @@
     "away_points": 2.5,
     "margin": 1.0,
     "total": 6.0,
-    "home_win_prob": 0.6658,
+    "home_win_prob": 0.6655,
     "margin_p25": -0.7,
     "margin_p75": 2.7,
     "total_p25": 4.5,
@@ -762,8 +762,8 @@
     "home_points": 2.4,
     "away_points": 3.8,
     "margin": -1.4,
-    "total": 6.2,
-    "home_win_prob": 0.2638,
+    "total": 6.3,
+    "home_win_prob": 0.2643,
     "margin_p25": -3.1,
     "margin_p75": 0.3,
     "total_p25": 4.7,
@@ -780,19 +780,19 @@
    },
    "flags": [],
    "skaters": {
-    "home_avail": null,
+    "home_avail": 88.0,
     "away_avail": null,
-    "home_change": null,
+    "home_change": -8.7,
     "away_change": null,
     "home_out": [],
     "away_out": []
    },
    "goalies": {
     "home": {
-     "name": "Leevi Merilainen",
-     "start_prob": null,
-     "status": "regular starter",
-     "quality": -0.14
+     "name": "Kevin Lankinen",
+     "start_prob": 0.6,
+     "status": "Unconfirmed",
+     "quality": -0.19
     },
     "away": {
      "name": "Jake Oettinger",
@@ -805,10 +805,10 @@
  ],
  "model_metrics": {
   "n_games": 10075,
-  "margin_mae": 2.1434061942143496,
-  "total_mae": 1.8393836051957975,
-  "win_accuracy": 0.5729032258064516,
-  "win_brier": 0.24049175146518528,
+  "margin_mae": 2.143471580465384,
+  "total_mae": 1.8393804877600286,
+  "win_accuracy": 0.5731017369727047,
+  "win_brier": 0.24050488699579978,
   "seasons": [
    2018,
    2019,
@@ -830,19 +830,47 @@
      "gap": "0\u20134 % win-prob",
      "lo": 0,
      "hi": 4,
-     "n": 30,
-     "won": 15,
-     "lost": 15,
-     "pct": 0.5
+     "n": 34,
+     "won": 20,
+     "lost": 14,
+     "pct": 0.588
     },
     {
      "gap": "4+ % win-prob",
      "lo": 4,
      "hi": 99,
-     "n": 22,
+     "n": 18,
+     "won": 9,
+     "lost": 9,
+     "pct": 0.5
+    },
+    {
+     "gap": "all games",
+     "n": 52,
+     "won": 29,
+     "lost": 23,
+     "pct": 0.558
+    }
+   ],
+   "moneyline_units": 1.03,
+   "total": [
+    {
+     "gap": "0\u20130.4 goals",
+     "lo": 0,
+     "hi": 0.4,
+     "n": 33,
+     "won": 15,
+     "lost": 18,
+     "pct": 0.455
+    },
+    {
+     "gap": "0.4+ goals",
+     "lo": 0.4,
+     "hi": 99,
+     "n": 19,
      "won": 12,
-     "lost": 10,
-     "pct": 0.545
+     "lost": 7,
+     "pct": 0.632
     },
     {
      "gap": "all games",
@@ -850,34 +878,6 @@
      "won": 27,
      "lost": 25,
      "pct": 0.519
-    }
-   ],
-   "moneyline_units": -0.13,
-   "total": [
-    {
-     "gap": "0\u20130.4 goals",
-     "lo": 0,
-     "hi": 0.4,
-     "n": 32,
-     "won": 14,
-     "lost": 18,
-     "pct": 0.438
-    },
-    {
-     "gap": "0.4+ goals",
-     "lo": 0.4,
-     "hi": 99,
-     "n": 20,
-     "won": 12,
-     "lost": 8,
-     "pct": 0.6
-    },
-    {
-     "gap": "all games",
-     "n": 52,
-     "won": 26,
-     "lost": 26,
-     "pct": 0.5
     }
    ]
   },
@@ -892,21 +892,21 @@
      "lo": 0,
      "hi": 0.4,
      "gap": "0\u20130.4 goals",
-     "n": 32,
-     "model_pct": 0.438,
+     "n": 33,
+     "model_pct": 0.455,
      "flag": null,
      "early": true,
-     "hit": 0.562
+     "hit": 0.545
     },
     {
      "lo": 0.4,
      "hi": 99,
      "gap": "0.4+ goals",
-     "n": 20,
-     "model_pct": 0.6,
+     "n": 19,
+     "model_pct": 0.632,
      "flag": "model",
      "early": true,
-     "hit": 0.6
+     "hit": 0.632
     }
    ],
    "moneyline": [
@@ -914,35 +914,35 @@
      "lo": 0,
      "hi": 4,
      "gap": "0\u20134 % win-prob",
-     "n": 30,
-     "model_pct": 0.5,
+     "n": 34,
+     "model_pct": 0.588,
      "flag": null,
      "early": true,
-     "hit": null
+     "hit": 0.588
     },
     {
      "lo": 4,
      "hi": 99,
      "gap": "4+ % win-prob",
-     "n": 22,
-     "model_pct": 0.545,
-     "flag": "model",
+     "n": 18,
+     "model_pct": 0.5,
+     "flag": null,
      "early": true,
-     "hit": 0.545
+     "hit": null
     }
    ]
   },
   "coefficients": {
    "margin": {
-    "rate_margin": 1.072,
-    "home_b2b": -0.248,
+    "rate_margin": 1.071,
+    "home_b2b": -0.247,
     "away_b2b": 0.212,
-    "rest_diff": 0.045,
-    "goalie_q_diff": 0.628,
-    "home_backup": 0.052,
-    "away_backup": -0.044,
-    "sk_avail_diff": 0.006,
-    "sk_change_diff": 0.002,
+    "rest_diff": 0.044,
+    "goalie_q_diff": 0.623,
+    "home_backup": 0.049,
+    "away_backup": -0.046,
+    "sk_avail_diff": 0.007,
+    "sk_change_diff": 0.003,
     "sk_avail_diff_na": 0.009,
     "sk_change_diff_na": 0.009
    },
@@ -950,11 +950,11 @@
     "rate_total": 0.722,
     "home_b2b": -0.024,
     "away_b2b": -0.078,
-    "goalie_q_sum": -0.378,
+    "goalie_q_sum": -0.382,
     "sk_avail_sum": 0.002,
-    "sk_change_sum": -0.002,
-    "sk_avail_sum_na": 0.142,
-    "sk_change_sum_na": 0.142
+    "sk_change_sum": -0.001,
+    "sk_avail_sum_na": 0.123,
+    "sk_change_sum_na": 0.123
    }
   }
  }
