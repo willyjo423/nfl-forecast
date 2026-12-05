@@ -1,9 +1,9 @@
 {
  "n_games": 10075,
- "margin_mae": 2.143471580465384,
- "total_mae": 1.8393804877600286,
- "win_accuracy": 0.5731017369727047,
- "win_brier": 0.24050488699579978,
+ "margin_mae": 2.1434198182867337,
+ "total_mae": 1.839409601738081,
+ "win_accuracy": 0.5728039702233251,
+ "win_brier": 0.24050002425557815,
  "seasons": [
   2018,
   2019,
@@ -130,26 +130,26 @@
  "coefficients": {
   "margin": {
    "rate_margin": 1.071,
-   "home_b2b": -0.247,
+   "home_b2b": -0.248,
    "away_b2b": 0.212,
    "rest_diff": 0.044,
-   "goalie_q_diff": 0.623,
-   "home_backup": 0.049,
-   "away_backup": -0.046,
+   "goalie_q_diff": 0.627,
+   "home_backup": 0.052,
+   "away_backup": -0.045,
    "sk_avail_diff": 0.007,
    "sk_change_diff": 0.003,
-   "sk_avail_diff_na": 0.009,
-   "sk_change_diff_na": 0.009
+   "sk_avail_diff_na": 0.01,
+   "sk_change_diff_na": 0.01
   },
   "total": {
    "rate_total": 0.722,
    "home_b2b": -0.024,
    "away_b2b": -0.078,
-   "goalie_q_sum": -0.382,
+   "goalie_q_sum": -0.378,
    "sk_avail_sum": 0.002,
    "sk_change_sum": -0.001,
-   "sk_avail_sum_na": 0.123,
-   "sk_change_sum_na": 0.123
+   "sk_avail_sum_na": 0.122,
+   "sk_change_sum_na": 0.122
   }
  }
 }
