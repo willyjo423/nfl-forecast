@@ -1,0 +1,1366 @@
+{
+  "generated_at": "2026-12-05T14:01:32.503567-05:00",
+  "season": 2026,
+  "week": 13,
+  "games": [
+    {
+      "game_id": "2026_13_KC_LA",
+      "kickoff_utc": "2026-12-03T20:15:00",
+      "kickoff_et": "Thu 8:15 PM",
+      "week": 13,
+      "home_team": "LA",
+      "away_team": "KC",
+      "neutral_site": false,
+      "forecast": {
+        "home_points": 23,
+        "away_points": 24,
+        "margin": -0.6,
+        "total": 46.5,
+        "home_win_prob": 0.4545,
+        "sigma": 11.2,
+        "margin_p25": -8.2,
+        "margin_p75": 7.0,
+        "total_sigma": 11.4,
+        "total_p25": 38.8,
+        "total_p75": 54.2
+      },
+      "quarterbacks": {
+        "home": "Matthew Stafford",
+        "away": "Patrick Mahomes",
+        "home_new": 0.0,
+        "away_new": 0.0,
+        "home_first": 0.0,
+        "away_first": 0.0,
+        "home_starts": 263.0,
+        "away_starts": 158.0
+      },
+      "context": {
+        "home_rest": 8.0,
+        "away_rest": 7.0,
+        "div_game": 0.0,
+        "is_dome": 1.0,
+        "games_played": 11
+      },
+      "weather": {
+        "temp_f": 68.0,
+        "wind_mph": 0.0
+      },
+      "weather_text": "Indoors",
+      "dfs": {
+        "home_core": null,
+        "away_core": null,
+        "home_change": null,
+        "away_change": null
+      },
+      "market_margin": 1.5,
+      "market_total": 43.5,
+      "vs_market": -2.1,
+      "flags": [
+        {
+          "market": "Spread",
+          "take": "LA -1.5",
+          "why": "market",
+          "hit": 0.547,
+          "n": 150,
+          "gap": "2\u20134 pts"
+        },
+        {
+          "market": "Total",
+          "take": "Under 43.5",
+          "why": "market",
+          "hit": 0.545,
+          "n": 99,
+          "gap": "3\u20136 pts"
+        }
+      ]
+    },
+    {
+      "game_id": "2026_13_DET_ATL",
+      "kickoff_utc": "2026-12-06T13:00:00",
+      "kickoff_et": "Sun 1:00 PM",
+      "week": 13,
+      "home_team": "ATL",
+      "away_team": "DET",
+      "neutral_site": false,
+      "forecast": {
+        "home_points": 19,
+        "away_points": 29,
+        "margin": -9.1,
+        "total": 48.0,
+        "home_win_prob": 0.2103,
+        "sigma": 11.2,
+        "margin_p25": -16.7,
+        "margin_p75": -1.6,
+        "total_sigma": 11.4,
+        "total_p25": 40.3,
+        "total_p75": 55.7
+      },
+      "quarterbacks": {
+        "home": "Michael Penix Jr.",
+        "away": "Jared Goff",
+        "home_new": 0.0,
+        "away_new": 0.0,
+        "home_first": 0.0,
+        "away_first": 0.0,
+        "home_starts": 21.0,
+        "away_starts": 171.0
+      },
+      "context": {
+        "home_rest": 7.0,
+        "away_rest": 10.0,
+        "div_game": 0.0,
+        "is_dome": 0.0,
+        "games_played": 11
+      },
+      "weather": {
+        "temp_f": 68.0,
+        "wind_mph": 0.0
+      },
+      "weather_text": "68\u00b0F",
+      "dfs": {
+        "home_core": null,
+        "away_core": null,
+        "home_change": null,
+        "away_change": null
+      },
+      "market_margin": -6.5,
+      "market_total": 53.5,
+      "vs_market": -2.6,
+      "flags": [
+        {
+          "market": "Spread",
+          "take": "ATL +6.5",
+          "why": "market",
+          "hit": 0.547,
+          "n": 150,
+          "gap": "2\u20134 pts"
+        },
+        {
+          "market": "Total",
+          "take": "Over 53.5",
+          "why": "market",
+          "hit": 0.545,
+          "n": 99,
+          "gap": "3\u20136 pts"
+        }
+      ]
+    },
+    {
+      "game_id": "2026_13_JAX_CHI",
+      "kickoff_utc": "2026-12-06T13:00:00",
+      "kickoff_et": "Sun 1:00 PM",
+      "week": 13,
+      "home_team": "CHI",
+      "away_team": "JAX",
+      "neutral_site": false,
+      "forecast": {
+        "home_points": 23,
+        "away_points": 28,
+        "margin": -4.4,
+        "total": 50.9,
+        "home_win_prob": 0.3325,
+        "sigma": 11.2,
+        "margin_p25": -12.0,
+        "margin_p75": 3.1,
+        "total_sigma": 11.4,
+        "total_p25": 43.2,
+        "total_p75": 58.5
+      },
+      "quarterbacks": {
+        "home": "Caleb Williams",
+        "away": "Trevor Lawrence",
+        "home_new": 0.0,
+        "away_new": 0.0,
+        "home_first": 0.0,
+        "away_first": 0.0,
+        "home_starts": 44.0,
+        "away_starts": 91.0
+      },
+      "context": {
+        "home_rest": 10.0,
+        "away_rest": 7.0,
+        "div_game": 0.0,
+        "is_dome": 0.0,
+        "games_played": 11
+      },
+      "weather": {
+        "temp_f": 48.3,
+        "wind_mph": 4.3
+      },
+      "weather_text": "48\u00b0F",
+      "dfs": {
+        "home_core": null,
+        "away_core": null,
+        "home_change": null,
+        "away_change": null
+      },
+      "market_margin": 3.0,
+      "market_total": 43.5,
+      "vs_market": -7.4,
+      "flags": []
+    },
+    {
+      "game_id": "2026_13_CIN_CLE",
+      "kickoff_utc": "2026-12-06T13:00:00",
+      "kickoff_et": "Sun 1:00 PM",
+      "week": 13,
+      "home_team": "CLE",
+      "away_team": "CIN",
+      "neutral_site": false,
+      "forecast": {
+        "home_points": 17,
+        "away_points": 25,
+        "margin": -8.3,
+        "total": 41.5,
+        "home_win_prob": 0.2283,
+        "sigma": 11.2,
+        "margin_p25": -15.9,
+        "margin_p75": -0.8,
+        "total_sigma": 11.4,
+        "total_p25": 33.8,
+        "total_p75": 49.2
+      },
+      "quarterbacks": {
+        "home": "Shedeur Sanders",
+        "away": "Joe Burrow",
+        "home_new": 1.0,
+        "away_new": 0.0,
+        "home_first": 0.0,
+        "away_first": 0.0,
+        "home_starts": 8.0,
+        "away_starts": 95.0
+      },
+      "context": {
+        "home_rest": 7.0,
+        "away_rest": 7.0,
+        "div_game": 1.0,
+        "is_dome": 0.0,
+        "games_played": 11
+      },
+      "weather": {
+        "temp_f": 51.0,
+        "wind_mph": 9.5
+      },
+      "weather_text": "51\u00b0F",
+      "dfs": {
+        "home_core": null,
+        "away_core": null,
+        "home_change": null,
+        "away_change": null
+      },
+      "market_margin": -7.0,
+      "market_total": 40.5,
+      "vs_market": -1.3,
+      "flags": [
+        {
+          "market": "Spread",
+          "take": "CIN -7",
+          "why": "model",
+          "hit": 0.552,
+          "n": 163,
+          "gap": "0\u20132 pts"
+        }
+      ]
+    },
+    {
+      "game_id": "2026_13_GB_NO",
+      "kickoff_utc": "2026-12-06T13:00:00",
+      "kickoff_et": "Sun 1:00 PM",
+      "week": 13,
+      "home_team": "NO",
+      "away_team": "GB",
+      "neutral_site": false,
+      "forecast": {
+        "home_points": 17,
+        "away_points": 23,
+        "margin": -6.5,
+        "total": 40.2,
+        "home_win_prob": 0.2734,
+        "sigma": 11.2,
+        "margin_p25": -14.1,
+        "margin_p75": 1.0,
+        "total_sigma": 11.4,
+        "total_p25": 32.5,
+        "total_p75": 47.9
+      },
+      "quarterbacks": {
+        "home": "Spencer Rattler",
+        "away": "Jordan Love",
+        "home_new": 1.0,
+        "away_new": 0.0,
+        "home_first": 0.0,
+        "away_first": 0.0,
+        "home_starts": 12.0,
+        "away_starts": 63.0
+      },
+      "context": {
+        "home_rest": 7.0,
+        "away_rest": 11.0,
+        "div_game": 0.0,
+        "is_dome": 1.0,
+        "games_played": 11
+      },
+      "weather": {
+        "temp_f": 68.0,
+        "wind_mph": 0.0
+      },
+      "weather_text": "Indoors",
+      "dfs": {
+        "home_core": null,
+        "away_core": null,
+        "home_change": null,
+        "away_change": null
+      },
+      "market_margin": -5.5,
+      "market_total": 43.5,
+      "vs_market": -1.0,
+      "flags": [
+        {
+          "market": "Spread",
+          "take": "GB -5.5",
+          "why": "model",
+          "hit": 0.552,
+          "n": 163,
+          "gap": "0\u20132 pts"
+        },
+        {
+          "market": "Total",
+          "take": "Over 43.5",
+          "why": "market",
+          "hit": 0.545,
+          "n": 99,
+          "gap": "3\u20136 pts"
+        }
+      ]
+    },
+    {
+      "game_id": "2026_13_SF_NYG",
+      "kickoff_utc": "2026-12-06T13:00:00",
+      "kickoff_et": "Sun 1:00 PM",
+      "week": 13,
+      "home_team": "NYG",
+      "away_team": "SF",
+      "neutral_site": false,
+      "forecast": {
+        "home_points": 22,
+        "away_points": 27,
+        "margin": -4.4,
+        "total": 48.9,
+        "home_win_prob": 0.3329,
+        "sigma": 11.2,
+        "margin_p25": -12.0,
+        "margin_p75": 3.1,
+        "total_sigma": 11.4,
+        "total_p25": 41.2,
+        "total_p75": 56.6
+      },
+      "quarterbacks": {
+        "home": "J.J. McCarthy",
+        "away": "Brock Purdy",
+        "home_new": 0.0,
+        "away_new": 1.0,
+        "home_first": 0.0,
+        "away_first": 0.0,
+        "home_starts": 15.0,
+        "away_starts": 63.0
+      },
+      "context": {
+        "home_rest": 7.0,
+        "away_rest": 7.0,
+        "div_game": 0.0,
+        "is_dome": 0.0,
+        "games_played": 11
+      },
+      "weather": {
+        "temp_f": 40.6,
+        "wind_mph": 7.9
+      },
+      "weather_text": "41\u00b0F",
+      "dfs": {
+        "home_core": null,
+        "away_core": null,
+        "home_change": null,
+        "away_change": null
+      },
+      "market_margin": -6.5,
+      "market_total": 46.5,
+      "vs_market": 2.1,
+      "flags": [
+        {
+          "market": "Spread",
+          "take": "SF -6.5",
+          "why": "market",
+          "hit": 0.547,
+          "n": 150,
+          "gap": "2\u20134 pts"
+        }
+      ]
+    },
+    {
+      "game_id": "2026_13_LAC_TB",
+      "kickoff_utc": "2026-12-06T13:00:00",
+      "kickoff_et": "Sun 1:00 PM",
+      "week": 13,
+      "home_team": "TB",
+      "away_team": "LAC",
+      "neutral_site": false,
+      "forecast": {
+        "home_points": 24,
+        "away_points": 19,
+        "margin": 5.1,
+        "total": 42.9,
+        "home_win_prob": 0.6401,
+        "sigma": 11.2,
+        "margin_p25": -2.5,
+        "margin_p75": 12.6,
+        "total_sigma": 11.4,
+        "total_p25": 35.2,
+        "total_p75": 50.6
+      },
+      "quarterbacks": {
+        "home": "Baker Mayfield",
+        "away": "Justin Herbert",
+        "home_new": 0.0,
+        "away_new": 1.0,
+        "home_first": 0.0,
+        "away_first": 0.0,
+        "home_starts": 133.0,
+        "away_starts": 108.0
+      },
+      "context": {
+        "home_rest": 6.0,
+        "away_rest": 7.0,
+        "div_game": 0.0,
+        "is_dome": 0.0,
+        "games_played": 11
+      },
+      "weather": {
+        "temp_f": 71.4,
+        "wind_mph": 4.4
+      },
+      "weather_text": "71\u00b0F",
+      "dfs": {
+        "home_core": null,
+        "away_core": null,
+        "home_change": null,
+        "away_change": null
+      },
+      "market_margin": 6.0,
+      "market_total": 41.5,
+      "vs_market": -0.9,
+      "flags": [
+        {
+          "market": "Spread",
+          "take": "LAC +6",
+          "why": "model",
+          "hit": 0.552,
+          "n": 163,
+          "gap": "0\u20132 pts"
+        }
+      ]
+    },
+    {
+      "game_id": "2026_13_WAS_TEN",
+      "kickoff_utc": "2026-12-06T13:00:00",
+      "kickoff_et": "Sun 1:00 PM",
+      "week": 13,
+      "home_team": "TEN",
+      "away_team": "WAS",
+      "neutral_site": false,
+      "forecast": {
+        "home_points": 19,
+        "away_points": 26,
+        "margin": -7.6,
+        "total": 44.8,
+        "home_win_prob": 0.2467,
+        "sigma": 11.2,
+        "margin_p25": -15.2,
+        "margin_p75": -0.0,
+        "total_sigma": 11.4,
+        "total_p25": 37.1,
+        "total_p75": 52.5
+      },
+      "quarterbacks": {
+        "home": "Cam Ward",
+        "away": "Jayden Daniels",
+        "home_new": 0.0,
+        "away_new": 0.0,
+        "home_first": 0.0,
+        "away_first": 0.0,
+        "home_starts": 28.0,
+        "away_starts": 33.0
+      },
+      "context": {
+        "home_rest": 7.0,
+        "away_rest": 7.0,
+        "div_game": 0.0,
+        "is_dome": 0.0,
+        "games_played": 11
+      },
+      "weather": {
+        "temp_f": 66.2,
+        "wind_mph": 10.7
+      },
+      "weather_text": "66\u00b0F, breezy 11 mph",
+      "dfs": {
+        "home_core": null,
+        "away_core": null,
+        "home_change": null,
+        "away_change": null
+      },
+      "market_margin": -3.5,
+      "market_total": 42.5,
+      "vs_market": -4.1,
+      "flags": [
+        {
+          "market": "Spread",
+          "take": "WAS -3.5",
+          "why": "model",
+          "hit": 0.562,
+          "n": 64,
+          "gap": "4\u20136 pts"
+        }
+      ]
+    },
+    {
+      "game_id": "2026_13_PHI_ARI",
+      "kickoff_utc": "2026-12-06T16:05:00",
+      "kickoff_et": "Sun 4:05 PM",
+      "week": 13,
+      "home_team": "ARI",
+      "away_team": "PHI",
+      "neutral_site": false,
+      "forecast": {
+        "home_points": 19,
+        "away_points": 22,
+        "margin": -2.9,
+        "total": 40.6,
+        "home_win_prob": 0.3802,
+        "sigma": 11.2,
+        "margin_p25": -10.5,
+        "margin_p75": 4.7,
+        "total_sigma": 11.4,
+        "total_p25": 32.9,
+        "total_p75": 48.3
+      },
+      "quarterbacks": {
+        "home": "Kedon Slovis",
+        "away": "Joe Milton III",
+        "home_new": 1.0,
+        "away_new": 0.0,
+        "home_first": 1.0,
+        "away_first": 0.0,
+        "home_starts": 0.0,
+        "away_starts": 4.0
+      },
+      "context": {
+        "home_rest": 7.0,
+        "away_rest": 10.0,
+        "div_game": 0.0,
+        "is_dome": 0.0,
+        "games_played": 11
+      },
+      "weather": {
+        "temp_f": 68.0,
+        "wind_mph": 0.0
+      },
+      "weather_text": "68\u00b0F",
+      "dfs": {
+        "home_core": null,
+        "away_core": null,
+        "home_change": null,
+        "away_change": null
+      },
+      "market_margin": -3.5,
+      "market_total": 37.5,
+      "vs_market": 0.6,
+      "flags": [
+        {
+          "market": "Spread",
+          "take": "ARI +3.5",
+          "why": "model",
+          "hit": 0.552,
+          "n": 163,
+          "gap": "0\u20132 pts"
+        },
+        {
+          "market": "Total",
+          "take": "Under 37.5",
+          "why": "market",
+          "hit": 0.545,
+          "n": 99,
+          "gap": "3\u20136 pts"
+        }
+      ]
+    },
+    {
+      "game_id": "2026_13_MIA_DEN",
+      "kickoff_utc": "2026-12-06T16:05:00",
+      "kickoff_et": "Sun 4:05 PM",
+      "week": 13,
+      "home_team": "DEN",
+      "away_team": "MIA",
+      "neutral_site": false,
+      "forecast": {
+        "home_points": 21,
+        "away_points": 15,
+        "margin": 5.6,
+        "total": 36.1,
+        "home_win_prob": 0.6548,
+        "sigma": 11.2,
+        "margin_p25": -2.0,
+        "margin_p75": 13.1,
+        "total_sigma": 11.4,
+        "total_p25": 28.5,
+        "total_p75": 43.8
+      },
+      "quarterbacks": {
+        "home": "Bo Nix",
+        "away": "Kyle McCord",
+        "home_new": 0.0,
+        "away_new": 0.0,
+        "home_first": 0.0,
+        "away_first": 0.0,
+        "home_starts": 47.0,
+        "away_starts": 3.0
+      },
+      "context": {
+        "home_rest": 9.0,
+        "away_rest": 7.0,
+        "div_game": 0.0,
+        "is_dome": 0.0,
+        "games_played": 11
+      },
+      "weather": {
+        "temp_f": 27.0,
+        "wind_mph": 12.3
+      },
+      "weather_text": "27\u00b0F, breezy 12 mph",
+      "dfs": {
+        "home_core": null,
+        "away_core": null,
+        "home_change": null,
+        "away_change": null
+      },
+      "market_margin": 16.5,
+      "market_total": 36.5,
+      "vs_market": -10.9,
+      "flags": []
+    },
+    {
+      "game_id": "2026_13_CAR_MIN",
+      "kickoff_utc": "2026-12-06T16:25:00",
+      "kickoff_et": "Sun 4:25 PM",
+      "week": 13,
+      "home_team": "MIN",
+      "away_team": "CAR",
+      "neutral_site": false,
+      "forecast": {
+        "home_points": 23,
+        "away_points": 19,
+        "margin": 3.9,
+        "total": 42.6,
+        "home_win_prob": 0.6046,
+        "sigma": 11.2,
+        "margin_p25": -3.6,
+        "margin_p75": 11.5,
+        "total_sigma": 11.4,
+        "total_p25": 34.9,
+        "total_p75": 50.3
+      },
+      "quarterbacks": {
+        "home": "Kirk Cousins",
+        "away": "Bryce Young",
+        "home_new": 0.0,
+        "away_new": 0.0,
+        "home_first": 0.0,
+        "away_first": 0.0,
+        "home_starts": 183.0,
+        "away_starts": 53.0
+      },
+      "context": {
+        "home_rest": 7.0,
+        "away_rest": 6.0,
+        "div_game": 0.0,
+        "is_dome": 1.0,
+        "games_played": 11
+      },
+      "weather": {
+        "temp_f": 68.0,
+        "wind_mph": 0.0
+      },
+      "weather_text": "Indoors",
+      "dfs": {
+        "home_core": null,
+        "away_core": null,
+        "home_change": null,
+        "away_change": null
+      },
+      "market_margin": 7.0,
+      "market_total": 44.5,
+      "vs_market": -3.1,
+      "flags": [
+        {
+          "market": "Spread",
+          "take": "MIN -7",
+          "why": "market",
+          "hit": 0.547,
+          "n": 150,
+          "gap": "2\u20134 pts"
+        }
+      ]
+    },
+    {
+      "game_id": "2026_13_BUF_NE",
+      "kickoff_utc": "2026-12-06T16:25:00",
+      "kickoff_et": "Sun 4:25 PM",
+      "week": 13,
+      "home_team": "NE",
+      "away_team": "BUF",
+      "neutral_site": false,
+      "forecast": {
+        "home_points": 19,
+        "away_points": 25,
+        "margin": -6.6,
+        "total": 44.1,
+        "home_win_prob": 0.2712,
+        "sigma": 11.2,
+        "margin_p25": -14.2,
+        "margin_p75": 1.0,
+        "total_sigma": 11.4,
+        "total_p25": 36.4,
+        "total_p75": 51.8
+      },
+      "quarterbacks": {
+        "home": "Tommy DeVito",
+        "away": "Josh Allen",
+        "home_new": 1.0,
+        "away_new": 0.0,
+        "home_first": 1.0,
+        "away_first": 0.0,
+        "home_starts": 11.0,
+        "away_starts": 150.0
+      },
+      "context": {
+        "home_rest": 7.0,
+        "away_rest": 10.0,
+        "div_game": 1.0,
+        "is_dome": 0.0,
+        "games_played": 11
+      },
+      "weather": {
+        "temp_f": 40.7,
+        "wind_mph": 8.9
+      },
+      "weather_text": "41\u00b0F",
+      "dfs": {
+        "home_core": null,
+        "away_core": null,
+        "home_change": null,
+        "away_change": null
+      },
+      "market_margin": -8.5,
+      "market_total": 44.5,
+      "vs_market": 1.9,
+      "flags": [
+        {
+          "market": "Spread",
+          "take": "NE +8.5",
+          "why": "model",
+          "hit": 0.552,
+          "n": 163,
+          "gap": "0\u20132 pts"
+        }
+      ]
+    },
+    {
+      "game_id": "2026_13_HOU_PIT",
+      "kickoff_utc": "2026-12-06T20:20:00",
+      "kickoff_et": "Sun 8:20 PM",
+      "week": 13,
+      "home_team": "PIT",
+      "away_team": "HOU",
+      "neutral_site": false,
+      "forecast": {
+        "home_points": 20,
+        "away_points": 22,
+        "margin": -1.5,
+        "total": 42.5,
+        "home_win_prob": 0.4237,
+        "sigma": 11.2,
+        "margin_p25": -9.1,
+        "margin_p75": 6.0,
+        "total_sigma": 11.4,
+        "total_p25": 34.8,
+        "total_p75": 50.2
+      },
+      "quarterbacks": {
+        "home": "Mason Rudolph",
+        "away": "C.J. Stroud",
+        "home_new": 0.0,
+        "away_new": 0.0,
+        "home_first": 0.0,
+        "away_first": 0.0,
+        "home_starts": 27.0,
+        "away_starts": 62.0
+      },
+      "context": {
+        "home_rest": 9.0,
+        "away_rest": 7.0,
+        "div_game": 0.0,
+        "is_dome": 0.0,
+        "games_played": 11
+      },
+      "weather": {
+        "temp_f": 55.1,
+        "wind_mph": 9.9
+      },
+      "weather_text": "55\u00b0F",
+      "dfs": {
+        "home_core": null,
+        "away_core": null,
+        "home_change": null,
+        "away_change": null
+      },
+      "market_margin": -1.5,
+      "market_total": 36.5,
+      "vs_market": -0.0,
+      "flags": []
+    },
+    {
+      "game_id": "2026_13_DAL_SEA",
+      "kickoff_utc": "2026-12-07T20:15:00",
+      "kickoff_et": "Mon 8:15 PM",
+      "week": 13,
+      "home_team": "SEA",
+      "away_team": "DAL",
+      "neutral_site": false,
+      "forecast": {
+        "home_points": 27,
+        "away_points": 23,
+        "margin": 4.4,
+        "total": 50.0,
+        "home_win_prob": 0.6194,
+        "sigma": 11.2,
+        "margin_p25": -3.2,
+        "margin_p75": 12.0,
+        "total_sigma": 11.4,
+        "total_p25": 42.3,
+        "total_p75": 57.7
+      },
+      "quarterbacks": {
+        "home": "Sam Darnold",
+        "away": "Dak Prescott",
+        "home_new": 0.0,
+        "away_new": 0.0,
+        "home_first": 0.0,
+        "away_first": 0.0,
+        "home_starts": 100.0,
+        "away_starts": 157.0
+      },
+      "context": {
+        "home_rest": 8.0,
+        "away_rest": 11.0,
+        "div_game": 0.0,
+        "is_dome": 0.0,
+        "games_played": 11
+      },
+      "weather": {
+        "temp_f": 49.0,
+        "wind_mph": 8.3
+      },
+      "weather_text": "49\u00b0F",
+      "dfs": {
+        "home_core": null,
+        "away_core": null,
+        "home_change": null,
+        "away_change": null
+      },
+      "market_margin": 7.0,
+      "market_total": 51.5,
+      "vs_market": -2.6,
+      "flags": [
+        {
+          "market": "Spread",
+          "take": "SEA -7",
+          "why": "market",
+          "hit": 0.547,
+          "n": 150,
+          "gap": "2\u20134 pts"
+        }
+      ]
+    }
+  ],
+  "model_metrics": {
+    "n_games": 3992,
+    "margin_mae": 10.320733958427198,
+    "total_mae": 10.682403864556639,
+    "win_logloss": 0.6287852723823101,
+    "win_accuracy": 0.6443104747550866,
+    "win_brier": 0.21956333569627215,
+    "win_ece": 0.01998108463744999,
+    "calibration_table": [
+      {
+        "bin": "(0.0, 0.1]",
+        "predicted": 0.0676,
+        "observed": 0.0,
+        "n": 1
+      },
+      {
+        "bin": "(0.1, 0.2]",
+        "predicted": 0.166,
+        "observed": 0.2143,
+        "n": 56
+      },
+      {
+        "bin": "(0.2, 0.3]",
+        "predicted": 0.2576,
+        "observed": 0.2723,
+        "n": 202
+      },
+      {
+        "bin": "(0.3, 0.4]",
+        "predicted": 0.3525,
+        "observed": 0.3649,
+        "n": 496
+      },
+      {
+        "bin": "(0.4, 0.5]",
+        "predicted": 0.4536,
+        "observed": 0.4327,
+        "n": 698
+      },
+      {
+        "bin": "(0.5, 0.6]",
+        "predicted": 0.5498,
+        "observed": 0.5218,
+        "n": 824
+      },
+      {
+        "bin": "(0.6, 0.7]",
+        "predicted": 0.6479,
+        "observed": 0.6734,
+        "n": 894
+      },
+      {
+        "bin": "(0.7, 0.8]",
+        "predicted": 0.7458,
+        "observed": 0.7389,
+        "n": 540
+      },
+      {
+        "bin": "(0.8, 0.9]",
+        "predicted": 0.8377,
+        "observed": 0.8508,
+        "n": 248
+      },
+      {
+        "bin": "(0.9, 1.0]",
+        "predicted": 0.9189,
+        "observed": 0.9091,
+        "n": 22
+      }
+    ],
+    "market_margin_mae": 9.991107214428858,
+    "model_margin_mae_on_lined": 10.320733958427198,
+    "mae_vs_market": 0.3296267439983396,
+    "ats_n": 3887,
+    "ats_win_pct": 0.5027013120658606,
+    "ats_by_tier": {
+      "slim": {
+        "threshold": 1.5,
+        "n": 2395,
+        "ats_win_pct": 0.5031315240083507
+      },
+      "moderate": {
+        "threshold": 2.5,
+        "n": 1594,
+        "ats_win_pct": 0.5025094102885822
+      },
+      "large": {
+        "threshold": 4.0,
+        "n": 735,
+        "ats_win_pct": 0.5006802721088436
+      }
+    },
+    "breakeven_at_minus_110": 0.5238,
+    "market_total_mae": 10.446518036072144,
+    "model_total_mae_on_lined": 10.682403864556639,
+    "margin_mae_by_season": {
+      "2011": 10.526,
+      "2012": 10.95,
+      "2013": 9.927,
+      "2014": 11.625,
+      "2015": 10.646,
+      "2016": 9.436,
+      "2017": 10.304,
+      "2018": 10.051,
+      "2019": 10.288,
+      "2020": 10.157,
+      "2021": 11.043,
+      "2022": 9.225,
+      "2023": 10.39,
+      "2024": 10.302,
+      "2025": 10.37,
+      "2026": 9.549
+    },
+    "market_blend": {
+      "margin": {
+        "games": 3490,
+        "weights_by_season": {
+          "2013": 0.15,
+          "2014": 0.35,
+          "2015": 0.3,
+          "2016": 0.1,
+          "2017": 0.0,
+          "2018": 0.0,
+          "2019": 0.0,
+          "2020": 0.0,
+          "2021": 0.0,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.0,
+          "2025": 0.0,
+          "2026": 0.0
+        },
+        "line_mae": 9.91,
+        "blend_mae": 9.917,
+        "blend_minus_line": 0.007,
+        "t": 0.99,
+        "halves": [
+          {
+            "delta": 0.014,
+            "t": 0.99
+          },
+          {
+            "delta": 0.0,
+            "t": NaN
+          }
+        ],
+        "by_qb": {
+          "new starter": {
+            "n": 665,
+            "blend_minus_line": 0.005,
+            "t": 0.3
+          },
+          "settled": {
+            "n": 2825,
+            "blend_minus_line": 0.007,
+            "t": 0.96
+          }
+        },
+        "ats_new_starter_2p5": {
+          "n": 310,
+          "win_pct": 0.5258
+        },
+        "ats_new_starter_2p5_halves": [
+          {
+            "n": 156,
+            "win_pct": 0.5256
+          },
+          {
+            "n": 154,
+            "win_pct": 0.526
+          }
+        ]
+      },
+      "total": {
+        "games": 3490,
+        "weights_by_season": {
+          "2013": 0.0,
+          "2014": 0.0,
+          "2015": 0.0,
+          "2016": 0.0,
+          "2017": 0.0,
+          "2018": 0.0,
+          "2019": 0.0,
+          "2020": 0.0,
+          "2021": 0.0,
+          "2022": 0.0,
+          "2023": 0.0,
+          "2024": 0.0,
+          "2025": 0.0,
+          "2026": 0.0
+        },
+        "line_mae": 10.509,
+        "blend_mae": 10.509,
+        "blend_minus_line": 0.0,
+        "t": NaN
+      }
+    },
+    "dfs_link": {
+      "all games with DFS data": {
+        "n": 3992,
+        "margin_mae": 10.320733958427198,
+        "delta": -0.0054107279411204886,
+        "t": -0.33580432218670075
+      },
+      "a new starting QB": {
+        "n": 729,
+        "margin_mae": 10.617360028281297,
+        "delta": -0.006480103770072862,
+        "t": -0.16350280062470982
+      },
+      "a team's core down/up 8+ DK pts": {
+        "n": 1990,
+        "margin_mae": 10.210847758948782,
+        "delta": -0.009067866016982977,
+        "t": -0.38567249363074346
+      },
+      "settled games": {
+        "n": 1729,
+        "margin_mae": 10.334529395123557,
+        "delta": -0.008504520811914353,
+        "t": -0.35884283246646875
+      }
+    },
+    "vs_line": {
+      "season": 2026,
+      "games_forecast": 135,
+      "games_with_line": 135,
+      "spread": [
+        {
+          "gap": "0\u20132 pts",
+          "lo": 0,
+          "hi": 2,
+          "n": 63,
+          "won": 37,
+          "lost": 26,
+          "pct": 0.587
+        },
+        {
+          "gap": "2\u20134 pts",
+          "lo": 2,
+          "hi": 4,
+          "n": 55,
+          "won": 29,
+          "lost": 26,
+          "pct": 0.527
+        },
+        {
+          "gap": "4\u20136 pts",
+          "lo": 4,
+          "hi": 6,
+          "n": 10,
+          "won": 7,
+          "lost": 3,
+          "pct": 0.7
+        },
+        {
+          "gap": "6+ pts",
+          "lo": 6,
+          "hi": 99,
+          "n": 2,
+          "won": 0,
+          "lost": 2,
+          "pct": 0.0
+        },
+        {
+          "gap": "all games",
+          "n": 130,
+          "won": 73,
+          "lost": 57,
+          "pct": 0.562
+        }
+      ],
+      "total": [
+        {
+          "gap": "0\u20133 pts",
+          "lo": 0,
+          "hi": 3,
+          "n": 102,
+          "won": 48,
+          "lost": 54,
+          "pct": 0.471
+        },
+        {
+          "gap": "3\u20136 pts",
+          "lo": 3,
+          "hi": 6,
+          "n": 31,
+          "won": 10,
+          "lost": 21,
+          "pct": 0.323
+        },
+        {
+          "gap": "6\u201310 pts",
+          "lo": 6,
+          "hi": 10,
+          "n": 2,
+          "won": 1,
+          "lost": 1,
+          "pct": 0.5
+        },
+        {
+          "gap": "all games",
+          "n": 135,
+          "won": 59,
+          "lost": 76,
+          "pct": 0.437
+        }
+      ]
+    },
+    "vs_line_last_season": {
+      "season": 2025,
+      "games_forecast": 269,
+      "games_with_line": 269,
+      "spread": [
+        {
+          "gap": "0\u20132 pts",
+          "lo": 0,
+          "hi": 2,
+          "n": 100,
+          "won": 53,
+          "lost": 47,
+          "pct": 0.53
+        },
+        {
+          "gap": "2\u20134 pts",
+          "lo": 2,
+          "hi": 4,
+          "n": 95,
+          "won": 39,
+          "lost": 56,
+          "pct": 0.411
+        },
+        {
+          "gap": "4\u20136 pts",
+          "lo": 4,
+          "hi": 6,
+          "n": 54,
+          "won": 29,
+          "lost": 25,
+          "pct": 0.537
+        },
+        {
+          "gap": "6+ pts",
+          "lo": 6,
+          "hi": 99,
+          "n": 19,
+          "won": 9,
+          "lost": 10,
+          "pct": 0.474
+        },
+        {
+          "gap": "all games",
+          "n": 268,
+          "won": 130,
+          "lost": 138,
+          "pct": 0.485
+        }
+      ],
+      "total": [
+        {
+          "gap": "0\u20133 pts",
+          "lo": 0,
+          "hi": 3,
+          "n": 197,
+          "won": 95,
+          "lost": 102,
+          "pct": 0.482
+        },
+        {
+          "gap": "3\u20136 pts",
+          "lo": 3,
+          "hi": 6,
+          "n": 68,
+          "won": 35,
+          "lost": 33,
+          "pct": 0.515
+        },
+        {
+          "gap": "6\u201310 pts",
+          "lo": 6,
+          "hi": 10,
+          "n": 4,
+          "won": 0,
+          "lost": 4,
+          "pct": 0.0
+        },
+        {
+          "gap": "all games",
+          "n": 269,
+          "won": 130,
+          "lost": 139,
+          "pct": 0.483
+        }
+      ]
+    },
+    "flags": {
+      "spread": [
+        {
+          "lo": 0,
+          "hi": 2,
+          "gap": "0\u20132 pts",
+          "n": 163,
+          "model_pct": 0.552,
+          "flag": "model",
+          "early": false,
+          "hit": 0.552
+        },
+        {
+          "lo": 2,
+          "hi": 4,
+          "gap": "2\u20134 pts",
+          "n": 150,
+          "model_pct": 0.453,
+          "flag": "market",
+          "early": false,
+          "hit": 0.547
+        },
+        {
+          "lo": 4,
+          "hi": 6,
+          "gap": "4\u20136 pts",
+          "n": 64,
+          "model_pct": 0.562,
+          "flag": "model",
+          "early": false,
+          "hit": 0.562
+        },
+        {
+          "lo": 6,
+          "hi": 99,
+          "gap": "6+ pts",
+          "n": 21,
+          "model_pct": 0.429,
+          "flag": null,
+          "early": true,
+          "hit": 0.571
+        }
+      ],
+      "total": [
+        {
+          "lo": 0,
+          "hi": 3,
+          "gap": "0\u20133 pts",
+          "n": 299,
+          "model_pct": 0.478,
+          "flag": null,
+          "early": false,
+          "hit": null
+        },
+        {
+          "lo": 3,
+          "hi": 6,
+          "gap": "3\u20136 pts",
+          "n": 99,
+          "model_pct": 0.455,
+          "flag": "market",
+          "early": false,
+          "hit": 0.545
+        },
+        {
+          "lo": 6,
+          "hi": 10,
+          "gap": "6\u201310 pts",
+          "n": 6,
+          "model_pct": 0.167,
+          "flag": null,
+          "early": true,
+          "hit": 0.833
+        }
+      ]
+    }
+  }
+}
