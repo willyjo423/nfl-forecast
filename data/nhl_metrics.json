@@ -1,9 +1,9 @@
 {
- "n_games": 10097,
- "margin_mae": 2.1424495553219214,
- "total_mae": 1.840269989898844,
- "win_accuracy": 0.5735366940675448,
- "win_brier": 0.240382054802463,
+ "n_games": 10100,
+ "margin_mae": 2.1426298930972028,
+ "total_mae": 1.840596701916231,
+ "win_accuracy": 0.5734653465346534,
+ "win_brier": 0.24037391859257223,
  "seasons": [
   2018,
   2019,
@@ -18,61 +18,61 @@
  "dfs_layer": "DFS skater strength + starting goalie (DFS confirmations + his record)",
  "vs_line": {
   "season": 2026,
-  "games_forecast": 396,
-  "games_with_line": 74,
+  "games_forecast": 399,
+  "games_with_line": 77,
   "moneyline": [
    {
     "gap": "0\u20134 % win-prob",
     "lo": 0,
     "hi": 4,
-    "n": 40,
-    "won": 23,
-    "lost": 17,
-    "pct": 0.575
+    "n": 41,
+    "won": 25,
+    "lost": 16,
+    "pct": 0.61
    },
    {
     "gap": "4+ % win-prob",
     "lo": 4,
     "hi": 99,
-    "n": 34,
-    "won": 18,
-    "lost": 16,
-    "pct": 0.529
+    "n": 36,
+    "won": 19,
+    "lost": 17,
+    "pct": 0.528
    },
    {
     "gap": "all games",
-    "n": 74,
-    "won": 41,
+    "n": 77,
+    "won": 44,
     "lost": 33,
-    "pct": 0.554
+    "pct": 0.571
    }
   ],
-  "moneyline_units": 3.74,
+  "moneyline_units": 8.19,
   "total": [
    {
     "gap": "0\u20130.4 goals",
     "lo": 0,
     "hi": 0.4,
-    "n": 43,
-    "won": 18,
-    "lost": 25,
-    "pct": 0.419
+    "n": 46,
+    "won": 19,
+    "lost": 27,
+    "pct": 0.413
    },
    {
     "gap": "0.4+ goals",
     "lo": 0.4,
     "hi": 99,
     "n": 30,
-    "won": 17,
-    "lost": 13,
-    "pct": 0.567
+    "won": 18,
+    "lost": 12,
+    "pct": 0.6
    },
    {
     "gap": "all games",
-    "n": 73,
-    "won": 35,
-    "lost": 38,
-    "pct": 0.479
+    "n": 76,
+    "won": 37,
+    "lost": 39,
+    "pct": 0.487
    }
   ]
  },
@@ -87,21 +87,21 @@
     "lo": 0,
     "hi": 0.4,
     "gap": "0\u20130.4 goals",
-    "n": 43,
-    "model_pct": 0.419,
+    "n": 46,
+    "model_pct": 0.413,
     "flag": null,
     "early": true,
-    "hit": 0.581
+    "hit": 0.587
    },
    {
     "lo": 0.4,
     "hi": 99,
     "gap": "0.4+ goals",
     "n": 30,
-    "model_pct": 0.567,
+    "model_pct": 0.6,
     "flag": "model",
     "early": true,
-    "hit": 0.567
+    "hit": 0.6
    }
   ],
   "moneyline": [
@@ -109,47 +109,47 @@
     "lo": 0,
     "hi": 4,
     "gap": "0\u20134 % win-prob",
-    "n": 40,
-    "model_pct": 0.575,
+    "n": 41,
+    "model_pct": 0.61,
     "flag": null,
     "early": true,
-    "hit": 0.575
+    "hit": 0.61
    },
    {
     "lo": 4,
     "hi": 99,
     "gap": "4+ % win-prob",
-    "n": 34,
-    "model_pct": 0.529,
+    "n": 36,
+    "model_pct": 0.528,
     "flag": "model",
     "early": true,
-    "hit": 0.529
+    "hit": 0.528
    }
   ]
  },
  "coefficients": {
   "margin": {
-   "rate_margin": 1.069,
+   "rate_margin": 1.071,
    "home_b2b": -0.251,
-   "away_b2b": 0.214,
+   "away_b2b": 0.215,
    "rest_diff": 0.044,
-   "goalie_q_diff": 0.639,
-   "home_backup": 0.051,
+   "goalie_q_diff": 0.64,
+   "home_backup": 0.052,
    "away_backup": -0.048,
    "sk_avail_diff": 0.007,
    "sk_change_diff": 0.003,
-   "sk_avail_diff_na": 0.01,
-   "sk_change_diff_na": 0.01
+   "sk_avail_diff_na": 0.009,
+   "sk_change_diff_na": 0.009
   },
   "total": {
    "rate_total": 0.723,
    "home_b2b": -0.03,
    "away_b2b": -0.077,
-   "goalie_q_sum": -0.389,
+   "goalie_q_sum": -0.39,
    "sk_avail_sum": 0.002,
    "sk_change_sum": -0.001,
-   "sk_avail_sum_na": 0.18,
-   "sk_change_sum_na": 0.18
+   "sk_avail_sum_na": 0.172,
+   "sk_change_sum_na": 0.172
   }
  }
 }
