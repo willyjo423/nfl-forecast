@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated_at": "2026-12-08T01:55:20.452967-05:00",
+ "generated_at": "2026-12-08T03:09:53.035184-05:00",
  "games": [
   {
    "game_id": "2026020486",
@@ -13,7 +13,7 @@
     "away_points": 3.3,
     "margin": -0.4,
     "total": 6.2,
-    "home_win_prob": 0.429,
+    "home_win_prob": 0.4296,
     "margin_p25": -2.1,
     "margin_p75": 1.3,
     "total_p25": 4.7,
@@ -43,10 +43,10 @@
     }
    ],
    "skaters": {
-    "home_avail": 121.4,
-    "away_avail": 126.5,
-    "home_change": 6.2,
-    "away_change": 1.5,
+    "home_avail": 121.5,
+    "away_avail": 126.3,
+    "home_change": 6.3,
+    "away_change": 1.2,
     "home_out": [],
     "away_out": []
    },
@@ -76,7 +76,7 @@
     "away_points": 3.0,
     "margin": 0.8,
     "total": 6.8,
-    "home_win_prob": 0.6401,
+    "home_win_prob": 0.6402,
     "margin_p25": -0.9,
     "margin_p75": 2.5,
     "total_p25": 5.3,
@@ -96,7 +96,7 @@
    },
    "flags": [],
    "skaters": {
-    "home_avail": 150.4,
+    "home_avail": 150.5,
     "away_avail": 104.0,
     "home_change": 29.6,
     "away_change": -23.7,
@@ -129,7 +129,7 @@
     "away_points": 3.2,
     "margin": 0.0,
     "total": 6.4,
-    "home_win_prob": 0.4984,
+    "home_win_prob": 0.4998,
     "margin_p25": -1.7,
     "margin_p75": 1.7,
     "total_p25": 4.9,
@@ -168,10 +168,10 @@
     }
    ],
    "skaters": {
-    "home_avail": 128.2,
-    "away_avail": 111.5,
-    "home_change": 10.5,
-    "away_change": -12.2,
+    "home_avail": 128.3,
+    "away_avail": 110.9,
+    "home_change": 10.6,
+    "away_change": -12.9,
     "home_out": [],
     "away_out": []
    },
@@ -201,7 +201,7 @@
     "away_points": 2.2,
     "margin": 1.8,
     "total": 6.2,
-    "home_win_prob": 0.7784,
+    "home_win_prob": 0.7775,
     "margin_p25": 0.1,
     "margin_p75": 3.5,
     "total_p25": 4.7,
@@ -231,10 +231,10 @@
     }
    ],
    "skaters": {
-    "home_avail": 144.8,
-    "away_avail": 85.2,
-    "home_change": 7.7,
-    "away_change": -23.4,
+    "home_avail": 143.6,
+    "away_avail": 84.7,
+    "home_change": 6.5,
+    "away_change": -23.8,
     "home_out": [],
     "away_out": []
    },
@@ -264,9 +264,9 @@
     "away_points": 3.1,
     "margin": 0.3,
     "total": 6.4,
-    "home_win_prob": 0.5423,
+    "home_win_prob": 0.5406,
     "margin_p25": -1.4,
-    "margin_p75": 2.0,
+    "margin_p75": 1.9,
     "total_p25": 4.9,
     "total_p75": 7.9
    },
@@ -294,10 +294,10 @@
     }
    ],
    "skaters": {
-    "home_avail": 125.7,
-    "away_avail": 118.5,
-    "home_change": 3.7,
-    "away_change": -2.0,
+    "home_avail": 124.8,
+    "away_avail": 118.6,
+    "home_change": 2.9,
+    "away_change": -1.9,
     "home_out": [],
     "away_out": []
    },
@@ -327,10 +327,10 @@
     "away_points": 3.0,
     "margin": 0.5,
     "total": 6.6,
-    "home_win_prob": 0.5865,
+    "home_win_prob": 0.5862,
     "margin_p25": -1.2,
     "margin_p75": 2.2,
-    "total_p25": 5.1,
+    "total_p25": 5.0,
     "total_p75": 8.1
    },
    "rest": {
@@ -357,10 +357,10 @@
     }
    ],
    "skaters": {
-    "home_avail": 153.5,
-    "away_avail": 114.8,
-    "home_change": 31.8,
-    "away_change": 7.6,
+    "home_avail": 153.1,
+    "away_avail": 114.5,
+    "home_change": 31.4,
+    "away_change": 7.3,
     "home_out": [],
     "away_out": []
    },
@@ -390,7 +390,7 @@
     "away_points": 3.4,
     "margin": -0.4,
     "total": 6.5,
-    "home_win_prob": 0.4272,
+    "home_win_prob": 0.4264,
     "margin_p25": -2.1,
     "margin_p75": 1.3,
     "total_p25": 5.0,
@@ -420,10 +420,10 @@
     }
    ],
    "skaters": {
-    "home_avail": 125.4,
+    "home_avail": 125.1,
     "away_avail": 130.4,
-    "home_change": 1.8,
-    "away_change": 6.8,
+    "home_change": 1.4,
+    "away_change": 6.9,
     "home_out": [],
     "away_out": []
    },
@@ -453,7 +453,7 @@
     "away_points": 3.5,
     "margin": -0.8,
     "total": 6.2,
-    "home_win_prob": 0.3589,
+    "home_win_prob": 0.3596,
     "margin_p25": -2.5,
     "margin_p75": 0.9,
     "total_p25": 4.7,
@@ -492,10 +492,10 @@
     }
    ],
    "skaters": {
-    "home_avail": 114.7,
-    "away_avail": 124.2,
-    "home_change": 1.4,
-    "away_change": 9.1,
+    "home_avail": 114.2,
+    "away_avail": 123.3,
+    "home_change": 0.9,
+    "away_change": 8.2,
     "home_out": [],
     "away_out": []
    },
@@ -525,7 +525,7 @@
     "away_points": 2.9,
     "margin": 0.6,
     "total": 6.4,
-    "home_win_prob": 0.6047,
+    "home_win_prob": 0.6046,
     "margin_p25": -1.1,
     "margin_p75": 2.3,
     "total_p25": 4.9,
@@ -545,10 +545,10 @@
    },
    "flags": [],
    "skaters": {
-    "home_avail": 134.8,
-    "away_avail": 103.9,
-    "home_change": 2.0,
-    "away_change": -18.6,
+    "home_avail": 134.5,
+    "away_avail": 103.7,
+    "home_change": 1.7,
+    "away_change": -18.8,
     "home_out": [],
     "away_out": []
    },
@@ -578,7 +578,7 @@
     "away_points": 3.6,
     "margin": -0.4,
     "total": 6.8,
-    "home_win_prob": 0.4269,
+    "home_win_prob": 0.427,
     "margin_p25": -2.1,
     "margin_p75": 1.3,
     "total_p25": 5.2,
@@ -608,10 +608,10 @@
     }
    ],
    "skaters": {
-    "home_avail": 138.5,
-    "away_avail": 120.3,
-    "home_change": 22.0,
-    "away_change": 6.2,
+    "home_avail": 138.0,
+    "away_avail": 119.7,
+    "home_change": 21.5,
+    "away_change": 5.6,
     "home_out": [],
     "away_out": []
    },
@@ -759,9 +759,9 @@
    "flags": [],
    "skaters": {
     "home_avail": null,
-    "away_avail": 138.5,
+    "away_avail": 138.0,
     "home_change": null,
-    "away_change": 18.7,
+    "away_change": 18.2,
     "home_out": [],
     "away_out": []
    },
@@ -784,7 +784,7 @@
  "model_metrics": {
   "n_games": 10101,
   "margin_mae": 2.142457995243993,
-  "total_mae": 1.8405561939882724,
+  "total_mae": 1.840556193988272,
   "win_accuracy": 0.5737055737055737,
   "win_brier": 0.2403541896889893,
   "seasons": [
