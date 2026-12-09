@@ -1,572 +1,7 @@
 {
  "sport": "nhl",
- "generated_at": "2026-12-08T03:09:53.035184-05:00",
+ "generated_at": "2026-12-08T20:20:13.891607-05:00",
  "games": [
-  {
-   "game_id": "2026020486",
-   "date": "2026-12-08",
-   "when": "Tue 7:00 PM ET",
-   "home": "MTL",
-   "away": "VGK",
-   "forecast": {
-    "home_points": 2.9,
-    "away_points": 3.3,
-    "margin": -0.4,
-    "total": 6.2,
-    "home_win_prob": 0.4296,
-    "margin_p25": -2.1,
-    "margin_p75": 1.3,
-    "total_p25": 4.7,
-    "total_p75": 7.7
-   },
-   "rest": {
-    "home": 2.0,
-    "away": 3.0
-   },
-   "market": {
-    "margin": null,
-    "total": 6.5,
-    "moneyline": [
-     -110.0,
-     -110.0
-    ]
-   },
-   "flags": [
-    {
-     "market": "Moneyline",
-     "take": "VGK -110",
-     "why": "model",
-     "hit": 0.528,
-     "n": 36,
-     "gap": "4+ % win-prob",
-     "early": true
-    }
-   ],
-   "skaters": {
-    "home_avail": 121.5,
-    "away_avail": 126.3,
-    "home_change": 6.3,
-    "away_change": 1.2,
-    "home_out": [],
-    "away_out": []
-   },
-   "goalies": {
-    "home": {
-     "name": "Jacob Fowler",
-     "start_prob": 0.6,
-     "status": "Unconfirmed",
-     "quality": 0.09
-    },
-    "away": {
-     "name": "Carter Hart",
-     "start_prob": 0.6,
-     "status": "Unconfirmed",
-     "quality": 0.01
-    }
-   }
-  },
-  {
-   "game_id": "2026020487",
-   "date": "2026-12-08",
-   "when": "Tue 7:00 PM ET",
-   "home": "OTT",
-   "away": "ANA",
-   "forecast": {
-    "home_points": 3.8,
-    "away_points": 3.0,
-    "margin": 0.8,
-    "total": 6.8,
-    "home_win_prob": 0.6402,
-    "margin_p25": -0.9,
-    "margin_p75": 2.5,
-    "total_p25": 5.3,
-    "total_p75": 8.4
-   },
-   "rest": {
-    "home": 2.0,
-    "away": 2.0
-   },
-   "market": {
-    "margin": null,
-    "total": 6.5,
-    "moneyline": [
-     -200.0,
-     164.0
-    ]
-   },
-   "flags": [],
-   "skaters": {
-    "home_avail": 150.5,
-    "away_avail": 104.0,
-    "home_change": 29.6,
-    "away_change": -23.7,
-    "home_out": [],
-    "away_out": []
-   },
-   "goalies": {
-    "home": {
-     "name": "Linus Ullmark",
-     "start_prob": 0.6,
-     "status": "Unconfirmed",
-     "quality": 0.03
-    },
-    "away": {
-     "name": "Lukas Dostal",
-     "start_prob": 0.6,
-     "status": "Unconfirmed",
-     "quality": -0.15
-    }
-   }
-  },
-  {
-   "game_id": "2026020488",
-   "date": "2026-12-08",
-   "when": "Tue 7:00 PM ET",
-   "home": "FLA",
-   "away": "BOS",
-   "forecast": {
-    "home_points": 3.2,
-    "away_points": 3.2,
-    "margin": 0.0,
-    "total": 6.4,
-    "home_win_prob": 0.4998,
-    "margin_p25": -1.7,
-    "margin_p75": 1.7,
-    "total_p25": 4.9,
-    "total_p75": 8.0
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 3.0
-   },
-   "market": {
-    "margin": null,
-    "total": 5.5,
-    "moneyline": [
-     -152.0,
-     126.0
-    ]
-   },
-   "flags": [
-    {
-     "market": "Total",
-     "take": "Over 5.5",
-     "why": "model",
-     "hit": 0.581,
-     "n": 31,
-     "gap": "0.4+ goals",
-     "early": true
-    },
-    {
-     "market": "Moneyline",
-     "take": "BOS +126",
-     "why": "model",
-     "hit": 0.528,
-     "n": 36,
-     "gap": "4+ % win-prob",
-     "early": true
-    }
-   ],
-   "skaters": {
-    "home_avail": 128.3,
-    "away_avail": 110.9,
-    "home_change": 10.6,
-    "away_change": -12.9,
-    "home_out": [],
-    "away_out": []
-   },
-   "goalies": {
-    "home": {
-     "name": "Jacob Markstrom",
-     "start_prob": 0.6,
-     "status": "Unconfirmed",
-     "quality": -0.02
-    },
-    "away": {
-     "name": "Jeremy Swayman",
-     "start_prob": 0.6,
-     "status": "Unconfirmed",
-     "quality": 0.1
-    }
-   }
-  },
-  {
-   "game_id": "2026020490",
-   "date": "2026-12-08",
-   "when": "Tue 7:00 PM ET",
-   "home": "CAR",
-   "away": "NYR",
-   "forecast": {
-    "home_points": 4.0,
-    "away_points": 2.2,
-    "margin": 1.8,
-    "total": 6.2,
-    "home_win_prob": 0.7775,
-    "margin_p25": 0.1,
-    "margin_p75": 3.5,
-    "total_p25": 4.7,
-    "total_p75": 7.8
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 1.0
-   },
-   "market": {
-    "margin": null,
-    "total": 6.5,
-    "moneyline": [
-     -330.0,
-     260.0
-    ]
-   },
-   "flags": [
-    {
-     "market": "Moneyline",
-     "take": "CAR -330",
-     "why": "model",
-     "hit": 0.528,
-     "n": 36,
-     "gap": "4+ % win-prob",
-     "early": true
-    }
-   ],
-   "skaters": {
-    "home_avail": 143.6,
-    "away_avail": 84.7,
-    "home_change": 6.5,
-    "away_change": -23.8,
-    "home_out": [],
-    "away_out": []
-   },
-   "goalies": {
-    "home": {
-     "name": "Brandon Bussi",
-     "start_prob": 0.6,
-     "status": "Unconfirmed",
-     "quality": 0.04
-    },
-    "away": {
-     "name": "Dylan Garand",
-     "start_prob": 0.6,
-     "status": "Unconfirmed",
-     "quality": 0.03
-    }
-   }
-  },
-  {
-   "game_id": "2026020492",
-   "date": "2026-12-08",
-   "when": "Tue 7:00 PM ET",
-   "home": "WPG",
-   "away": "PHI",
-   "forecast": {
-    "home_points": 3.3,
-    "away_points": 3.1,
-    "margin": 0.3,
-    "total": 6.4,
-    "home_win_prob": 0.5406,
-    "margin_p25": -1.4,
-    "margin_p75": 1.9,
-    "total_p25": 4.9,
-    "total_p75": 7.9
-   },
-   "rest": {
-    "home": 2.0,
-    "away": 3.0
-   },
-   "market": {
-    "margin": null,
-    "total": 5.5,
-    "moneyline": [
-     -140.0,
-     116.0
-    ]
-   },
-   "flags": [
-    {
-     "market": "Total",
-     "take": "Over 5.5",
-     "why": "model",
-     "hit": 0.581,
-     "n": 31,
-     "gap": "0.4+ goals",
-     "early": true
-    }
-   ],
-   "skaters": {
-    "home_avail": 124.8,
-    "away_avail": 118.6,
-    "home_change": 2.9,
-    "away_change": -1.9,
-    "home_out": [],
-    "away_out": []
-   },
-   "goalies": {
-    "home": {
-     "name": "Stuart Skinner",
-     "start_prob": 0.6,
-     "status": "Unconfirmed",
-     "quality": -0.06
-    },
-    "away": {
-     "name": "Joseph Woll",
-     "start_prob": 0.6,
-     "status": "Unconfirmed",
-     "quality": -0.06
-    }
-   }
-  },
-  {
-   "game_id": "2026020489",
-   "date": "2026-12-08",
-   "when": "Tue 7:30 PM ET",
-   "home": "PIT",
-   "away": "CHI",
-   "forecast": {
-    "home_points": 3.6,
-    "away_points": 3.0,
-    "margin": 0.5,
-    "total": 6.6,
-    "home_win_prob": 0.5862,
-    "margin_p25": -1.2,
-    "margin_p75": 2.2,
-    "total_p25": 5.0,
-    "total_p75": 8.1
-   },
-   "rest": {
-    "home": 2.0,
-    "away": 2.0
-   },
-   "market": {
-    "margin": null,
-    "total": 6.5,
-    "moneyline": [
-     -215.0,
-     176.0
-    ]
-   },
-   "flags": [
-    {
-     "market": "Moneyline",
-     "take": "CHI +176",
-     "why": "model",
-     "hit": 0.528,
-     "n": 36,
-     "gap": "4+ % win-prob",
-     "early": true
-    }
-   ],
-   "skaters": {
-    "home_avail": 153.1,
-    "away_avail": 114.5,
-    "home_change": 31.4,
-    "away_change": 7.3,
-    "home_out": [],
-    "away_out": []
-   },
-   "goalies": {
-    "home": {
-     "name": "Arturs Silovs",
-     "start_prob": 0.6,
-     "status": "Unconfirmed",
-     "quality": -0.1
-    },
-    "away": {
-     "name": "Spencer Knight",
-     "start_prob": 0.6,
-     "status": "Unconfirmed",
-     "quality": -0.01
-    }
-   }
-  },
-  {
-   "game_id": "2026020491",
-   "date": "2026-12-08",
-   "when": "Tue 8:00 PM ET",
-   "home": "STL",
-   "away": "COL",
-   "forecast": {
-    "home_points": 3.1,
-    "away_points": 3.4,
-    "margin": -0.4,
-    "total": 6.5,
-    "home_win_prob": 0.4264,
-    "margin_p25": -2.1,
-    "margin_p75": 1.3,
-    "total_p25": 5.0,
-    "total_p75": 8.0
-   },
-   "rest": {
-    "home": 2.0,
-    "away": 1.0
-   },
-   "market": {
-    "margin": null,
-    "total": 6.5,
-    "moneyline": [
-     -105.0,
-     -114.0
-    ]
-   },
-   "flags": [
-    {
-     "market": "Moneyline",
-     "take": "COL -114",
-     "why": "model",
-     "hit": 0.528,
-     "n": 36,
-     "gap": "4+ % win-prob",
-     "early": true
-    }
-   ],
-   "skaters": {
-    "home_avail": 125.1,
-    "away_avail": 130.4,
-    "home_change": 1.4,
-    "away_change": 6.9,
-    "home_out": [],
-    "away_out": []
-   },
-   "goalies": {
-    "home": {
-     "name": "Joel Hofer",
-     "start_prob": 0.6,
-     "status": "Unconfirmed",
-     "quality": 0.1
-    },
-    "away": {
-     "name": "Scott Wedgewood",
-     "start_prob": 0.5,
-     "status": "",
-     "quality": 0.1
-    }
-   }
-  },
-  {
-   "game_id": "2026020493",
-   "date": "2026-12-08",
-   "when": "Tue 8:00 PM ET",
-   "home": "CGY",
-   "away": "NSH",
-   "forecast": {
-    "home_points": 2.7,
-    "away_points": 3.5,
-    "margin": -0.8,
-    "total": 6.2,
-    "home_win_prob": 0.3596,
-    "margin_p25": -2.5,
-    "margin_p75": 0.9,
-    "total_p25": 4.7,
-    "total_p75": 7.8
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 2.0
-   },
-   "market": {
-    "margin": null,
-    "total": 5.5,
-    "moneyline": [
-     118.0,
-     -142.0
-    ]
-   },
-   "flags": [
-    {
-     "market": "Total",
-     "take": "Over 5.5",
-     "why": "model",
-     "hit": 0.581,
-     "n": 31,
-     "gap": "0.4+ goals",
-     "early": true
-    },
-    {
-     "market": "Moneyline",
-     "take": "NSH -142",
-     "why": "model",
-     "hit": 0.528,
-     "n": 36,
-     "gap": "4+ % win-prob",
-     "early": true
-    }
-   ],
-   "skaters": {
-    "home_avail": 114.2,
-    "away_avail": 123.3,
-    "home_change": 0.9,
-    "away_change": 8.2,
-    "home_out": [],
-    "away_out": []
-   },
-   "goalies": {
-    "home": {
-     "name": "Dustin Wolf",
-     "start_prob": 0.6,
-     "status": "Unconfirmed",
-     "quality": 0.02
-    },
-    "away": {
-     "name": "Juuse Saros",
-     "start_prob": 0.6,
-     "status": "Unconfirmed",
-     "quality": 0.04
-    }
-   }
-  },
-  {
-   "game_id": "2026020494",
-   "date": "2026-12-08",
-   "when": "Tue 8:00 PM ET",
-   "home": "MIN",
-   "away": "EDM",
-   "forecast": {
-    "home_points": 3.5,
-    "away_points": 2.9,
-    "margin": 0.6,
-    "total": 6.4,
-    "home_win_prob": 0.6046,
-    "margin_p25": -1.1,
-    "margin_p75": 2.3,
-    "total_p25": 4.9,
-    "total_p75": 8.0
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 2.0
-   },
-   "market": {
-    "margin": null,
-    "total": 6.5,
-    "moneyline": [
-     -166.0,
-     138.0
-    ]
-   },
-   "flags": [],
-   "skaters": {
-    "home_avail": 134.5,
-    "away_avail": 103.7,
-    "home_change": 1.7,
-    "away_change": -18.8,
-    "home_out": [],
-    "away_out": []
-   },
-   "goalies": {
-    "home": {
-     "name": "Jesper Wallstedt",
-     "start_prob": 0.6,
-     "status": "Unconfirmed",
-     "quality": 0.13
-    },
-    "away": {
-     "name": "Devon Levi",
-     "start_prob": 0.6,
-     "status": "Unconfirmed",
-     "quality": -0.04
-    }
-   }
-  },
   {
    "game_id": "2026020495",
    "date": "2026-12-08",
@@ -578,7 +13,7 @@
     "away_points": 3.6,
     "margin": -0.4,
     "total": 6.8,
-    "home_win_prob": 0.427,
+    "home_win_prob": 0.4259,
     "margin_p25": -2.1,
     "margin_p75": 1.3,
     "total_p25": 5.2,
@@ -596,22 +31,12 @@
      108.0
     ]
    },
-   "flags": [
-    {
-     "market": "Moneyline",
-     "take": "SEA +108",
-     "why": "model",
-     "hit": 0.528,
-     "n": 36,
-     "gap": "4+ % win-prob",
-     "early": true
-    }
-   ],
+   "flags": [],
    "skaters": {
-    "home_avail": 138.0,
-    "away_avail": 119.7,
-    "home_change": 21.5,
-    "away_change": 5.6,
+    "home_avail": 137.1,
+    "away_avail": 118.8,
+    "home_change": 20.7,
+    "away_change": 4.7,
     "home_out": [],
     "away_out": []
    },
@@ -691,7 +116,7 @@
     "away_points": 2.8,
     "margin": 0.3,
     "total": 6.0,
-    "home_win_prob": 0.5545,
+    "home_win_prob": 0.5546,
     "margin_p25": -1.4,
     "margin_p75": 2.0,
     "total_p25": 4.4,
@@ -759,9 +184,9 @@
    "flags": [],
    "skaters": {
     "home_avail": null,
-    "away_avail": 138.0,
+    "away_avail": 137.1,
     "home_change": null,
-    "away_change": 18.2,
+    "away_change": 17.5,
     "home_out": [],
     "away_out": []
    },
@@ -783,10 +208,10 @@
  ],
  "model_metrics": {
   "n_games": 10101,
-  "margin_mae": 2.142457995243993,
-  "total_mae": 1.840556193988272,
+  "margin_mae": 2.1424731202473426,
+  "total_mae": 1.840549775287646,
   "win_accuracy": 0.5737055737055737,
-  "win_brier": 0.2403541896889893,
+  "win_brier": 0.24035739332124476,
   "seasons": [
    2018,
    2019,
@@ -808,47 +233,47 @@
      "gap": "0\u20134 % win-prob",
      "lo": 0,
      "hi": 4,
-     "n": 42,
-     "won": 25,
-     "lost": 17,
-     "pct": 0.595
+     "n": 43,
+     "won": 27,
+     "lost": 16,
+     "pct": 0.628
     },
     {
      "gap": "4+ % win-prob",
      "lo": 4,
      "hi": 99,
-     "n": 36,
-     "won": 19,
+     "n": 35,
+     "won": 18,
      "lost": 17,
-     "pct": 0.528
+     "pct": 0.514
     },
     {
      "gap": "all games",
      "n": 78,
-     "won": 44,
-     "lost": 34,
-     "pct": 0.564
+     "won": 45,
+     "lost": 33,
+     "pct": 0.577
     }
    ],
-   "moneyline_units": 7.19,
+   "moneyline_units": 8.54,
    "total": [
     {
      "gap": "0\u20130.4 goals",
      "lo": 0,
      "hi": 0.4,
-     "n": 46,
+     "n": 45,
      "won": 19,
-     "lost": 27,
-     "pct": 0.413
+     "lost": 26,
+     "pct": 0.422
     },
     {
      "gap": "0.4+ goals",
      "lo": 0.4,
      "hi": 99,
-     "n": 31,
+     "n": 32,
      "won": 18,
-     "lost": 13,
-     "pct": 0.581
+     "lost": 14,
+     "pct": 0.562
     },
     {
      "gap": "all games",
@@ -870,21 +295,21 @@
      "lo": 0,
      "hi": 0.4,
      "gap": "0\u20130.4 goals",
-     "n": 46,
-     "model_pct": 0.413,
+     "n": 45,
+     "model_pct": 0.422,
      "flag": null,
      "early": true,
-     "hit": 0.587
+     "hit": 0.578
     },
     {
      "lo": 0.4,
      "hi": 99,
      "gap": "0.4+ goals",
-     "n": 31,
-     "model_pct": 0.581,
+     "n": 32,
+     "model_pct": 0.562,
      "flag": "model",
      "early": true,
-     "hit": 0.581
+     "hit": 0.562
     }
    ],
    "moneyline": [
@@ -892,47 +317,47 @@
      "lo": 0,
      "hi": 4,
      "gap": "0\u20134 % win-prob",
-     "n": 42,
-     "model_pct": 0.595,
+     "n": 43,
+     "model_pct": 0.628,
      "flag": null,
      "early": true,
-     "hit": 0.595
+     "hit": 0.628
     },
     {
      "lo": 4,
      "hi": 99,
      "gap": "4+ % win-prob",
-     "n": 36,
-     "model_pct": 0.528,
-     "flag": "model",
+     "n": 35,
+     "model_pct": 0.514,
+     "flag": null,
      "early": true,
-     "hit": 0.528
+     "hit": null
     }
    ]
   },
   "coefficients": {
    "margin": {
-    "rate_margin": 1.072,
+    "rate_margin": 1.07,
     "home_b2b": -0.252,
     "away_b2b": 0.214,
     "rest_diff": 0.044,
-    "goalie_q_diff": 0.639,
+    "goalie_q_diff": 0.64,
     "home_backup": 0.055,
-    "away_backup": -0.046,
+    "away_backup": -0.045,
     "sk_avail_diff": 0.007,
-    "sk_change_diff": 0.003,
-    "sk_avail_diff_na": 0.01,
-    "sk_change_diff_na": 0.01
+    "sk_change_diff": 0.002,
+    "sk_avail_diff_na": 0.012,
+    "sk_change_diff_na": 0.012
    },
    "total": {
-    "rate_total": 0.723,
+    "rate_total": 0.722,
     "home_b2b": -0.03,
     "away_b2b": -0.077,
-    "goalie_q_sum": -0.386,
+    "goalie_q_sum": -0.387,
     "sk_avail_sum": 0.002,
     "sk_change_sum": -0.001,
-    "sk_avail_sum_na": 0.173,
-    "sk_change_sum_na": 0.173
+    "sk_avail_sum_na": 0.192,
+    "sk_change_sum_na": 0.192
    }
   }
  }
