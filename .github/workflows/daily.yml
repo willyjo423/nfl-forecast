@@ -4,9 +4,9 @@ name: Daily
 # out the season and the week on its own.
 on:
   schedule:
-    # 11:00 UTC daily, which is 6 or 7am Eastern depending on the season.
-    # Cron on GitHub is best-effort and can run late when the fleet is busy.
     - cron: "0 11 * * *"
+    # Pregame windows, including international and prime-time games (UTC).
+    - cron: "12,42 12-23,0-4 * * 0,1,4,5,6"
   workflow_dispatch:
     inputs:
       week:
