@@ -7,9 +7,8 @@ name: NBA and NHL forecasts
 # late scratches and goalie confirmations land.
 on:
   schedule:
-    # Cover matinees through late West Coast games, in UTC year-round.
-    - cron: "17 15 * * *"
-    - cron: "7,22,37,52 16-23,0-5 * * *"
+    - cron: "7,22,37,52 8-21 * * *"
+      timezone: "America/Los_Angeles"
   workflow_dispatch:
     inputs:
       sports:
