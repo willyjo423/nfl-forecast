@@ -1,9 +1,9 @@
 {
  "n_games": 9689,
- "margin_mae": 10.882161490127592,
- "total_mae": 14.86325581497235,
- "win_accuracy": 0.655692021880483,
- "win_brier": 0.21541203481806762,
+ "margin_mae": 10.882108107103196,
+ "total_mae": 14.86289112016117,
+ "win_accuracy": 0.6553823924037568,
+ "win_brier": 0.21541650462285244,
  "seasons": [
   2018,
   2019,
@@ -25,28 +25,28 @@
     "gap": "0\u20132 pts",
     "lo": 0,
     "hi": 2,
-    "n": 111,
-    "won": 64,
-    "lost": 47,
-    "pct": 0.577
+    "n": 115,
+    "won": 62,
+    "lost": 53,
+    "pct": 0.539
    },
    {
     "gap": "2\u20134 pts",
     "lo": 2,
     "hi": 4,
-    "n": 85,
+    "n": 82,
     "won": 44,
-    "lost": 41,
-    "pct": 0.518
+    "lost": 38,
+    "pct": 0.537
    },
    {
     "gap": "4\u20136 pts",
     "lo": 4,
     "hi": 6,
-    "n": 41,
-    "won": 18,
+    "n": 40,
+    "won": 17,
     "lost": 23,
-    "pct": 0.439
+    "pct": 0.425
    },
    {
     "gap": "6+ pts",
@@ -60,9 +60,9 @@
    {
     "gap": "all games",
     "n": 264,
-    "won": 142,
-    "lost": 122,
-    "pct": 0.538
+    "won": 139,
+    "lost": 125,
+    "pct": 0.527
    }
   ],
   "total": [
@@ -71,27 +71,27 @@
     "lo": 0,
     "hi": 3,
     "n": 134,
-    "won": 69,
-    "lost": 65,
-    "pct": 0.515
+    "won": 70,
+    "lost": 64,
+    "pct": 0.522
    },
    {
     "gap": "3\u20136 pts",
     "lo": 3,
     "hi": 6,
-    "n": 83,
+    "n": 84,
     "won": 35,
-    "lost": 48,
-    "pct": 0.422
+    "lost": 49,
+    "pct": 0.417
    },
    {
     "gap": "6\u201310 pts",
     "lo": 6,
     "hi": 10,
-    "n": 37,
+    "n": 36,
     "won": 17,
-    "lost": 20,
-    "pct": 0.459
+    "lost": 19,
+    "pct": 0.472
    },
    {
     "gap": "10+ pts",
@@ -105,12 +105,12 @@
    {
     "gap": "all games",
     "n": 264,
-    "won": 126,
-    "lost": 138,
-    "pct": 0.477
+    "won": 127,
+    "lost": 137,
+    "pct": 0.481
    }
   ],
-  "avg_abs_gap_spread": 2.87
+  "avg_abs_gap_spread": 2.85
  },
  "vs_line_last_season": {
   "season": 2025,
@@ -175,19 +175,19 @@
     "gap": "3\u20136 pts",
     "lo": 3,
     "hi": 6,
-    "n": 319,
-    "won": 163,
+    "n": 321,
+    "won": 165,
     "lost": 156,
-    "pct": 0.511
+    "pct": 0.514
    },
    {
     "gap": "6\u201310 pts",
     "lo": 6,
     "hi": 10,
-    "n": 206,
-    "won": 96,
+    "n": 204,
+    "won": 94,
     "lost": 110,
-    "pct": 0.466
+    "pct": 0.461
    },
    {
     "gap": "10+ pts",
@@ -214,8 +214,8 @@
     "lo": 0,
     "hi": 2,
     "gap": "0\u20132 pts",
-    "n": 526,
-    "model_pct": 0.523,
+    "n": 530,
+    "model_pct": 0.515,
     "flag": null,
     "early": false,
     "hit": null
@@ -224,21 +224,21 @@
     "lo": 2,
     "hi": 4,
     "gap": "2\u20134 pts",
-    "n": 415,
-    "model_pct": 0.458,
+    "n": 412,
+    "model_pct": 0.461,
     "flag": "market",
     "early": false,
-    "hit": 0.542
+    "hit": 0.539
    },
    {
     "lo": 4,
     "hi": 6,
     "gap": "4\u20136 pts",
-    "n": 226,
-    "model_pct": 0.465,
+    "n": 225,
+    "model_pct": 0.462,
     "flag": "market",
     "early": false,
-    "hit": 0.535
+    "hit": 0.538
    },
    {
     "lo": 6,
@@ -257,7 +257,7 @@
     "hi": 3,
     "gap": "0\u20133 pts",
     "n": 612,
-    "model_pct": 0.498,
+    "model_pct": 0.5,
     "flag": null,
     "early": false,
     "hit": null
@@ -266,8 +266,8 @@
     "lo": 3,
     "hi": 6,
     "gap": "3\u20136 pts",
-    "n": 402,
-    "model_pct": 0.493,
+    "n": 405,
+    "model_pct": 0.494,
     "flag": null,
     "early": false,
     "hit": null
@@ -276,11 +276,11 @@
     "lo": 6,
     "hi": 10,
     "gap": "6\u201310 pts",
-    "n": 243,
-    "model_pct": 0.465,
+    "n": 240,
+    "model_pct": 0.463,
     "flag": "market",
     "early": false,
-    "hit": 0.535
+    "hit": 0.537
    },
    {
     "lo": 10,
@@ -296,25 +296,25 @@
  },
  "coefficients": {
   "margin": {
-   "rate_margin": 1.12,
+   "rate_margin": 1.121,
    "home_b2b": -2.015,
    "away_b2b": 2.0,
    "rest_diff": 0.175,
-   "dfs_avail_diff": 0.048,
-   "dfs_change_diff": -0.034,
+   "dfs_avail_diff": 0.047,
+   "dfs_change_diff": -0.033,
    "dfs_missing_diff": 0.032,
-   "dfs_avail_diff_na": 0.391,
-   "dfs_change_diff_na": 0.391,
-   "dfs_missing_diff_na": -0.858
+   "dfs_avail_diff_na": 0.396,
+   "dfs_change_diff_na": 0.396,
+   "dfs_missing_diff_na": -0.867
   },
   "total": {
    "rate_total": 0.98,
    "home_b2b": 0.157,
-   "away_b2b": 0.323,
+   "away_b2b": 0.324,
    "dfs_avail_sum": 0.027,
-   "dfs_change_sum": 0.021,
-   "dfs_avail_sum_na": 5.482,
-   "dfs_change_sum_na": 5.482
+   "dfs_change_sum": 0.022,
+   "dfs_avail_sum_na": 5.352,
+   "dfs_change_sum_na": 5.352
   }
  }
 }

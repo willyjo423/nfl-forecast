@@ -1,9 +1,9 @@
 {
  "n_games": 10114,
- "margin_mae": 2.1434124533754693,
- "total_mae": 1.8405697521262105,
- "win_accuracy": 0.5738580185880957,
- "win_brier": 0.24033100515398728,
+ "margin_mae": 2.143486060756713,
+ "total_mae": 1.8405931978495456,
+ "win_accuracy": 0.5728692900929405,
+ "win_brier": 0.24034042867259317,
  "seasons": [
   2018,
   2019,
@@ -25,19 +25,19 @@
     "gap": "0\u20134 % win-prob",
     "lo": 0,
     "hi": 4,
-    "n": 45,
-    "won": 29,
+    "n": 46,
+    "won": 30,
     "lost": 16,
-    "pct": 0.644
+    "pct": 0.652
    },
    {
     "gap": "4+ % win-prob",
     "lo": 4,
     "hi": 99,
-    "n": 45,
-    "won": 19,
+    "n": 44,
+    "won": 18,
     "lost": 26,
-    "pct": 0.422
+    "pct": 0.409
    },
    {
     "gap": "all games",
@@ -53,19 +53,19 @@
     "gap": "0\u20130.4 goals",
     "lo": 0,
     "hi": 0.4,
-    "n": 49,
+    "n": 50,
     "won": 21,
-    "lost": 28,
-    "pct": 0.429
+    "lost": 29,
+    "pct": 0.42
    },
    {
     "gap": "0.4+ goals",
     "lo": 0.4,
     "hi": 99,
-    "n": 41,
+    "n": 40,
     "won": 24,
-    "lost": 17,
-    "pct": 0.585
+    "lost": 16,
+    "pct": 0.6
    },
    {
     "gap": "all games",
@@ -87,21 +87,21 @@
     "lo": 0,
     "hi": 0.4,
     "gap": "0\u20130.4 goals",
-    "n": 49,
-    "model_pct": 0.429,
-    "flag": null,
-    "early": true,
-    "hit": 0.571
+    "n": 50,
+    "model_pct": 0.42,
+    "flag": "market",
+    "early": false,
+    "hit": 0.58
    },
    {
     "lo": 0.4,
     "hi": 99,
     "gap": "0.4+ goals",
-    "n": 41,
-    "model_pct": 0.585,
+    "n": 40,
+    "model_pct": 0.6,
     "flag": "model",
     "early": true,
-    "hit": 0.585
+    "hit": 0.6
    }
   ],
   "moneyline": [
@@ -109,47 +109,47 @@
     "lo": 0,
     "hi": 4,
     "gap": "0\u20134 % win-prob",
-    "n": 45,
-    "model_pct": 0.644,
+    "n": 46,
+    "model_pct": 0.652,
     "flag": null,
     "early": true,
-    "hit": 0.644
+    "hit": 0.652
    },
    {
     "lo": 4,
     "hi": 99,
     "gap": "4+ % win-prob",
-    "n": 45,
-    "model_pct": 0.422,
+    "n": 44,
+    "model_pct": 0.409,
     "flag": "market",
     "early": true,
-    "hit": 0.578
+    "hit": 0.591
    }
   ]
  },
  "coefficients": {
   "margin": {
-   "rate_margin": 1.071,
+   "rate_margin": 1.073,
    "home_b2b": -0.255,
-   "away_b2b": 0.219,
+   "away_b2b": 0.218,
    "rest_diff": 0.042,
-   "goalie_q_diff": 0.637,
-   "home_backup": 0.05,
-   "away_backup": -0.044,
+   "goalie_q_diff": 0.623,
+   "home_backup": 0.046,
+   "away_backup": -0.041,
    "sk_avail_diff": 0.008,
    "sk_change_diff": 0.003,
    "sk_avail_diff_na": 0.009,
    "sk_change_diff_na": 0.009
   },
   "total": {
-   "rate_total": 0.722,
+   "rate_total": 0.721,
    "home_b2b": -0.032,
    "away_b2b": -0.077,
-   "goalie_q_sum": -0.389,
+   "goalie_q_sum": -0.392,
    "sk_avail_sum": 0.003,
    "sk_change_sum": -0.001,
-   "sk_avail_sum_na": 0.274,
-   "sk_change_sum_na": 0.274
+   "sk_avail_sum_na": 0.275,
+   "sk_change_sum_na": 0.275
   }
  }
 }
