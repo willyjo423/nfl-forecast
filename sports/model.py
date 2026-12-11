@@ -27,8 +27,12 @@ from sklearn.linear_model import LogisticRegression, Ridge
 log = logging.getLogger("sports.model")
 
 SETTINGS = {
-    "nba": {"halflife": 45.0, "carry": 0.45, "ridge": 8.0, "window": 500},
-    "nhl": {"halflife": 60.0, "carry": 0.45, "ridge": 25.0, "window": 500},
+    # Tuned on 2018-23 walk-forward, checked on 2024-26 (data/cache results):
+    # 60/0.7 beat 45/0.45 on margin MAE, log loss and winners in both spans.
+    "nba": {"halflife": 60.0, "carry": 0.7, "ridge": 8.0, "window": 500},
+    # NHL ratings want a long memory: 180/0.7 beat 60/0.45 on 2018-23 and on
+    # 2024-26 (log loss 0.6751 vs 0.6779, winners 56.6% vs 55.8%).
+    "nhl": {"halflife": 180.0, "carry": 0.7, "ridge": 25.0, "window": 500},
 }
 
 

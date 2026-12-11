@@ -143,6 +143,7 @@ def run(week: int | None = None, target: date | None = None,
     feat = dfs_link.attach(feat, live=dfs_link.live_week())
     preds = model.predict(feat)
     out = feat.join(preds)
+    out = anchor_to_market(out)
 
     records = [_record(r) for _, r in out.iterrows()]
     records.sort(key=lambda x: (x["kickoff_utc"] or "", x["home_team"]))
@@ -175,6 +176,26 @@ def run(week: int | None = None, target: date | None = None,
         "games": records,
         "model_metrics": metrics,
     }
+
+
+# Win picks lean this much on the model and the rest on the closing spread.
+# 3,981 walk-forward games, 2011-2026: the model alone picked 64.8% of winners,
+# the betting favourite 66.7%; when they disagreed (619 games) the model was
+# right 43.9%. Blending at 0.25 picked 66.4% in 2011-18 and 66.3% in 2019-26,
+# so it holds in both halves. The projected margin and total stay the model's.
+MODEL_WEIGHT = 0.25
+
+
+def anchor_to_market(out: pd.DataFrame) -> pd.DataFrame:
+    from scipy.stats import norm
+    out = out.copy()
+    out["model_win_prob"] = out["home_win_prob"]
+    if "market_margin" not in out:
+        return out
+    have = out["market_margin"].notna()
+    blend = MODEL_WEIGHT * out["pred_margin"] + (1 - MODEL_WEIGHT) * out["market_margin"]
+    out.loc[have, "home_win_prob"] = norm.cdf(blend[have] / out.loc[have, "margin_sigma"])
+    return out
 
 
 def _j(v, digits=1):
@@ -223,6 +244,7 @@ def _record(r) -> dict:
             "margin": round(margin, 1),
             "total": round(total, 1),
             "home_win_prob": round(float(r["home_win_prob"]), 4),
+            "model_win_prob": round(float(r.get("model_win_prob", r["home_win_prob"])), 4),
             "sigma": round(sigma, 1),
             "margin_p25": round(p25, 1),
             "margin_p75": round(p75, 1),

@@ -53,6 +53,11 @@ def load_games(sport: str, today: dt.date) -> pd.DataFrame:
 # model was right 4 of 19, and log loss improved steadily as weight moved to the
 # market (1.0: 0.645, 0.5: 0.642, 0.25: 0.641, 0.0: 0.641).
 NHL_MODEL_WEIGHT = 0.25
+# NBA win picks lean this much on the model and the rest on the spread. On the
+# 1,248 NBA games with saved lines (2025-26 and this season), walk-forward:
+# model alone picked 67.2% / 65.2% of winners, spread alone 69.0% / 65.5%,
+# an even blend 69.3% / 66.7% - best or tied in both seasons.
+NBA_MODEL_WEIGHT = 0.5
 # NBA totals: subtract the model's running over-projection this season.
 # Published boards ran +4.1 pts above the final on average and leaned Over in
 # 78% of games (45.5% hit). A walk-forward fix using only earlier nights went
@@ -67,7 +72,8 @@ def _no_vig(mh, ma):
     return ih / (ih + ia)
 
 
-def calibrate(sport: str, pred: pd.DataFrame, oos: pd.DataFrame, season: int, metrics: dict) -> pd.DataFrame:
+def calibrate(sport: str, pred: pd.DataFrame, oos: pd.DataFrame, season: int, metrics: dict,
+              fit: dict | None = None) -> pd.DataFrame:
     """Season-level corrections that held up over the season, not one night."""
     if not len(pred):
         return pred
@@ -81,6 +87,13 @@ def calibrate(sport: str, pred: pd.DataFrame, oos: pd.DataFrame, season: int, me
             for c in ("pred_total", "total_p25", "total_p75"):
                 pred[c] = pred[c] + off
             metrics["total_offset"] = {"points": round(off, 2), "games": n}
+    if sport == "nba" and fit is not None and "line_margin" in pred:
+        have = pred["line_margin"].notna()
+        if have.any():
+            blend = (NBA_MODEL_WEIGHT * pred.loc[have, "pred_margin"]
+                     + (1 - NBA_MODEL_WEIGHT) * pred.loc[have, "line_margin"].astype(float))
+            pred.loc[have, "home_win_prob"] = fit["lr"].predict_proba(blend.to_numpy().reshape(-1, 1))[:, 1]
+        metrics["win_prob_blend"] = {"model_weight": NBA_MODEL_WEIGHT, "rest": "spread"}
     if sport == "nhl":
         mh, ma = pred["ml_home"], pred["ml_away"]
         have = mh.notna() & ma.notna()
@@ -159,7 +172,7 @@ def main(argv=None) -> int:
             if v is not None and (c.startswith("ml") or pd.isna(r.get(c))):
                 up.at[i, c] = v
     pred = M.predict(fit, up) if len(up) else up
-    pred = calibrate(sport, pred, chosen, F.season_of(today), metrics)
+    pred = calibrate(sport, pred, chosen, F.season_of(today), metrics, fit)
     payload = R.payload(sport, pred, metrics, tonight, now)
     (ROOT / "docs" / f"{sport}.json").write_text(json.dumps(payload, indent=1, default=str))
     (ROOT / "docs" / f"{sport}.html").write_text(R.page(sport, payload))

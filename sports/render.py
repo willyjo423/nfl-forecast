@@ -51,6 +51,7 @@ def payload(sport: str, pred, metrics: dict, tonight: dict, now: dt.datetime) ->
              "forecast": {"home_points": round(hp, nd), "away_points": round(ap, nd),
                           "margin": round(m, 1), "total": round(tot, 1),
                           "home_win_prob": round(float(r["home_win_prob"]), 4),
+                          "model_win_prob": round(float(r.get("model_win_prob", r["home_win_prob"])), 4),
                           "margin_p25": round(float(r["margin_p25"]), 1),
                           "margin_p75": round(float(r["margin_p75"]), 1),
                           "total_p25": round(float(r["total_p25"]), 1),
