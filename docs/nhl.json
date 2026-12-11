@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated_at": "2026-12-11T02:39:52.674533-05:00",
+ "generated_at": "2026-12-11T05:39:25.840826-05:00",
  "games": [
   {
    "game_id": "2026020510",
@@ -13,7 +13,7 @@
     "away_points": 3.0,
     "margin": -0.1,
     "total": 6.0,
-    "home_win_prob": 0.4862,
+    "home_win_prob": 0.4857,
     "margin_p25": -1.7,
     "margin_p75": 1.6,
     "total_p25": 4.5,
@@ -61,9 +61,9 @@
    "forecast": {
     "home_points": 3.3,
     "away_points": 2.7,
-    "margin": 0.6,
+    "margin": 0.5,
     "total": 6.0,
-    "home_win_prob": 0.5919,
+    "home_win_prob": 0.5911,
     "margin_p25": -1.1,
     "margin_p75": 2.2,
     "total_p25": 4.4,
@@ -111,9 +111,9 @@
    "forecast": {
     "home_points": 3.6,
     "away_points": 2.3,
-    "margin": 1.3,
+    "margin": 1.2,
     "total": 5.9,
-    "home_win_prob": 0.7046,
+    "home_win_prob": 0.7029,
     "margin_p25": -0.4,
     "margin_p75": 2.9,
     "total_p25": 4.3,
@@ -148,7 +148,7 @@
      "name": "Ilya Sorokin",
      "start_prob": 1.0,
      "status": "Confirmed",
-     "quality": 0.23
+     "quality": 0.24
     }
    }
   },
@@ -163,9 +163,9 @@
     "away_points": 3.6,
     "margin": -0.7,
     "total": 6.5,
-    "home_win_prob": 0.3705,
+    "home_win_prob": 0.3671,
     "margin_p25": -2.4,
-    "margin_p75": 1.0,
+    "margin_p75": 0.9,
     "total_p25": 4.9,
     "total_p75": 8.0
    },
@@ -192,13 +192,13 @@
      "name": "Yaroslav Askarov",
      "start_prob": null,
      "status": "regular starter",
-     "quality": -0.16
+     "quality": -0.17
     },
     "away": {
      "name": "Darcy Kuemper",
      "start_prob": null,
      "status": "regular starter",
-     "quality": 0.02
+     "quality": 0.03
     }
    }
   },
@@ -213,7 +213,7 @@
     "away_points": 3.6,
     "margin": -0.6,
     "total": 6.6,
-    "home_win_prob": 0.3913,
+    "home_win_prob": 0.3922,
     "margin_p25": -2.3,
     "margin_p75": 1.1,
     "total_p25": 5.1,
@@ -248,7 +248,7 @@
      "name": "Connor Hellebuyck",
      "start_prob": null,
      "status": "regular starter",
-     "quality": 0.18
+     "quality": 0.17
     }
    }
   },
@@ -263,8 +263,8 @@
     "away_points": 3.1,
     "margin": -0.2,
     "total": 6.0,
-    "home_win_prob": 0.4677,
-    "margin_p25": -1.8,
+    "home_win_prob": 0.4641,
+    "margin_p25": -1.9,
     "margin_p75": 1.5,
     "total_p25": 4.5,
     "total_p75": 7.6
@@ -292,13 +292,13 @@
      "name": "Jet Greaves",
      "start_prob": 1.0,
      "status": "Confirmed",
-     "quality": 0.19
+     "quality": 0.17
     },
     "away": {
      "name": "Jacob Fowler",
      "start_prob": 1.0,
      "status": "Confirmed",
-     "quality": 0.1
+     "quality": 0.12
     }
    }
   },
@@ -313,7 +313,7 @@
     "away_points": 2.9,
     "margin": 0.7,
     "total": 6.5,
-    "home_win_prob": 0.6153,
+    "home_win_prob": 0.6159,
     "margin_p25": -1.0,
     "margin_p75": 2.4,
     "total_p25": 4.9,
@@ -363,7 +363,7 @@
     "away_points": 3.2,
     "margin": 0.1,
     "total": 6.5,
-    "home_win_prob": 0.5146,
+    "home_win_prob": 0.5152,
     "margin_p25": -1.6,
     "margin_p75": 1.8,
     "total_p25": 5.0,
@@ -413,7 +413,7 @@
     "away_points": 3.4,
     "margin": 0.2,
     "total": 7.1,
-    "home_win_prob": 0.5327,
+    "home_win_prob": 0.5334,
     "margin_p25": -1.5,
     "margin_p75": 1.9,
     "total_p25": 5.5,
@@ -463,7 +463,7 @@
     "away_points": 3.2,
     "margin": -0.2,
     "total": 6.2,
-    "home_win_prob": 0.4536,
+    "home_win_prob": 0.4541,
     "margin_p25": -1.9,
     "margin_p75": 1.5,
     "total_p25": 4.7,
@@ -498,7 +498,7 @@
      "name": "Carter Hart",
      "start_prob": 1.0,
      "status": "Confirmed",
-     "quality": -0.0
+     "quality": -0.01
     }
    }
   },
@@ -513,7 +513,7 @@
     "away_points": 3.1,
     "margin": 0.0,
     "total": 6.3,
-    "home_win_prob": 0.5018,
+    "home_win_prob": 0.5021,
     "margin_p25": -1.7,
     "margin_p75": 1.7,
     "total_p25": 4.8,
@@ -609,11 +609,11 @@
    "home": "CHI",
    "away": "UTA",
    "forecast": {
-    "home_points": 3.0,
+    "home_points": 3.1,
     "away_points": 3.5,
     "margin": -0.5,
     "total": 6.6,
-    "home_win_prob": 0.411,
+    "home_win_prob": 0.412,
     "margin_p25": -2.2,
     "margin_p75": 1.2,
     "total_p25": 5.0,
@@ -648,7 +648,7 @@
      "name": "Karel Vejmelka",
      "start_prob": 0.85,
      "status": "Likely",
-     "quality": -0.07
+     "quality": -0.08
     }
    }
   },
@@ -663,7 +663,7 @@
     "away_points": 2.9,
     "margin": 0.1,
     "total": 5.9,
-    "home_win_prob": 0.5145,
+    "home_win_prob": 0.5129,
     "margin_p25": -1.6,
     "margin_p75": 1.8,
     "total_p25": 4.4,
@@ -692,7 +692,7 @@
      "name": "Jake Oettinger",
      "start_prob": null,
      "status": "regular starter",
-     "quality": 0.16
+     "quality": 0.15
     },
     "away": {
      "name": "Joel Hofer",
@@ -713,7 +713,7 @@
     "away_points": 3.0,
     "margin": 0.5,
     "total": 6.6,
-    "home_win_prob": 0.5894,
+    "home_win_prob": 0.5892,
     "margin_p25": -1.2,
     "margin_p75": 2.2,
     "total_p25": 5.1,
@@ -763,7 +763,7 @@
     "away_points": 2.8,
     "margin": 0.9,
     "total": 6.5,
-    "home_win_prob": 0.6496,
+    "home_win_prob": 0.6503,
     "margin_p25": -0.8,
     "margin_p75": 2.6,
     "total_p25": 4.9,
@@ -792,13 +792,13 @@
      "name": "Darcy Kuemper",
      "start_prob": null,
      "status": "regular starter",
-     "quality": 0.02
+     "quality": 0.03
     },
     "away": {
      "name": "Leevi Merilainen",
      "start_prob": 0.85,
      "status": "Likely",
-     "quality": -0.2
+     "quality": -0.19
     }
    }
   },
@@ -813,7 +813,7 @@
     "away_points": 3.8,
     "margin": -0.9,
     "total": 6.7,
-    "home_win_prob": 0.3437,
+    "home_win_prob": 0.3431,
     "margin_p25": -2.6,
     "margin_p75": 0.8,
     "total_p25": 5.2,
@@ -848,17 +848,17 @@
      "name": "Juuse Saros",
      "start_prob": 0.6,
      "status": "Unconfirmed",
-     "quality": 0.03
+     "quality": 0.04
     }
    }
   }
  ],
  "model_metrics": {
   "n_games": 10125,
-  "margin_mae": 2.1437874220074673,
-  "total_mae": 1.84064757196743,
-  "win_accuracy": 0.5725432098765432,
-  "win_brier": 0.24033023953671237,
+  "margin_mae": 2.1437409523787347,
+  "total_mae": 1.8406295564996558,
+  "win_accuracy": 0.572641975308642,
+  "win_brier": 0.2403256155598379,
   "seasons": [
    2018,
    2019,
@@ -880,29 +880,29 @@
      "gap": "0\u20134 % win-prob",
      "lo": 0,
      "hi": 4,
-     "n": 53,
+     "n": 51,
      "won": 30,
-     "lost": 23,
-     "pct": 0.566
+     "lost": 21,
+     "pct": 0.588
     },
     {
      "gap": "4+ % win-prob",
      "lo": 4,
      "hi": 99,
-     "n": 48,
-     "won": 20,
-     "lost": 28,
-     "pct": 0.417
+     "n": 50,
+     "won": 21,
+     "lost": 29,
+     "pct": 0.42
     },
     {
      "gap": "all games",
      "n": 101,
-     "won": 50,
-     "lost": 51,
-     "pct": 0.495
+     "won": 51,
+     "lost": 50,
+     "pct": 0.505
     }
    ],
-   "moneyline_units": 0.2,
+   "moneyline_units": 2.05,
    "total": [
     {
      "gap": "0\u20130.4 goals",
@@ -964,33 +964,33 @@
      "lo": 0,
      "hi": 4,
      "gap": "0\u20134 % win-prob",
-     "n": 53,
-     "model_pct": 0.566,
+     "n": 51,
+     "model_pct": 0.588,
      "flag": "model",
      "early": false,
-     "hit": 0.566
+     "hit": 0.588
     },
     {
      "lo": 4,
      "hi": 99,
      "gap": "4+ % win-prob",
-     "n": 48,
-     "model_pct": 0.417,
+     "n": 50,
+     "model_pct": 0.42,
      "flag": "market",
-     "early": true,
-     "hit": 0.583
+     "early": false,
+     "hit": 0.58
     }
    ]
   },
   "coefficients": {
    "margin": {
     "rate_margin": 1.074,
-    "home_b2b": -0.254,
+    "home_b2b": -0.255,
     "away_b2b": 0.219,
     "rest_diff": 0.042,
-    "goalie_q_diff": 0.621,
-    "home_backup": 0.043,
-    "away_backup": -0.042,
+    "goalie_q_diff": 0.626,
+    "home_backup": 0.046,
+    "away_backup": -0.04,
     "sk_avail_diff": 0.008,
     "sk_change_diff": 0.003,
     "sk_avail_diff_na": 0.009,
@@ -999,12 +999,12 @@
    "total": {
     "rate_total": 0.721,
     "home_b2b": -0.031,
-    "away_b2b": -0.076,
-    "goalie_q_sum": -0.376,
+    "away_b2b": -0.077,
+    "goalie_q_sum": -0.379,
     "sk_avail_sum": 0.003,
     "sk_change_sum": -0.001,
-    "sk_avail_sum_na": 0.271,
-    "sk_change_sum_na": 0.271
+    "sk_avail_sum_na": 0.273,
+    "sk_change_sum_na": 0.273
    }
   }
  }
