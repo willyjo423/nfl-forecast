@@ -47,6 +47,51 @@ def load_games(sport: str, today: dt.date) -> pd.DataFrame:
     return g.drop_duplicates("game_id", keep="last")
 
 
+# NHL win picks lean this much on the model; the rest on the moneyline's no-vig
+# probability. Graded on the season's published boards (Nov 22 - Dec 10, 130
+# games with a line): when the model and the market disagreed on the winner the
+# model was right 4 of 19, and log loss improved steadily as weight moved to the
+# market (1.0: 0.645, 0.5: 0.642, 0.25: 0.641, 0.0: 0.641).
+NHL_MODEL_WEIGHT = 0.25
+# NBA totals: subtract the model's running over-projection this season.
+# Published boards ran +4.1 pts above the final on average and leaned Over in
+# 78% of games (45.5% hit). A walk-forward fix using only earlier nights went
+# 46-43 on the same games the raw model went 41-49. Shrunk toward zero until
+# the season has enough games: offset * n / (n + SHRINK).
+TOTAL_SHRINK = 100
+
+
+def _no_vig(mh, ma):
+    ih = -mh / (-mh + 100) if mh < 0 else 100 / (mh + 100)
+    ia = -ma / (-ma + 100) if ma < 0 else 100 / (ma + 100)
+    return ih / (ih + ia)
+
+
+def calibrate(sport: str, pred: pd.DataFrame, oos: pd.DataFrame, season: int, metrics: dict) -> pd.DataFrame:
+    """Season-level corrections that held up over the season, not one night."""
+    if not len(pred):
+        return pred
+    pred = pred.copy()
+    pred["model_win_prob"] = pred["home_win_prob"]
+    if sport == "nba" and len(oos):
+        cur = oos[oos["season"] == season]
+        n = len(cur)
+        if n:
+            off = float((cur["total"] - cur["pred_total"]).mean()) * n / (n + TOTAL_SHRINK)
+            for c in ("pred_total", "total_p25", "total_p75"):
+                pred[c] = pred[c] + off
+            metrics["total_offset"] = {"points": round(off, 2), "games": n}
+    if sport == "nhl":
+        mh, ma = pred["ml_home"], pred["ml_away"]
+        have = mh.notna() & ma.notna()
+        mk = pd.Series(np.nan, index=pred.index)
+        mk[have] = [_no_vig(float(h), float(a)) for h, a in zip(mh[have], ma[have])]
+        pred.loc[have, "home_win_prob"] = (NHL_MODEL_WEIGHT * pred.loc[have, "model_win_prob"]
+                                           + (1 - NHL_MODEL_WEIGHT) * mk[have])
+        metrics["win_prob_blend"] = {"model_weight": NHL_MODEL_WEIGHT, "rest": "moneyline, no-vig"}
+    return pred
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--sport", choices=("nba", "nhl"), required=True)
@@ -114,6 +159,7 @@ def main(argv=None) -> int:
             if v is not None and (c.startswith("ml") or pd.isna(r.get(c))):
                 up.at[i, c] = v
     pred = M.predict(fit, up) if len(up) else up
+    pred = calibrate(sport, pred, chosen, F.season_of(today), metrics)
     payload = R.payload(sport, pred, metrics, tonight, now)
     (ROOT / "docs" / f"{sport}.json").write_text(json.dumps(payload, indent=1, default=str))
     (ROOT / "docs" / f"{sport}.html").write_text(R.page(sport, payload))

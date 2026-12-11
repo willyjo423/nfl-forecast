@@ -107,7 +107,8 @@ def _flags(sport: str, r: dict, table: dict) -> list[dict]:
     if sport == "nhl" and mh is not None and ma is not None and not (isinstance(mh, float) and np.isnan(mh)):
         ih = -mh / (-mh + 100) if mh < 0 else 100 / (mh + 100)
         ia = -ma / (-ma + 100) if ma < 0 else 100 / (ma + 100)
-        edge = (float(r["home_win_prob"]) - ih / (ih + ia)) * 100
+        # the flag table was graded on the model's own edge, before the market blend
+        edge = (float(r.get("model_win_prob", r["home_win_prob"])) - ih / (ih + ia)) * 100
         row = VL.flag_for(table, "moneyline", edge)
         if row:
             model_home = edge > 0
