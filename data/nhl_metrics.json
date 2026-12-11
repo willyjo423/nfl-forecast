@@ -1,9 +1,9 @@
 {
  "n_games": 10125,
- "margin_mae": 2.1437830912696176,
- "total_mae": 1.8406410591467168,
- "win_accuracy": 0.5735308641975309,
- "win_brier": 0.24033683969714814,
+ "margin_mae": 2.143783033200972,
+ "total_mae": 1.8406410530092328,
+ "win_accuracy": 0.5736296296296296,
+ "win_brier": 0.24033683215354432,
  "seasons": [
   2018,
   2019,
@@ -151,5 +151,9 @@
    "sk_avail_sum_na": 0.273,
    "sk_change_sum_na": 0.273
   }
+ },
+ "win_prob_blend": {
+  "model_weight": 0.25,
+  "rest": "moneyline, no-vig"
  }
 }

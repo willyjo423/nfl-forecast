@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated_at": "2026-12-11T07:00:19.814382-05:00",
+ "generated_at": "2026-12-11T15:51:45.492738-05:00",
  "games": [
   {
    "game_id": "2026020510",
@@ -13,7 +13,7 @@
     "away_points": 3.1,
     "margin": 0.1,
     "total": 6.2,
-    "home_win_prob": 0.5049,
+    "home_win_prob": 0.5142,
     "margin_p25": -1.6,
     "margin_p75": 1.7,
     "total_p25": 4.6,
@@ -85,7 +85,7 @@
     "away_points": 2.7,
     "margin": 0.8,
     "total": 6.2,
-    "home_win_prob": 0.6335,
+    "home_win_prob": 0.6316,
     "margin_p25": -0.9,
     "margin_p75": 2.5,
     "total_p25": 4.7,
@@ -157,7 +157,7 @@
     "away_points": 2.0,
     "margin": 2.2,
     "total": 6.2,
-    "home_win_prob": 0.8238,
+    "home_win_prob": 0.7804,
     "margin_p25": 0.5,
     "margin_p75": 3.9,
     "total_p25": 4.7,
@@ -229,7 +229,7 @@
     "away_points": 3.8,
     "margin": -0.8,
     "total": 6.7,
-    "home_win_prob": 0.3543,
+    "home_win_prob": 0.425,
     "margin_p25": -2.5,
     "margin_p75": 0.9,
     "total_p25": 5.2,
@@ -943,10 +943,10 @@
  ],
  "model_metrics": {
   "n_games": 10125,
-  "margin_mae": 2.1437830912696176,
-  "total_mae": 1.8406410591467168,
-  "win_accuracy": 0.5735308641975309,
-  "win_brier": 0.24033683969714814,
+  "margin_mae": 2.143783033200972,
+  "total_mae": 1.8406410530092328,
+  "win_accuracy": 0.5736296296296296,
+  "win_brier": 0.24033683215354432,
   "seasons": [
    2018,
    2019,
@@ -1094,6 +1094,10 @@
     "sk_avail_sum_na": 0.273,
     "sk_change_sum_na": 0.273
    }
+  },
+  "win_prob_blend": {
+   "model_weight": 0.25,
+   "rest": "moneyline, no-vig"
   }
  }
 }
