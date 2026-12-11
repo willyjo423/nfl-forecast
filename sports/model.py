@@ -129,6 +129,26 @@ def add_rest(g: pd.DataFrame) -> pd.DataFrame:
 # --------------------------------------------------------------- stage two
 BASE = ["rate_margin", "home_b2b", "away_b2b", "rest_diff"]
 BASE_T = ["rate_total", "home_b2b", "away_b2b"]
+# Playoff basketball is slower and tighter, and the ratings - built mostly on
+# the regular season - cannot know it: walk-forward 2018-26 without the DFS
+# layer, NBA playoff totals were over-projected by 7-20 points every spring and
+# the playoff total MAE was 16.3. One indicator in the totals model brings that
+# to 14.6 and the all-games total MAE from 14.87 to 14.78 (paired t = -6.1 over
+# 9,700 games). Margin: no measurable change (t = -0.8), so it is left out. NHL:
+# no change on either (t = -0.7), so the NHL models do not get it.
+# Keeping playoff games out of the ratings solve instead was worse (t = +3.1).
+EXTRA_T = {"nba": ["playoff_f"], "nhl": []}
+
+
+def base_cols(sport: str | None) -> tuple[list[str], list[str]]:
+    return BASE, BASE_T + EXTRA_T.get(sport or "", [])
+
+
+def _playoff(df: pd.DataFrame) -> pd.DataFrame:
+    if "playoff_f" not in df:
+        po = df["playoff"] if "playoff" in df else pd.Series(False, index=df.index)
+        df = df.assign(playoff_f=po.astype(str).str.lower().isin(["true", "1"]).astype(float))
+    return df
 
 
 def _X(df, cols):
@@ -141,8 +161,9 @@ def _X(df, cols):
 
 
 def walk_forward(df: pd.DataFrame, extra_m: list[str], extra_t: list[str],
-                 min_seasons: int = 2) -> pd.DataFrame:
+                 min_seasons: int = 2, sport: str | None = None) -> pd.DataFrame:
     """Out-of-sample predictions, one season at a time."""
+    df = _playoff(df)
     d = df[df["done"].astype(bool) & df["rate_margin"].notna() & (df["rate_games"] >= 5)].copy()
     d["margin"] = d["home_pts"] - d["away_pts"]
     d["total"] = d["home_pts"] + d["away_pts"]
@@ -154,7 +175,8 @@ def walk_forward(df: pd.DataFrame, extra_m: list[str], extra_t: list[str],
         tr, te = d[d["season"] < s], d[d["season"] == s]
         if len(tr) < 500 or te.empty:
             continue
-        cm, ct = BASE + extra_m, BASE_T + extra_t
+        bm, bt = base_cols(sport)
+        cm, ct = bm + extra_m, bt + extra_t
         Xtr, Xte = _X(tr, cm), _X(te, cm).reindex(columns=_X(tr, cm).columns, fill_value=0.0)
         mm = Ridge(alpha=1.0).fit(Xtr, tr["margin"])
         Ttr, Tte = _X(tr, ct), _X(te, ct).reindex(columns=_X(tr, ct).columns, fill_value=0.0)
@@ -164,7 +186,7 @@ def walk_forward(df: pd.DataFrame, extra_m: list[str], extra_t: list[str],
         p["pred_total"] = mt.predict(Tte)
         ptr = mm.predict(Xtr)
         win = (tr["margin"] > 0).astype(int)
-        lr = LogisticRegression(C=1.0).fit(ptr.reshape(-1, 1), win)
+        lr = LogisticRegression().fit(ptr.reshape(-1, 1), win)
         p["home_win_prob"] = lr.predict_proba(p[["pred_margin"]].to_numpy())[:, 1]
         out.append(p)
     return pd.concat(out) if out else pd.DataFrame()
@@ -222,16 +244,18 @@ def adopt(cmp: dict, tgt: str) -> bool:
     return bool(r.get("t", 0) <= -2 and all(x[0] < 0 for x in hv))
 
 
-def fit_final(df: pd.DataFrame, extra_m: list[str], extra_t: list[str]):
+def fit_final(df: pd.DataFrame, extra_m: list[str], extra_t: list[str], sport: str | None = None):
+    df = _playoff(df)
     d = df[df["done"].astype(bool) & df["rate_margin"].notna() & (df["rate_games"] >= 5)].copy()
     d["margin"] = d["home_pts"] - d["away_pts"]
     d["total"] = d["home_pts"] + d["away_pts"]
-    cm, ct = BASE + extra_m, BASE_T + extra_t
+    bm, bt = base_cols(sport)
+    cm, ct = bm + extra_m, bt + extra_t
     Xm, Xt = _X(d, cm), _X(d, ct)
     mm = Ridge(alpha=1.0).fit(Xm, d["margin"])
     mt = Ridge(alpha=1.0).fit(Xt, d["total"])
     pm = mm.predict(Xm)
-    lr = LogisticRegression(C=1.0).fit(pm.reshape(-1, 1), (d["margin"] > 0).astype(int))
+    lr = LogisticRegression().fit(pm.reshape(-1, 1), (d["margin"] > 0).astype(int))
     sig_m = float(np.std(d["margin"] - pm))
     sig_t = float(np.std(d["total"] - mt.predict(Xt)))
     return {"m": mm, "t": mt, "lr": lr, "cols_m": list(Xm.columns), "cols_t": list(Xt.columns),
@@ -241,6 +265,7 @@ def fit_final(df: pd.DataFrame, extra_m: list[str], extra_t: list[str]):
 
 
 def predict(fit: dict, rows: pd.DataFrame) -> pd.DataFrame:
+    rows = _playoff(rows)
     Xm = _X(rows, fit["cm"]).reindex(columns=fit["cols_m"], fill_value=0.0)
     Xt = _X(rows, fit["ct"]).reindex(columns=fit["cols_t"], fill_value=0.0)
     out = rows.copy()

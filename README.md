@@ -46,7 +46,8 @@ afterwards, since finished seasons are cached.
 
 ```
 pip install -r requirements.txt
-python test_data.py && python test_model.py   # 114 offline checks, no network
+python test_data.py && python test_model.py   # NFL: offline checks, no network
+python test_sports.py                          # NBA/NHL: offline checks, no network
 python selftest.py --pbp 2024                 # what the live data actually contains
 python build.py                               # measure and train
 ```
@@ -222,8 +223,40 @@ the two disagreed, and the truncated one was right.
 | `fixtures.py` | a synthetic nflverse with planted ground truth |
 | `test_data.py` | 51 offline checks of the data layer |
 | `test_model.py` | 63 offline checks of the modelling layers, including leakage |
+| `sports/` | the NBA and NHL forecasts: ratings, rest, DFS layer, market blend, pages |
+| `test_sports.py` | offline checks of `sports/`: ratings leakage, playoff totals, flag significance |
 
 ---
+
+## Flags have to beat chance, not just break-even
+
+The pages flag a play when the model-vs-line gap falls in a range where one
+side of the line has won more than break-even. The first version of that rule
+was "52.4% or better over 50+ games" (4+ for the NHL). It was checking four
+ranges per market, from both sides, every night, and a simulation on the NBA's
+own range sizes shows a model with **no edge at all** clears that bar somewhere
+on 99% of nights. Every flag on the 2026-12-11 boards was of that kind: the
+best, NBA spreads at 2-4 points on the market side, was 53.2% over 406 games,
+which is 1.3 standard errors from a coin.
+
+A range is now flagged only when the lower end of a one-sided Wilson interval
+on its hit rate clears 52.4%, with 5% split across every range and side tested
+(Bonferroni). Under that rule a no-edge model flags on under 5% of nights, and
+`test_sports.py` checks exactly that. When nothing qualifies the page says so,
+with the nearest miss and its lower bound, instead of showing an empty list.
+Over 1,000 games a range needs roughly 56% to qualify.
+
+## NBA playoff totals
+
+The ratings are built mostly on the regular season, and playoff basketball is
+slower. Walk-forward 2018-26, NBA playoff totals were over-projected by 7-20
+points every spring. One playoff indicator in the totals model takes the
+playoff total MAE from 16.3 to 14.6 and the all-games total MAE from 14.87 to
+14.78 (paired t = -6.1 over 9,700 games). It did nothing measurable for NBA
+margins or for either NHL target, so it is used for NBA totals only. Two other
+ideas were measured and dropped: keeping playoff games out of the ratings
+solve (totals worse, t = +3.1) and removing the NHL shootout goal from the
+ratings (no change).
 
 ## Leakage
 

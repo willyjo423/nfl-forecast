@@ -43,6 +43,7 @@ def load_games(sport: str, today: dt.date) -> pd.DataFrame:
     g = pd.concat(frames, ignore_index=True)
     g["done"] = g["done"].astype(str).str.lower().isin(["true", "1"])
     g["neutral"] = g["neutral"].astype(str).str.lower().isin(["true", "1"])
+    g["playoff"] = g["playoff"].astype(str).str.lower().isin(["true", "1"])
     g["game_id"] = g["game_id"].astype(str)
     return g.drop_duplicates("game_id", keep="last")
 
@@ -136,7 +137,7 @@ def main(argv=None) -> int:
         label = "DFS skater strength + starting goalie (DFS confirmations + his record)"
 
     # ---- the DFS layer is always part of the model
-    chosen = M.walk_forward(g, extra_m, extra_t)
+    chosen = M.walk_forward(g, extra_m, extra_t, sport=sport)
     metrics = M.evaluate(chosen)
     metrics["dfs_layer"] = label
     try:
@@ -144,15 +145,15 @@ def main(argv=None) -> int:
         cur = F.season_of(today)
         metrics["vs_line"] = VL.report(sport, chosen, cur, today)
         metrics["vs_line_last_season"] = VL.report(sport, chosen, cur - 1, today)
-        # NHL lines are only saved since Nov 18: flag early (4+ games), marked EARLY
-        metrics["flags"] = VL.flag_table(metrics["vs_line"], metrics["vs_line_last_season"],
-                                         min_games=4 if sport == "nhl" else VL.MIN_GAMES)
+        # No small-sample override for the NHL: a 4-game "flag" was a coin
+        # flip with a badge on it. Short histories simply flag nothing yet.
+        metrics["flags"] = VL.flag_table(metrics["vs_line"], metrics["vs_line_last_season"])
     except Exception as exc:                                   # noqa: BLE001
         log.warning("vs-line report failed: %s", exc)
     print(json.dumps({k: v for k, v in metrics.items() if isinstance(v, (int, float))}, indent=1))
 
     # ---- final model and the slate
-    fit = M.fit_final(g, extra_m, extra_t)
+    fit = M.fit_final(g, extra_m, extra_t, sport=sport)
     metrics["coefficients"] = {"margin": {k: float(v) for k, v in fit["coef_m"].items()},
                                "total": {k: float(v) for k, v in fit["coef_t"].items()}}
     up = g[~g["done"] & (g["date"] >= today.isoformat())

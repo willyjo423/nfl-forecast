@@ -376,13 +376,7 @@ def render(payload: dict, standalone: bool = True) -> str:
         cells.append(("Winner picked", f'{m["win_accuracy"] * 100:.0f}%'))
     strip = '<div class="strip">' + "".join(f"<div>{_e(k)}<b>{_e(v)}</b></div>" for k, v in cells) + "</div>"
     flagged = [(g, x) for g in games for x in (g.get("flags") or [])]
-    if flagged:
-        strip += ('<div class="note" style="border-left-color:var(--good)"><b>Flagged plays</b> &mdash; games whose '
-                  'model-vs-line gap is in a range where one side has hit above 52.4% (this season + last, 50+ games):'
-                  + "".join(f'<div style="margin-top:6px">{_e(g["away_team"])} at {_e(g["home_team"])} &middot; '
-                            f'<b>{_e(x["take"])}</b> ({_e(x["market"])}, {x["hit"] * 100:.1f}% / {x["n"]} games'
-                            f'{", market side" if x["why"] == "market" else ""})</div>' for g, x in flagged)
-                  + '</div>')
+    strip += SR.flag_note(flagged, m.get("flags"), "away_team", "home_team")
     strip += SR._record(m.get("vs_line"), "This season") + SR._record(m.get("vs_line_last_season"), "Last season")
     driver = ("Driven by the DFS models: each team's skill-player strength this week from the NFL-DFS "
               "projections (QB1, 2 RB, 3 WR, TE1), on top of team ratings, quarterbacks, rest and weather.")

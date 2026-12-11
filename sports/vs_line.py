@@ -169,13 +169,40 @@ def report(sport: str, oos: pd.DataFrame, season: int, today: dt.date) -> dict:
 
 BREAKEVEN = 0.524
 MIN_GAMES = 50
+# A flag is a claim that one side of the line wins more than break-even. It
+# has to survive the fact that every market's gap ranges are checked at once,
+# from both sides: with 8 ranges, a model with no edge at all clears "52.4%
+# over 50+ games" somewhere on 99% of nights (simulated on the NBA's own range
+# sizes, 2026-12-11). So a range is flagged only when the lower end of a
+# one-sided confidence interval on its hit rate is above break-even, with the
+# confidence level split across every range and side being tested (Bonferroni).
+ALPHA = 0.05
 
 
-def flag_table(*reports: dict, min_games: int = MIN_GAMES) -> dict:
-    """Combine seasons: per market and gap range, which side has hit and how
-    often. A range is flagged when one side beat break-even (52.4%) over at
-    least 50 games - the model's side, or the market's side when the model's
-    lean lost often enough."""
+def _z(alpha: float) -> float:
+    from scipy.stats import norm
+    return float(norm.ppf(1 - alpha))
+
+
+def wilson_lower(won: int, n: int, z: float) -> float:
+    """Lower end of the Wilson score interval for a hit rate of won / n."""
+    if n <= 0:
+        return 0.0
+    p = won / n
+    den = 1 + z * z / n
+    centre = p + z * z / (2 * n)
+    half = z * np.sqrt(p * (1 - p) / n + z * z / (4 * n * n))
+    return float((centre - half) / den)
+
+
+def flag_table(*reports: dict, min_games: int = MIN_GAMES, alpha: float = ALPHA) -> dict:
+    """Combine seasons: per market and gap range, how often the model's side
+    of the line won. A range is flagged for the model's side (or the market's,
+    when the model's lean lost) only when that side's hit rate is above
+    break-even beyond what chance across all the ranges tested explains: the
+    Wilson lower bound at alpha / (2 x ranges) must clear 52.4%, over at least
+    min_games games. `lower` is that bound for the better side, shown so a
+    near miss is visible rather than silently dropped."""
     out = {}
     for key in ("spread", "total", "moneyline"):
         acc: dict = {}
@@ -186,21 +213,23 @@ def flag_table(*reports: dict, min_games: int = MIN_GAMES) -> dict:
                 a = acc.setdefault((row["lo"], row["hi"]), {"won": 0, "lost": 0, "gap": row["gap"]})
                 a["won"] += row["won"]
                 a["lost"] += row["lost"]
+        if not acc:
+            continue
+        z = _z(alpha / (2 * len(acc)))
         rows = []
         for (lo, hi), a in sorted(acc.items()):
             n = a["won"] + a["lost"]
             p = a["won"] / n if n else 0.5
-            side = "model" if p >= BREAKEVEN else "market" if (1 - p) >= BREAKEVEN else None
+            lo_model = wilson_lower(a["won"], n, z)
+            lo_market = wilson_lower(a["lost"], n, z)
+            side = None
+            if n >= min_games:
+                side = "model" if lo_model > BREAKEVEN else "market" if lo_market > BREAKEVEN else None
             rows.append({"lo": lo, "hi": hi, "gap": a["gap"], "n": n, "model_pct": round(p, 3),
-                         # An EARLY flag needs the model to actually disagree
-                         # with the line: the smallest-gap range "hitting" in
-                         # a handful of games is luck (2026-11-23: NJD -205
-                         # flagged with the model at the line's own 66%).
-                         "flag": side if n >= min_games and not (n < MIN_GAMES and lo == 0) else None,
-                         "early": n < MIN_GAMES,
+                         "lower": round(max(lo_model, lo_market), 3),
+                         "flag": side, "early": n < MIN_GAMES,
                          "hit": round(p if side == "model" else 1 - p, 3) if side else None})
-        if rows:
-            out[key] = rows
+        out[key] = rows
     return out
 
 

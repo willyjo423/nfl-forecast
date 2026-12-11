@@ -120,6 +120,30 @@ def _flags(sport: str, r: dict, table: dict) -> list[dict]:
     return out
 
 
+FLAG_RULE = ("a gap range where one side of the line has beaten break-even (52.4%) by more than "
+             "chance explains, with every range tested counted against it (this season + last, 50+ games)")
+
+
+def flag_note(flagged: list, table: dict | None, away_key: str, home_key: str) -> str:
+    """The flagged plays, or - when the table exists but nothing clears the bar -
+    a plain statement that nothing does, with the nearest miss."""
+    if flagged:
+        return ('<div class="note" style="border-left-color:var(--good)"><b>Flagged plays</b> &mdash; '
+                + _e(FLAG_RULE) + ':'
+                + "".join(f'<div style="margin-top:6px">{_e(g[away_key])} at {_e(g[home_key])} &middot; '
+                          f'<b>{_e(x["take"])}</b> ({_e(x["market"])}, {x["hit"] * 100:.1f}% / {x["n"]} games'
+                          f'{", market side" if x["why"] == "market" else ""})</div>' for g, x in flagged)
+                + '</div>')
+    rows = [r for v in (table or {}).values() for r in v if r.get("n", 0) >= 50]
+    if not rows:
+        return ""
+    best = max(rows, key=lambda r: r.get("lower", 0))
+    return ('<div class="note"><b>No flagged plays.</b> No gap range has beaten break-even by more than chance: '
+            f'the closest is {_e(best["gap"])} at {max(best["model_pct"], 1 - best["model_pct"]) * 100:.1f}% over '
+            f'{best["n"]} games, whose 95% lower bound ({best.get("lower", 0) * 100:.1f}%) is below 52.4%. '
+            'The forecasts and win probabilities above are the picks; disagreeing with the line is not, yet.</div>')
+
+
 def _card(sport: str, g: dict) -> str:
     f = g["forecast"]
     home, away = g["home"], g["away"]
@@ -207,14 +231,7 @@ def page(sport: str, payload: dict) -> str:
     strip = '<div class="strip">' + "".join(f"<div>{_e(k)}<b>{_e(v)}</b></div>" for k, v in cells) + "</div>"
     when = payload["generated_at"][:16].replace("T", " ")
     flagged = [(g, x) for g in payload["games"] for x in (g.get("flags") or [])]
-    if flagged:
-        strip += ('<div class="note" style="border-left-color:var(--good)"><b>Flagged plays</b> &mdash; games whose '
-                  + ('model-vs-line gap is in a range where one side has hit above 52.4% (this season + last, 50+ games'
-                  + ('; EARLY flags: 4+ games while the NHL line history builds' if sport == 'nhl' else '') + '):')
-                  + "".join(f'<div style="margin-top:6px">{_e(g["away"])} at {_e(g["home"])} &middot; '
-                            f'<b>{_e(x["take"])}</b> ({_e(x["market"])}, {x["hit"] * 100:.1f}% / {x["n"]} games'
-                            f'{", market side" if x["why"] == "market" else ""}{", EARLY - small sample" if x.get("early") else ""})</div>' for g, x in flagged)
-                  + '</div>')
+    strip += flag_note(flagged, m.get("flags"), "away", "home")
     strip += _record(m.get("vs_line"), "This season") + _record(m.get("vs_line_last_season"), "Last season")
     driver = ("Driven by the DFS models: each team's strength tonight from the DFS player projections "
               "(who is playing, late scratches included), on top of team ratings and rest."

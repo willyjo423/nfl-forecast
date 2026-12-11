@@ -33,6 +33,10 @@ jobs:
           python-version: "3.11"
           cache: pip
       - run: pip install -r requirements.txt
+      - name: Offline checks
+        # No network. A failure here is a code bug, and publishing on top of
+        # one is how a wrong page goes out three times a day.
+        run: python test_sports.py
       - name: Forecast
         run: |
           # One sport failing must not stop the other, but the run must still
