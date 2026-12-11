@@ -157,6 +157,34 @@ def test_flag_note():
     check("flagged plays are listed and escaped", "Flagged plays" in html and "A&lt;b&gt;" in html)
 
 
+def test_split_ratings_and_damp():
+    section("SPLIT RATINGS, BLOWOUTS, EXHIBITIONS")
+    g = pd.DataFrame({"home_pts": [140.0, 100.0], "away_pts": [100.0, 95.0]})
+    d = M._damp(g, 20)
+    check("a 40-pt blowout counts as 30", float(d["home_pts"][0] - d["away_pts"][0]) == 30.0)
+    check("damping keeps the total", float(d["home_pts"][0] + d["away_pts"][0]) == 240.0)
+    check("a 5-pt game is untouched", float(d["home_pts"][1]) == 100.0)
+    lg, _ = league(seasons=(2021, 2022))
+    saved = M.SETTINGS["nba"]
+    try:
+        M.SETTINGS["nba"] = {k: v for k, v in saved.items() if k != "total"}
+        one = M.team_ratings(lg, "nba")
+        M.SETTINGS["nba"] = dict(saved)
+        two = M.team_ratings(lg, "nba")
+    finally:
+        M.SETTINGS["nba"] = saved
+    check("the margin rating does not depend on the total settings",
+          np.allclose(one["rate_margin"], two["rate_margin"], equal_nan=True))
+    check("the total rating follows its own settings",
+          not np.allclose(one["rate_total"], two["rate_total"], equal_nan=True))
+    star = lg.iloc[:1].assign(game_id="x", home="EAST", away="WEST", home_pts=190, away_pts=180)
+    up = lg.iloc[:1].assign(game_id="y", season=2023, done=False, home_pts=np.nan, away_pts=np.nan)
+    kept = RUN.drop_exhibitions(pd.concat([lg, star, up]))
+    check("All-Star sides are dropped", "x" not in set(kept["game_id"]))
+    check("real games are kept", len(kept) == len(lg) + 1)
+    check("opening night of a new season is kept", "y" in set(kept["game_id"]))
+
+
 if __name__ == "__main__":
     for fn in [v for k, v in list(globals().items()) if k.startswith("test_")]:
         try:

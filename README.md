@@ -47,7 +47,7 @@ afterwards, since finished seasons are cached.
 ```
 pip install -r requirements.txt
 python test_data.py && python test_model.py   # NFL: offline checks, no network
-python test_sports.py                          # NBA/NHL: offline checks, no network
+python test_sports.py                          # NBA/NHL: 28 offline checks, no network
 python selftest.py --pbp 2024                 # what the live data actually contains
 python build.py                               # measure and train
 ```
@@ -257,6 +257,32 @@ margins or for either NHL target, so it is used for NBA totals only. Two other
 ideas were measured and dropped: keeping playoff games out of the ratings
 solve (totals worse, t = +3.1) and removing the NHL shootout goal from the
 ratings (no change).
+
+## Research pass, 2026-12-11: what was tested, what was kept
+
+Every idea was measured walk-forward (each season predicted by a model fitted
+only on earlier seasons) and paired game by game against the model without it.
+It was kept only if it helped by more than chance (|t| > 2) **and** in both
+2018-21 and 2022-26, which is the guard against tuning to noise.
+
+| sport | idea | result | kept |
+|---|---|---|---|
+| NBA | separate total rating: 30-day memory, ridge 4 | total MAE -0.063, t = -3.8 | yes |
+| NBA | margin rating: 75-day memory, 85% carry-over, blowouts past 20 halved | margin MAE -0.019 (t = -3.3), log loss t = -2.9, winners 65.5% -> 66.1% | yes |
+| NBA | drop All-Star / Rising Stars games (18 in the cache) | no measurable change | yes (correctness) |
+| NBA | in-season total offset, re-checked on the new ratings | -0.003, t = -0.3 | kept as a guard |
+| NHL | margin rating: 270-day memory, 85% carry-over | margin t = -3.7, log loss t = -1.7 | yes |
+| NHL | total rating settings (9 tried) | none better | no change |
+| NFL | win-prob model weight 0.25 -> 0.10 vs the closing line | log loss t = -3.2, both halves | yes |
+| NBA, NHL | travel miles, time zones crossed, 3-in-4 and 4-in-6 nights | all \|t\| < 2 | no |
+| NBA, NHL | altitude home edge (DEN, UTA / COL) | NBA null; NHL 0.001 goals | no |
+| NBA, NHL | wider win probabilities early in the season | log loss worse (t = +2.8) | no |
+| NHL | Poisson win probability from expected goals | log loss worse | no |
+| NHL | shootout goal removed from ratings | null | no |
+| NBA | playoff games kept out of the ratings solve | totals worse (t = +3.1) | no |
+
+Back-to-backs, already in the model, carry the schedule signal. Nothing else
+about the calendar adds to it.
 
 ## Leakage
 

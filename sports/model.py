@@ -27,12 +27,24 @@ from sklearn.linear_model import LogisticRegression, Ridge
 log = logging.getLogger("sports.model")
 
 SETTINGS = {
-    # Tuned on 2018-23 walk-forward, checked on 2024-26 (data/cache results):
-    # 60/0.7 beat 45/0.45 on margin MAE, log loss and winners in both spans.
-    "nba": {"halflife": 60.0, "carry": 0.7, "ridge": 8.0, "window": 500},
-    # NHL ratings want a long memory: 180/0.7 beat 60/0.45 on 2018-23 and on
-    # 2024-26 (log loss 0.6751 vs 0.6779, winners 56.6% vs 55.8%).
-    "nhl": {"halflife": 180.0, "carry": 0.7, "ridge": 25.0, "window": 500},
+    # Margin and total get separate ratings: what predicts who wins is
+    # team quality, which changes slowly, and what predicts the total is the
+    # scoring environment, which drifts within a season. One setting for both
+    # was a compromise that suited neither.
+    #
+    # NBA (walk-forward 2018-26, 9,702 games, paired vs the old 60/0.7/8):
+    #   margin: 75-day half-life, 85% carry-over, blowouts past 20 pts halved
+    #     (garbage time is not team quality): margin MAE -0.019 (t = -3.3),
+    #     log loss t = -2.9, better in 2018-21 and in 2022-26 alike; winners
+    #     65.5% -> 66.1%. 180 days was clearly worse (t = +3.3).
+    #   total: 30-day half-life, ridge 4: total MAE -0.063 (t = -3.8), both
+    #     spans. (20 days / ridge 3 gained a little more at a lower t.)
+    "nba": {"halflife": 75.0, "carry": 0.85, "ridge": 8.0, "window": 500, "damp": 20.0,
+            "total": {"halflife": 30.0, "carry": 0.7, "ridge": 4.0, "window": 500}},
+    # NHL margin: 270 days / 85% carry beat 180 / 70% (margin t = -3.7, log loss
+    # t = -1.7, both spans). NHL total: 180 / 25 is still the best tested.
+    "nhl": {"halflife": 270.0, "carry": 0.85, "ridge": 25.0, "window": 500,
+            "total": {"halflife": 180.0, "carry": 0.7, "ridge": 25.0, "window": 500}},
 }
 
 
@@ -74,13 +86,18 @@ def _solve(hist: pd.DataFrame, day, teams_ix, nT, cfg, sport):
     return beta
 
 
-def team_ratings(games: pd.DataFrame, sport: str) -> pd.DataFrame:
-    cfg = SETTINGS[sport]
-    g = games.sort_values(["date", "game_id"]).reset_index(drop=True).copy()
-    g["d"] = pd.to_datetime(g["date"])
-    teams = sorted(set(g["home"]) | set(g["away"]))
-    tix = {t: i for i, t in enumerate(teams)}
-    nT = len(teams)
+def _damp(g: pd.DataFrame, cap: float | None) -> pd.DataFrame:
+    """Halve the part of a margin beyond `cap`, keeping the total."""
+    if not cap:
+        return g
+    m = g["home_pts"] - g["away_pts"]
+    ex = (m.abs() - cap).clip(lower=0) * np.sign(m) * 0.5
+    return g.assign(home_pts=g["home_pts"] - ex / 2, away_pts=g["away_pts"] + ex / 2)
+
+
+def _rate(g: pd.DataFrame, cfg: dict, sport: str, tix: dict):
+    nT = len(tix)
+    g = _damp(g, cfg.get("damp"))
     done_mask = g["done"].astype(bool) & g["home_pts"].notna() & g["away_pts"].notna()
     rh = np.full(len(g), np.nan)
     ra = np.full(len(g), np.nan)
@@ -103,10 +120,25 @@ def team_ratings(games: pd.DataFrame, sport: str) -> pd.DataFrame:
             ra[i] = mu - edge + off[a] - de[h]
             # games each side has played this season (early-season flag)
             known[i] = min(played.get(g.at[i, "home"], 0), played.get(g.at[i, "away"], 0))
+    return rh, ra, known
+
+
+def team_ratings(games: pd.DataFrame, sport: str) -> pd.DataFrame:
+    cfg = SETTINGS[sport]
+    g = games.sort_values(["date", "game_id"]).reset_index(drop=True).copy()
+    g["d"] = pd.to_datetime(g["date"])
+    teams = sorted(set(g["home"]) | set(g["away"]))
+    tix = {t: i for i, t in enumerate(teams)}
+    rh, ra, known = _rate(g, cfg, sport, tix)
     g["rate_home"] = rh
     g["rate_away"] = ra
     g["rate_margin"] = rh - ra
-    g["rate_total"] = rh + ra
+    tcfg = cfg.get("total")
+    if tcfg:
+        th, ta, _ = _rate(g, tcfg, sport, tix)
+        g["rate_total"] = th + ta
+    else:
+        g["rate_total"] = rh + ra
     g["rate_games"] = known
     return g
 

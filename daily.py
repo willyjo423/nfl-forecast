@@ -183,7 +183,12 @@ def run(week: int | None = None, target: date | None = None,
 # the betting favourite 66.7%; when they disagreed (619 games) the model was
 # right 43.9%. Blending at 0.25 picked 66.4% in 2011-18 and 66.3% in 2019-26,
 # so it holds in both halves. The projected margin and total stay the model's.
-MODEL_WEIGHT = 0.25
+# Re-measured 2026-12-11 on the same games, paired by log loss: 0.10 beats 0.25
+# (t = -3.2, better in 2011-18 and 2019-26), and the closing line alone is
+# better again (t = -2.6). Not all the way to zero: the board is built every
+# morning from the line available then, which early in the week is less sharp
+# than the closing number the test used.
+MODEL_WEIGHT = 0.10
 
 
 def anchor_to_market(out: pd.DataFrame) -> pd.DataFrame:

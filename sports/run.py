@@ -45,7 +45,27 @@ def load_games(sport: str, today: dt.date) -> pd.DataFrame:
     g["neutral"] = g["neutral"].astype(str).str.lower().isin(["true", "1"])
     g["playoff"] = g["playoff"].astype(str).str.lower().isin(["true", "1"])
     g["game_id"] = g["game_id"].astype(str)
-    return g.drop_duplicates("game_id", keep="last")
+    g = g.drop_duplicates("game_id", keep="last")
+    return drop_exhibitions(g)
+
+
+EXPANSION: set[str] = set()
+
+
+def drop_exhibitions(g: pd.DataFrame, min_games: int = 20) -> pd.DataFrame:
+    """All-Star and Rising Stars games come through the NBA scoreboard as
+    regular games (EAST v WEST, Team LeBron, 40-point mini-games): 18 of them
+    2017-26. A real franchise plays 20+ games a season; those sides do not.
+    A side that was real last season counts as real now, so opening night
+    survives. An expansion team's first ~20 games would be dropped too: if one
+    is coming, add its code to EXPANSION."""
+    c = pd.concat([g[["season", "home"]].set_axis(["season", "team"], axis=1),
+                   g[["season", "away"]].set_axis(["season", "team"], axis=1)]).value_counts()
+    real = {k for k, v in c.items() if v >= min_games or k[1] in EXPANSION}
+    prev = {(s + 1, t) for s, t in real}
+    ok = [((s, h) in real or (s, h) in prev) and ((s, a) in real or (s, a) in prev)
+          for s, h, a in zip(g["season"], g["home"], g["away"])]
+    return g[ok]
 
 
 # NHL win picks lean this much on the model; the rest on the moneyline's no-vig
@@ -64,6 +84,9 @@ NBA_MODEL_WEIGHT = 0.5
 # 78% of games (45.5% hit). A walk-forward fix using only earlier nights went
 # 46-43 on the same games the raw model went 41-49. Shrunk toward zero until
 # the season has enough games: offset * n / (n + SHRINK).
+# Since the NBA total got its own short-memory rating (2026-12-11) this does
+# little - walk-forward by date it is worth -0.003 pts (t = -0.3) - because
+# the rating now tracks the scoring environment itself. Kept as a guard.
 TOTAL_SHRINK = 100
 
 
