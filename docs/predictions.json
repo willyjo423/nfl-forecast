@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:19:02.462217-05:00",
+  "generated_at": "2026-12-11T18:38:50.559004-05:00",
   "season": 2026,
   "week": 14,
   "games": [
@@ -16,7 +16,7 @@
         "away_points": 20,
         "margin": 3.6,
         "total": 43.4,
-        "home_win_prob": 0.4126,
+        "home_win_prob": 0.3711,
         "model_win_prob": 0.5929,
         "sigma": 11.2,
         "margin_p25": -4.0,
@@ -56,16 +56,7 @@
       "market_margin": -4.5,
       "market_total": 39.5,
       "vs_market": 8.1,
-      "flags": [
-        {
-          "market": "Total",
-          "take": "Under 39.5",
-          "why": "market",
-          "hit": 0.545,
-          "n": 99,
-          "gap": "3\u20136 pts"
-        }
-      ]
+      "flags": []
     },
     {
       "game_id": "2026_14_TB_BAL",
@@ -80,7 +71,7 @@
         "away_points": 23,
         "margin": -2.1,
         "total": 44.2,
-        "home_win_prob": 0.5477,
+        "home_win_prob": 0.572,
         "model_win_prob": 0.4049,
         "sigma": 11.2,
         "margin_p25": -9.7,
@@ -120,16 +111,7 @@
       "market_margin": 2.5,
       "market_total": 43.5,
       "vs_market": -4.6,
-      "flags": [
-        {
-          "market": "Spread",
-          "take": "TB +2.5",
-          "why": "model",
-          "hit": 0.562,
-          "n": 64,
-          "gap": "4\u20136 pts"
-        }
-      ]
+      "flags": []
     },
     {
       "game_id": "2026_14_NO_CAR",
@@ -144,7 +126,7 @@
         "away_points": 21,
         "margin": 3.1,
         "total": 45.9,
-        "home_win_prob": 0.6686,
+        "home_win_prob": 0.6802,
         "model_win_prob": 0.5772,
         "sigma": 11.2,
         "margin_p25": -4.5,
@@ -184,16 +166,7 @@
       "market_margin": 5.5,
       "market_total": 45.5,
       "vs_market": -2.4,
-      "flags": [
-        {
-          "market": "Spread",
-          "take": "CAR -5.5",
-          "why": "market",
-          "hit": 0.547,
-          "n": 150,
-          "gap": "2\u20134 pts"
-        }
-      ]
+      "flags": []
     },
     {
       "game_id": "2026_14_KC_CIN",
@@ -208,7 +181,7 @@
         "away_points": 27,
         "margin": -4.0,
         "total": 50.7,
-        "home_win_prob": 0.3987,
+        "home_win_prob": 0.4066,
         "model_win_prob": 0.3448,
         "sigma": 11.2,
         "margin_p25": -11.6,
@@ -248,24 +221,7 @@
       "market_margin": -2.5,
       "market_total": 47.5,
       "vs_market": -1.5,
-      "flags": [
-        {
-          "market": "Spread",
-          "take": "KC -2.5",
-          "why": "model",
-          "hit": 0.552,
-          "n": 163,
-          "gap": "0\u20132 pts"
-        },
-        {
-          "market": "Total",
-          "take": "Under 47.5",
-          "why": "market",
-          "hit": 0.545,
-          "n": 99,
-          "gap": "3\u20136 pts"
-        }
-      ]
+      "flags": []
     },
     {
       "game_id": "2026_14_ATL_CLE",
@@ -280,7 +236,7 @@
         "away_points": 17,
         "margin": 1.4,
         "total": 36.1,
-        "home_win_prob": 0.5915,
+        "home_win_prob": 0.5998,
         "model_win_prob": 0.521,
         "sigma": 11.2,
         "margin_p25": -6.2,
@@ -320,16 +276,7 @@
       "market_margin": 3.0,
       "market_total": 35.5,
       "vs_market": -1.6,
-      "flags": [
-        {
-          "market": "Spread",
-          "take": "ATL +3",
-          "why": "model",
-          "hit": 0.552,
-          "n": 163,
-          "gap": "0\u20132 pts"
-        }
-      ]
+      "flags": []
     },
     {
       "game_id": "2026_14_TEN_DET",
@@ -344,7 +291,7 @@
         "away_points": 18,
         "margin": 11.4,
         "total": 48.2,
-        "home_win_prob": 0.8216,
+        "home_win_prob": 0.8167,
         "model_win_prob": 0.8054,
         "sigma": 11.2,
         "margin_p25": 3.8,
@@ -384,24 +331,7 @@
       "market_margin": 10.0,
       "market_total": 53.5,
       "vs_market": 1.4,
-      "flags": [
-        {
-          "market": "Spread",
-          "take": "DET -10",
-          "why": "model",
-          "hit": 0.552,
-          "n": 163,
-          "gap": "0\u20132 pts"
-        },
-        {
-          "market": "Total",
-          "take": "Over 53.5",
-          "why": "market",
-          "hit": 0.545,
-          "n": 99,
-          "gap": "3\u20136 pts"
-        }
-      ]
+      "flags": []
     },
     {
       "game_id": "2026_14_CHI_MIA",
@@ -416,7 +346,7 @@
         "away_points": 28,
         "margin": -11.2,
         "total": 44.9,
-        "home_win_prob": 0.0996,
+        "home_win_prob": 0.0899,
         "model_win_prob": 0.1687,
         "sigma": 11.2,
         "margin_p25": -18.7,
@@ -456,24 +386,7 @@
       "market_margin": -15.5,
       "market_total": 40.5,
       "vs_market": 4.3,
-      "flags": [
-        {
-          "market": "Spread",
-          "take": "MIA +15.5",
-          "why": "model",
-          "hit": 0.562,
-          "n": 64,
-          "gap": "4\u20136 pts"
-        },
-        {
-          "market": "Total",
-          "take": "Under 40.5",
-          "why": "market",
-          "hit": 0.545,
-          "n": 99,
-          "gap": "3\u20136 pts"
-        }
-      ]
+      "flags": []
     },
     {
       "game_id": "2026_14_DEN_NYJ",
@@ -488,7 +401,7 @@
         "away_points": 26,
         "margin": -6.9,
         "total": 44.2,
-        "home_win_prob": 0.3617,
+        "home_win_prob": 0.3814,
         "model_win_prob": 0.264,
         "sigma": 11.2,
         "margin_p25": -14.5,
@@ -528,16 +441,7 @@
       "market_margin": -3.0,
       "market_total": 42.5,
       "vs_market": -3.9,
-      "flags": [
-        {
-          "market": "Spread",
-          "take": "NYJ +3",
-          "why": "market",
-          "hit": 0.547,
-          "n": 150,
-          "gap": "2\u20134 pts"
-        }
-      ]
+      "flags": []
     },
     {
       "game_id": "2026_14_IND_PHI",
@@ -552,7 +456,7 @@
         "away_points": 23,
         "margin": 0.2,
         "total": 46.0,
-        "home_win_prob": 0.5811,
+        "home_win_prob": 0.5957,
         "model_win_prob": 0.4808,
         "sigma": 11.2,
         "margin_p25": -7.4,
@@ -592,24 +496,7 @@
       "market_margin": 3.0,
       "market_total": 42.5,
       "vs_market": -2.8,
-      "flags": [
-        {
-          "market": "Spread",
-          "take": "PHI -3",
-          "why": "market",
-          "hit": 0.547,
-          "n": 150,
-          "gap": "2\u20134 pts"
-        },
-        {
-          "market": "Total",
-          "take": "Under 42.5",
-          "why": "market",
-          "hit": 0.545,
-          "n": 99,
-          "gap": "3\u20136 pts"
-        }
-      ]
+      "flags": []
     },
     {
       "game_id": "2026_14_HOU_WAS",
@@ -624,7 +511,7 @@
         "away_points": 25,
         "margin": -5.3,
         "total": 44.0,
-        "home_win_prob": 0.375,
+        "home_win_prob": 0.3868,
         "model_win_prob": 0.3073,
         "sigma": 11.2,
         "margin_p25": -12.9,
@@ -664,16 +551,7 @@
       "market_margin": -3.0,
       "market_total": 45.5,
       "vs_market": -2.3,
-      "flags": [
-        {
-          "market": "Spread",
-          "take": "WAS +3",
-          "why": "market",
-          "hit": 0.547,
-          "n": 150,
-          "gap": "2\u20134 pts"
-        }
-      ]
+      "flags": []
     },
     {
       "game_id": "2026_14_LAC_LV",
@@ -688,7 +566,7 @@
         "away_points": 22,
         "margin": 1.9,
         "total": 46.2,
-        "home_win_prob": 0.5959,
+        "home_win_prob": 0.6015,
         "model_win_prob": 0.5379,
         "sigma": 11.2,
         "margin_p25": -5.7,
@@ -728,16 +606,7 @@
       "market_margin": 3.0,
       "market_total": 43.5,
       "vs_market": -1.1,
-      "flags": [
-        {
-          "market": "Spread",
-          "take": "LAC +3",
-          "why": "model",
-          "hit": 0.552,
-          "n": 163,
-          "gap": "0\u20132 pts"
-        }
-      ]
+      "flags": []
     },
     {
       "game_id": "2026_14_NYG_SEA",
@@ -752,7 +621,7 @@
         "away_points": 15,
         "margin": 10.4,
         "total": 39.7,
-        "home_win_prob": 0.8069,
+        "home_win_prob": 0.8035,
         "model_win_prob": 0.7844,
         "sigma": 11.2,
         "margin_p25": 2.8,
@@ -779,8 +648,8 @@
         "games_played": 12
       },
       "weather": {
-        "temp_f": 44.0,
-        "wind_mph": 12.1
+        "temp_f": 43.9,
+        "wind_mph": 11.8
       },
       "weather_text": "44\u00b0F, breezy 12 mph",
       "dfs": {
@@ -792,16 +661,7 @@
       "market_margin": 9.5,
       "market_total": 39.5,
       "vs_market": 0.9,
-      "flags": [
-        {
-          "market": "Spread",
-          "take": "SEA -9.5",
-          "why": "model",
-          "hit": 0.552,
-          "n": 163,
-          "gap": "0\u20132 pts"
-        }
-      ]
+      "flags": []
     },
     {
       "game_id": "2026_14_LA_SF",
@@ -816,7 +676,7 @@
         "away_points": 25,
         "margin": 1.1,
         "total": 50.9,
-        "home_win_prob": 0.6523,
+        "home_win_prob": 0.6738,
         "model_win_prob": 0.5109,
         "sigma": 11.2,
         "margin_p25": -6.5,
@@ -843,10 +703,10 @@
         "games_played": 12
       },
       "weather": {
-        "temp_f": 44.6,
-        "wind_mph": 4.7
+        "temp_f": 44.4,
+        "wind_mph": 4.8
       },
-      "weather_text": "45\u00b0F",
+      "weather_text": "44\u00b0F",
       "dfs": {
         "home_core": null,
         "away_core": null,
@@ -856,24 +716,7 @@
       "market_margin": 5.5,
       "market_total": 46.5,
       "vs_market": -4.4,
-      "flags": [
-        {
-          "market": "Spread",
-          "take": "LA +5.5",
-          "why": "model",
-          "hit": 0.562,
-          "n": 64,
-          "gap": "4\u20136 pts"
-        },
-        {
-          "market": "Total",
-          "take": "Under 46.5",
-          "why": "market",
-          "hit": 0.545,
-          "n": 99,
-          "gap": "3\u20136 pts"
-        }
-      ]
+      "flags": []
     },
     {
       "game_id": "2026_14_BUF_GB",
@@ -888,7 +731,7 @@
         "away_points": 24,
         "margin": -4.3,
         "total": 43.4,
-        "home_win_prob": 0.3963,
+        "home_win_prob": 0.4057,
         "model_win_prob": 0.3366,
         "sigma": 11.2,
         "margin_p25": -11.9,
@@ -915,10 +758,10 @@
         "games_played": 12
       },
       "weather": {
-        "temp_f": 36.5,
-        "wind_mph": 13.9
+        "temp_f": 38.3,
+        "wind_mph": 15.7
       },
-      "weather_text": "36\u00b0F, breezy 14 mph",
+      "weather_text": "38\u00b0F, breezy 16 mph",
       "dfs": {
         "home_core": null,
         "away_core": null,
@@ -928,16 +771,7 @@
       "market_margin": -2.5,
       "market_total": 50.5,
       "vs_market": -1.8,
-      "flags": [
-        {
-          "market": "Spread",
-          "take": "BUF -2.5",
-          "why": "model",
-          "hit": 0.552,
-          "n": 163,
-          "gap": "0\u20132 pts"
-        }
-      ]
+      "flags": []
     },
     {
       "game_id": "2026_14_PIT_JAX",
@@ -948,18 +782,18 @@
       "away_team": "PIT",
       "neutral_site": false,
       "forecast": {
-        "home_points": 26,
+        "home_points": 25,
         "away_points": 19,
         "margin": 6.4,
         "total": 44.6,
-        "home_win_prob": 0.718,
+        "home_win_prob": 0.7184,
         "model_win_prob": 0.6804,
         "sigma": 11.2,
         "margin_p25": -1.2,
         "margin_p75": 14.0,
         "total_sigma": 11.4,
         "total_p25": 36.9,
-        "total_p75": 52.3
+        "total_p75": 52.2
       },
       "quarterbacks": {
         "home": "Trevor Lawrence",
@@ -979,10 +813,10 @@
         "games_played": 12
       },
       "weather": {
-        "temp_f": 63.6,
-        "wind_mph": 7.5
+        "temp_f": 64.5,
+        "wind_mph": 10.2
       },
-      "weather_text": "64\u00b0F",
+      "weather_text": "64\u00b0F, breezy 10 mph",
       "dfs": {
         "home_core": null,
         "away_core": null,
@@ -992,16 +826,7 @@
       "market_margin": 6.5,
       "market_total": 38.5,
       "vs_market": -0.1,
-      "flags": [
-        {
-          "market": "Spread",
-          "take": "PIT +6.5",
-          "why": "model",
-          "hit": 0.552,
-          "n": 163,
-          "gap": "0\u20132 pts"
-        }
-      ]
+      "flags": []
     }
   ],
   "model_metrics": {
@@ -1407,9 +1232,10 @@
           "gap": "0\u20132 pts",
           "n": 163,
           "model_pct": 0.552,
-          "flag": "model",
+          "lower": 0.455,
+          "flag": null,
           "early": false,
-          "hit": 0.552
+          "hit": null
         },
         {
           "lo": 2,
@@ -1417,9 +1243,10 @@
           "gap": "2\u20134 pts",
           "n": 150,
           "model_pct": 0.453,
-          "flag": "market",
+          "lower": 0.445,
+          "flag": null,
           "early": false,
-          "hit": 0.547
+          "hit": null
         },
         {
           "lo": 4,
@@ -1427,9 +1254,10 @@
           "gap": "4\u20136 pts",
           "n": 64,
           "model_pct": 0.562,
-          "flag": "model",
+          "lower": 0.409,
+          "flag": null,
           "early": false,
-          "hit": 0.562
+          "hit": null
         },
         {
           "lo": 6,
@@ -1437,9 +1265,10 @@
           "gap": "6+ pts",
           "n": 21,
           "model_pct": 0.429,
+          "lower": 0.318,
           "flag": null,
           "early": true,
-          "hit": 0.571
+          "hit": null
         }
       ],
       "total": [
@@ -1449,6 +1278,7 @@
           "gap": "0\u20133 pts",
           "n": 299,
           "model_pct": 0.478,
+          "lower": 0.453,
           "flag": null,
           "early": false,
           "hit": null
@@ -1459,9 +1289,10 @@
           "gap": "3\u20136 pts",
           "n": 99,
           "model_pct": 0.455,
-          "flag": "market",
+          "lower": 0.426,
+          "flag": null,
           "early": false,
-          "hit": 0.545
+          "hit": null
         },
         {
           "lo": 6,
@@ -1469,9 +1300,10 @@
           "gap": "6\u201310 pts",
           "n": 6,
           "model_pct": 0.167,
+          "lower": 0.363,
           "flag": null,
           "early": true,
-          "hit": 0.833
+          "hit": null
         }
       ]
     }
