@@ -1,9 +1,9 @@
 {
  "n_games": 10125,
- "margin_mae": 2.120638284350133,
+ "margin_mae": 2.1070652440225586,
  "total_mae": 1.8400107134525465,
- "win_accuracy": 0.5874567901234568,
- "win_brier": 0.2378718874079421,
+ "win_accuracy": 0.5884444444444444,
+ "win_brier": 0.23695152183709214,
  "seasons": [
   2018,
   2019,
@@ -25,29 +25,29 @@
     "gap": "0\u20134 % win-prob",
     "lo": 0,
     "hi": 4,
-    "n": 47,
-    "won": 18,
-    "lost": 29,
-    "pct": 0.383
+    "n": 49,
+    "won": 22,
+    "lost": 27,
+    "pct": 0.449
    },
    {
     "gap": "4+ % win-prob",
     "lo": 4,
     "hi": 99,
-    "n": 54,
+    "n": 52,
     "won": 31,
-    "lost": 23,
-    "pct": 0.574
+    "lost": 21,
+    "pct": 0.596
    },
    {
     "gap": "all games",
     "n": 101,
-    "won": 49,
-    "lost": 52,
-    "pct": 0.485
+    "won": 53,
+    "lost": 48,
+    "pct": 0.525
    }
   ],
-  "moneyline_units": -4.84,
+  "moneyline_units": 0.84,
   "total": [
    {
     "gap": "0\u20130.4 goals",
@@ -111,9 +111,9 @@
     "lo": 0,
     "hi": 4,
     "gap": "0\u20134 % win-prob",
-    "n": 47,
-    "model_pct": 0.383,
-    "lower": 0.454,
+    "n": 49,
+    "model_pct": 0.449,
+    "lower": 0.395,
     "flag": null,
     "early": true,
     "hit": null
@@ -122,9 +122,9 @@
     "lo": 4,
     "hi": 99,
     "gap": "4+ % win-prob",
-    "n": 54,
-    "model_pct": 0.574,
-    "lower": 0.423,
+    "n": 52,
+    "model_pct": 0.596,
+    "lower": 0.442,
     "flag": null,
     "early": false,
     "hit": null
@@ -133,17 +133,17 @@
  },
  "coefficients": {
   "margin": {
-   "rate_margin": 1.06,
-   "home_b2b": -0.278,
-   "away_b2b": 0.245,
-   "rest_diff": 0.036,
-   "goalie_q_diff": 0.236,
+   "rate_margin": 1.337,
+   "home_b2b": -0.283,
+   "away_b2b": 0.254,
+   "rest_diff": 0.03,
+   "goalie_q_diff": 0.421,
    "home_backup": 0.025,
-   "away_backup": -0.023,
-   "sk_avail_diff": 0.006,
-   "sk_change_diff": 0.006,
-   "sk_avail_diff_na": 0.043,
-   "sk_change_diff_na": 0.043
+   "away_backup": -0.032,
+   "sk_avail_diff": 0.005,
+   "sk_change_diff": 0.007,
+   "sk_avail_diff_na": 0.058,
+   "sk_change_diff_na": 0.058
   },
   "total": {
    "rate_total": 0.734,
