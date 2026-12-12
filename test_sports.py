@@ -185,6 +185,25 @@ def test_split_ratings_and_damp():
     check("opening night of a new season is kept", "y" in set(kept["game_id"]))
 
 
+def test_nhl_xg_mix():
+    section("NHL EXPECTED GOALS")
+    g = pd.DataFrame({"home_pts": [4.0, 2.0, np.nan], "away_pts": [1.0, 3.0, np.nan],
+                      "xg_home": [2.0, np.nan, 3.0], "xg_away": [2.0, 1.0, 1.0]})
+    m = M._xg(g, 0.5)
+    check("half goals, half xG where both exist", m["home_pts"][0] == 3.0 and m["away_pts"][0] == 1.5)
+    check("a game without xG keeps its goals", m["home_pts"][1] == 2.0 and m["away_pts"][1] == 3.0)
+    check("an unplayed game is left alone", np.isnan(m["home_pts"][2]))
+    check("no xG columns: nothing changes", M._xg(g.drop(columns=["xg_home", "xg_away"]), 0.5).equals(
+        g.drop(columns=["xg_home", "xg_away"])))
+    check("the NHL margin rating mixes xG, the total does not",
+          M.SETTINGS["nhl"].get("xg_mix") == 0.5 and not M.SETTINGS["nhl"]["total"].get("xg_mix"))
+    lg, _ = league(seasons=(2021, 2022))
+    plain = M.team_ratings(lg, "nhl")
+    xg = M.team_ratings(lg.assign(xg_home=lg["home_pts"] * 0 + 100.0, xg_away=lg["away_pts"] * 0 + 100.0), "nhl")
+    check("xG moves the margin rating", not np.allclose(plain["rate_margin"], xg["rate_margin"], equal_nan=True))
+    check("xG leaves the total rating alone", np.allclose(plain["rate_total"], xg["rate_total"], equal_nan=True))
+
+
 if __name__ == "__main__":
     for fn in [v for k, v in list(globals().items()) if k.startswith("test_")]:
         try:

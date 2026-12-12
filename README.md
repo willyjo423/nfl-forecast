@@ -224,6 +224,7 @@ the two disagreed, and the truncated one was right.
 | `test_data.py` | 51 offline checks of the data layer |
 | `test_model.py` | 63 offline checks of the modelling layers, including leakage |
 | `sports/` | the NBA and NHL forecasts: ratings, rest, DFS layer, market blend, pages |
+| `data/cache/nhl_xg.csv` | MoneyPuck expected goals per NHL game since 2008 (refreshed daily; data courtesy of MoneyPuck.com) |
 | `test_sports.py` | offline checks of `sports/`: ratings leakage, playoff totals, flag significance |
 
 ---
@@ -281,7 +282,20 @@ It was kept only if it helped by more than chance (|t| > 2) **and** in both
 | NHL | shootout goal removed from ratings | null | no |
 | NBA | playoff games kept out of the ratings solve | totals worse (t = +3.1) | no |
 
-Back-to-backs, already in the model, carry the schedule signal. Nothing else
+| NHL | margin rating on half goals, half MoneyPuck expected goals | margin t = -8.5, log loss t = -3.1, both spans; winners 58.6% -> 58.8% | yes |
+| NHL | rating on xG alone | margin t = -2.2 but log loss no better | no |
+| NHL | total rating on xG | worse (t = +2.6) | no |
+| NHL | goalie xG ("saves above expected") instead of save% | neither predicts the next start (corr 0.03) | no |
+| NBA | lineup layer from DFS-repo box scores: missing value, change vs usual, "regulars out tonight" - 4 versions, monthly walk-forward Nov 2025 - Dec 2026 | helped 2025-26 (t = -1.7), hurt this season; blended win picks 70.4% -> 69.2% | no |
+
+Back-to-backs, already in the model, carry the schedule signal.
+
+The NBA lineup result is worth spelling out, because in-sample it looked like
+the best idea of the lot: who is out explained the rating model's misses at
+t = 4.2 over 2025-26. Predicting forward it did not hold. Long absences are
+already in the ratings within a couple of weeks, and the published win
+probability is half the betting line, which knows tonight's lineup before any
+of this does. Against the line it never mattered (t = 1.4). Nothing else
 about the calendar adds to it.
 
 ## Leakage

@@ -43,7 +43,13 @@ SETTINGS = {
             "total": {"halflife": 30.0, "carry": 0.7, "ridge": 4.0, "window": 500}},
     # NHL margin: 270 days / 85% carry beat 180 / 70% (margin t = -3.7, log loss
     # t = -1.7, both spans). NHL total: 180 / 25 is still the best tested.
-    "nhl": {"halflife": 270.0, "carry": 0.85, "ridge": 25.0, "window": 500,
+    # NHL margin rating on half goals, half MoneyPuck expected goals (xg_mix):
+    # goals are noisy, xG alone misses finishing and goaltending. Walk-forward
+    # 2018-26, 10,125 games: margin MAE -0.013 (t = -8.5), log loss t = -3.1,
+    # the same in 2018-21 and 2022-26; winners 58.6% -> 58.9%. 30-70% xG all
+    # helped; 100% xG did not (log loss t = +0.1). For the total, xG made it
+    # worse (t = +2.6 at 100%), so the total rating stays on goals.
+    "nhl": {"halflife": 270.0, "carry": 0.85, "ridge": 25.0, "window": 500, "xg_mix": 0.5,
             "total": {"halflife": 180.0, "carry": 0.7, "ridge": 25.0, "window": 500}},
 }
 
@@ -95,9 +101,22 @@ def _damp(g: pd.DataFrame, cap: float | None) -> pd.DataFrame:
     return g.assign(home_pts=g["home_pts"] - ex / 2, away_pts=g["away_pts"] + ex / 2)
 
 
+def _xg(g: pd.DataFrame, share: float | None) -> pd.DataFrame:
+    """Rate on (1 - share) x goals + share x expected goals, where xG exists."""
+    if not share or "xg_home" not in g:
+        return g
+    have = g["xg_home"].notna() & g["xg_away"].notna() & g["home_pts"].notna()
+    # scores read from a CSV with no blanks arrive as integers
+    g = g.astype({"home_pts": float, "away_pts": float})
+    for side in ("home", "away"):
+        g.loc[have, f"{side}_pts"] = ((1 - share) * g.loc[have, f"{side}_pts"]
+                                      + share * g.loc[have, f"xg_{side}"])
+    return g
+
+
 def _rate(g: pd.DataFrame, cfg: dict, sport: str, tix: dict):
     nT = len(tix)
-    g = _damp(g, cfg.get("damp"))
+    g = _xg(_damp(g, cfg.get("damp")), cfg.get("xg_mix"))
     done_mask = g["done"].astype(bool) & g["home_pts"].notna() & g["away_pts"].notna()
     rh = np.full(len(g), np.nan)
     ra = np.full(len(g), np.nan)

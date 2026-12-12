@@ -52,7 +52,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f docs/nba.* docs/nhl.* data/nba_metrics.json data/nhl_metrics.json \
-            data/cache/nba_games_*.csv data/cache/nhl_games_*.csv data/cache/nhl_goalies_*.csv 2>/dev/null || true
+            data/cache/nba_games_*.csv data/cache/nhl_games_*.csv data/cache/nhl_goalies_*.csv data/cache/nhl_xg.csv 2>/dev/null || true
           git diff --staged --quiet && echo "nothing changed" && exit 0
           git commit -m "NBA/NHL forecasts: $(date -u +%Y-%m-%d\ %H:%M)"
           for i in 1 2 3 4 5; do git pull --rebase --autostash origin main && git push && exit 0; sleep 8; done

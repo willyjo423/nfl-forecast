@@ -10,6 +10,7 @@ Finished seasons are cached in data/cache/ and never refetched.
 from __future__ import annotations
 
 import datetime as dt
+import io
 import logging
 import re
 import time
@@ -151,6 +152,46 @@ def nhl_goalies(season: int) -> pd.DataFrame:
             break
         time.sleep(0.3)
     return pd.DataFrame(out)
+
+
+# --------------------------------------------------------- NHL expected goals
+# MoneyPuck's team game-by-game file: expected goals for every game since
+# 2008-09, updated daily (about 130 MB). Kept as a compact table in the repo
+# and refetched at most once a day, only when yesterday's games are missing.
+# Data courtesy of MoneyPuck.com.
+MP_TEAMS = "https://moneypuck.com/moneypuck/playerData/careers/gameByGame/all_teams.csv"
+MP_COL = "flurryScoreVenueAdjustedxGoalsFor"
+
+
+def nhl_xg(today: dt.date) -> pd.DataFrame:
+    """game_id, date, xg_home, xg_away (all situations, flurry- and
+    score/venue-adjusted). Cached; fetch failures fall back to the cache."""
+    path = CACHE / "nhl_xg.csv"
+    have = pd.read_csv(path, dtype={"game_id": str}) if path.exists() else pd.DataFrame()
+    stale = have.empty or (today.month not in (7, 8, 9)
+                           and str(have["date"].max()) < (today - dt.timedelta(days=1)).isoformat())
+    if not stale:
+        return have
+    try:
+        r = requests.get(MP_TEAMS, headers=UA, timeout=300)
+        r.raise_for_status()
+        mp = pd.read_csv(io.BytesIO(r.content), usecols=["gameId", "gameDate", "home_or_away", "situation", MP_COL])
+    except Exception as exc:                                   # noqa: BLE001
+        log.warning("MoneyPuck unavailable (%s); using cached xG", str(exc)[:80])
+        return have
+    mp = mp[mp["situation"] == "all"]
+    mp["game_id"] = mp["gameId"].astype(str)
+    x = mp.pivot_table(index=["game_id", "gameDate"], columns="home_or_away", values=MP_COL,
+                       aggfunc="first").reset_index()
+    x = x.dropna(subset=["HOME", "AWAY"])
+    out = pd.DataFrame({"game_id": x["game_id"],
+                        "date": pd.to_datetime(x["gameDate"].astype(str), format="%Y%m%d").dt.date.astype(str),
+                        "xg_home": x["HOME"].round(3), "xg_away": x["AWAY"].round(3)})
+    if len(out):
+        CACHE.mkdir(parents=True, exist_ok=True)
+        out.sort_values(["date", "game_id"]).to_csv(path, index=False)
+        log.info("MoneyPuck xG: %d games through %s", len(out), out["date"].max())
+    return out if len(out) else have
 
 
 # ------------------------------------------------------------------ cache

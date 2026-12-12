@@ -140,6 +140,11 @@ def main(argv=None) -> int:
 
     games = load_games(sport, today)
     print(f"{sport}: {len(games):,} games, {games['done'].sum():,} finished", flush=True)
+    if sport == "nhl":
+        xg = F.nhl_xg(today)
+        if len(xg):
+            games = games.merge(xg[["game_id", "xg_home", "xg_away"]], on="game_id", how="left")
+            print(f"nhl: MoneyPuck xG for {games.loc[games['done'], 'xg_home'].notna().mean():.1%} of finished games")
     g = M.team_ratings(games, sport)
     g = M.add_rest(g)
 
