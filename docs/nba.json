@@ -1,321 +1,7 @@
 {
  "sport": "nba",
- "generated_at": "2026-12-12T07:18:16.609252-05:00",
+ "generated_at": "2026-12-13T00:58:55.325640-05:00",
  "games": [
-  {
-   "game_id": "401910090",
-   "date": "2026-12-12",
-   "when": "Sat 5:00 PM ET",
-   "home": "MEM",
-   "away": "MIL",
-   "forecast": {
-    "home_points": 118.0,
-    "away_points": 107.0,
-    "margin": 10.6,
-    "total": 225.3,
-    "home_win_prob": 0.7793,
-    "model_win_prob": 0.8025,
-    "margin_p25": 1.4,
-    "margin_p75": 19.8,
-    "total_p25": 212.8,
-    "total_p75": 237.7
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 2.0
-   },
-   "market": {
-    "margin": 8.5,
-    "total": 226.5,
-    "moneyline": null
-   },
-   "flags": [],
-   "dfs": {
-    "home_avail": null,
-    "away_avail": null,
-    "home_change": null,
-    "away_change": null,
-    "home_out": [],
-    "away_out": []
-   }
-  },
-  {
-   "game_id": "401910091",
-   "date": "2026-12-12",
-   "when": "Sat 7:00 PM ET",
-   "home": "WAS",
-   "away": "CHA",
-   "forecast": {
-    "home_points": 110.0,
-    "away_points": 109.0,
-    "margin": 0.5,
-    "total": 219.1,
-    "home_win_prob": 0.5311,
-    "model_win_prob": 0.5141,
-    "margin_p25": -8.7,
-    "margin_p75": 9.7,
-    "total_p25": 206.6,
-    "total_p75": 231.6
-   },
-   "rest": {
-    "home": 2.0,
-    "away": 2.0
-   },
-   "market": {
-    "margin": 1.5,
-    "total": 218.5,
-    "moneyline": null
-   },
-   "flags": [],
-   "dfs": {
-    "home_avail": 209.0,
-    "away_avail": 194.1,
-    "home_change": 0.4,
-    "away_change": -5.7,
-    "home_out": [],
-    "away_out": [
-     "Kon Knueppel"
-    ]
-   }
-  },
-  {
-   "game_id": "401910092",
-   "date": "2026-12-12",
-   "when": "Sat 7:30 PM ET",
-   "home": "PHI",
-   "away": "ORL",
-   "forecast": {
-    "home_points": 109.0,
-    "away_points": 107.0,
-    "margin": 2.0,
-    "total": 216.3,
-    "home_win_prob": 0.5722,
-    "model_win_prob": 0.5636,
-    "margin_p25": -7.2,
-    "margin_p75": 11.2,
-    "total_p25": 203.8,
-    "total_p75": 228.7
-   },
-   "rest": {
-    "home": 2.0,
-    "away": 2.0
-   },
-   "market": {
-    "margin": 2.5,
-    "total": 214.5,
-    "moneyline": null
-   },
-   "flags": [],
-   "dfs": {
-    "home_avail": 208.2,
-    "away_avail": 210.0,
-    "home_change": -2.8,
-    "away_change": -1.1,
-    "home_out": [
-     "Jaylen Brown"
-    ],
-    "away_out": [
-     "Paolo Banchero"
-    ]
-   }
-  },
-  {
-   "game_id": "401910093",
-   "date": "2026-12-12",
-   "when": "Sat 8:00 PM ET",
-   "home": "CLE",
-   "away": "GSW",
-   "forecast": {
-    "home_points": 114.0,
-    "away_points": 113.0,
-    "margin": 0.9,
-    "total": 227.2,
-    "home_win_prob": 0.5544,
-    "model_win_prob": 0.5278,
-    "margin_p25": -8.3,
-    "margin_p75": 10.1,
-    "total_p25": 214.7,
-    "total_p75": 239.6
-   },
-   "rest": {
-    "home": 2.0,
-    "away": 2.0
-   },
-   "market": {
-    "margin": 2.5,
-    "total": 232.5,
-    "moneyline": null
-   },
-   "flags": [],
-   "dfs": {
-    "home_avail": 216.4,
-    "away_avail": 183.0,
-    "home_change": 5.6,
-    "away_change": -12.6,
-    "home_out": [],
-    "away_out": [
-     "Jimmy Butler"
-    ]
-   }
-  },
-  {
-   "game_id": "401910094",
-   "date": "2026-12-12",
-   "when": "Sat 8:30 PM ET",
-   "home": "MIA",
-   "away": "NYK",
-   "forecast": {
-    "home_points": 113.0,
-    "away_points": 112.0,
-    "margin": 1.0,
-    "total": 224.6,
-    "home_win_prob": 0.5558,
-    "model_win_prob": 0.5306,
-    "margin_p25": -8.2,
-    "margin_p75": 10.2,
-    "total_p25": 212.1,
-    "total_p75": 237.0
-   },
-   "rest": {
-    "home": 2.0,
-    "away": 2.0
-   },
-   "market": {
-    "margin": 2.5,
-    "total": 223.5,
-    "moneyline": null
-   },
-   "flags": [],
-   "dfs": {
-    "home_avail": 215.7,
-    "away_avail": 198.9,
-    "home_change": -0.3,
-    "away_change": -2.6,
-    "home_out": [],
-    "away_out": []
-   }
-  },
-  {
-   "game_id": "401910095",
-   "date": "2026-12-12",
-   "when": "Sat 9:00 PM ET",
-   "home": "PHX",
-   "away": "MIN",
-   "forecast": {
-    "home_points": 108.0,
-    "away_points": 112.0,
-    "margin": -3.9,
-    "total": 220.3,
-    "home_win_prob": 0.4098,
-    "model_win_prob": 0.3717,
-    "margin_p25": -13.1,
-    "margin_p75": 5.3,
-    "total_p25": 207.9,
-    "total_p75": 232.8
-   },
-   "rest": {
-    "home": 2.0,
-    "away": 2.0
-   },
-   "market": {
-    "margin": -1.5,
-    "total": 215.5,
-    "moneyline": null
-   },
-   "flags": [],
-   "dfs": {
-    "home_avail": 195.2,
-    "away_avail": 211.2,
-    "home_change": -9.8,
-    "away_change": -6.3,
-    "home_out": [],
-    "away_out": [
-     "Anthony Edwards",
-     "LaMelo Ball"
-    ]
-   }
-  },
-  {
-   "game_id": "401910096",
-   "date": "2026-12-12",
-   "when": "Sat 9:30 PM ET",
-   "home": "UTA",
-   "away": "DEN",
-   "forecast": {
-    "home_points": 112.0,
-    "away_points": 115.0,
-    "margin": -3.2,
-    "total": 227.3,
-    "home_win_prob": 0.3577,
-    "model_win_prob": 0.3928,
-    "margin_p25": -12.4,
-    "margin_p75": 5.9,
-    "total_p25": 214.8,
-    "total_p75": 239.8
-   },
-   "rest": {
-    "home": 2.0,
-    "away": 2.0
-   },
-   "market": {
-    "margin": -5.5,
-    "total": 236.5,
-    "moneyline": null
-   },
-   "flags": [],
-   "dfs": {
-    "home_avail": 204.7,
-    "away_avail": 211.3,
-    "home_change": 1.2,
-    "away_change": -4.7,
-    "home_out": [
-     "Jaren Jackson Jr."
-    ],
-    "away_out": []
-   }
-  },
-  {
-   "game_id": "401910097",
-   "date": "2026-12-12",
-   "when": "Sat 10:00 PM ET",
-   "home": "POR",
-   "away": "ATL",
-   "forecast": {
-    "home_points": 111.0,
-    "away_points": 110.0,
-    "margin": 1.6,
-    "total": 221.4,
-    "home_win_prob": 0.5491,
-    "model_win_prob": 0.5501,
-    "margin_p25": -7.6,
-    "margin_p75": 10.7,
-    "total_p25": 208.9,
-    "total_p75": 233.8
-   },
-   "rest": {
-    "home": 2.0,
-    "away": 4.0
-   },
-   "market": {
-    "margin": 1.5,
-    "total": 228.5,
-    "moneyline": null
-   },
-   "flags": [],
-   "dfs": {
-    "home_avail": 213.1,
-    "away_avail": 213.8,
-    "home_change": -6.0,
-    "away_change": -3.1,
-    "home_out": [
-     "Damian Lillard",
-     "Jrue Holiday"
-    ],
-    "away_out": [
-     "CJ McCollum"
-    ]
-   }
-  },
   {
    "game_id": "401910098",
    "date": "2026-12-13",
@@ -324,23 +10,23 @@
    "away": "BOS",
    "forecast": {
     "home_points": 103.0,
-    "away_points": 113.0,
-    "margin": -10.4,
-    "total": 216.3,
-    "home_win_prob": 0.2003,
-    "model_win_prob": 0.2003,
-    "margin_p25": -19.6,
-    "margin_p75": -1.2,
-    "total_p25": 203.8,
-    "total_p75": 228.7
+    "away_points": 114.0,
+    "margin": -10.5,
+    "total": 216.5,
+    "home_win_prob": 0.2196,
+    "model_win_prob": 0.1973,
+    "margin_p25": -19.7,
+    "margin_p75": -1.4,
+    "total_p25": 204.0,
+    "total_p75": 229.0
    },
    "rest": {
     "home": 3.0,
     "away": 2.0
    },
    "market": {
-    "margin": null,
-    "total": null,
+    "margin": -8.5,
+    "total": 212.5,
     "moneyline": null
    },
    "flags": [],
@@ -360,14 +46,14 @@
    "home": "OKC",
    "away": "TOR",
    "forecast": {
-    "home_points": 114.0,
+    "home_points": 113.0,
     "away_points": 110.0,
-    "margin": 3.3,
+    "margin": 3.1,
     "total": 223.7,
-    "home_win_prob": 0.605,
-    "model_win_prob": 0.605,
-    "margin_p25": -5.9,
-    "margin_p75": 12.4,
+    "home_win_prob": 0.6222,
+    "model_win_prob": 0.6005,
+    "margin_p25": -6.1,
+    "margin_p75": 12.3,
     "total_p25": 211.3,
     "total_p75": 236.2
    },
@@ -376,8 +62,8 @@
     "away": 3.0
    },
    "market": {
-    "margin": null,
-    "total": null,
+    "margin": 4.5,
+    "total": 223.5,
     "moneyline": null
    },
    "flags": [],
@@ -399,22 +85,22 @@
    "forecast": {
     "home_points": 106.0,
     "away_points": 112.0,
-    "margin": -5.7,
-    "total": 217.8,
-    "home_win_prob": 0.3189,
-    "model_win_prob": 0.3189,
-    "margin_p25": -14.9,
-    "margin_p75": 3.5,
-    "total_p25": 205.4,
-    "total_p75": 230.3
+    "margin": -5.9,
+    "total": 218.2,
+    "home_win_prob": 0.4258,
+    "model_win_prob": 0.3121,
+    "margin_p25": -15.1,
+    "margin_p75": 3.3,
+    "total_p25": 205.7,
+    "total_p75": 230.7
    },
    "rest": {
     "home": 3.0,
     "away": 3.0
    },
    "market": {
-    "margin": null,
-    "total": null,
+    "margin": 1.5,
+    "total": 218.5,
     "moneyline": null
    },
    "flags": [],
@@ -436,12 +122,12 @@
    "forecast": {
     "home_points": 110.0,
     "away_points": 120.0,
-    "margin": -9.9,
-    "total": 230.8,
-    "home_win_prob": 0.2102,
-    "model_win_prob": 0.2102,
-    "margin_p25": -19.1,
-    "margin_p75": -0.8,
+    "margin": -10.1,
+    "total": 230.7,
+    "home_win_prob": 0.2019,
+    "model_win_prob": 0.2057,
+    "margin_p25": -19.3,
+    "margin_p75": -1.0,
     "total_p25": 218.3,
     "total_p75": 243.2
    },
@@ -450,8 +136,8 @@
     "away": 3.0
    },
    "market": {
-    "margin": null,
-    "total": null,
+    "margin": -10.5,
+    "total": 226.5,
     "moneyline": null
    },
    "flags": [],
@@ -471,24 +157,24 @@
    "home": "SAS",
    "away": "LAC",
    "forecast": {
-    "home_points": 117.0,
+    "home_points": 116.0,
     "away_points": 104.0,
-    "margin": 12.3,
-    "total": 220.8,
-    "home_win_prob": 0.8357,
-    "model_win_prob": 0.8357,
-    "margin_p25": 3.1,
-    "margin_p75": 21.5,
-    "total_p25": 208.4,
-    "total_p75": 233.3
+    "margin": 12.1,
+    "total": 220.6,
+    "home_win_prob": 0.7733,
+    "model_win_prob": 0.8319,
+    "margin_p25": 2.9,
+    "margin_p75": 21.3,
+    "total_p25": 208.2,
+    "total_p75": 233.1
    },
    "rest": {
     "home": 2.0,
     "away": 3.0
    },
    "market": {
-    "margin": null,
-    "total": null,
+    "margin": 6.5,
+    "total": 221.5,
     "moneyline": null
    },
    "flags": [],
@@ -510,18 +196,440 @@
    "forecast": {
     "home_points": 113.0,
     "away_points": 116.0,
-    "margin": -2.7,
-    "total": 228.7,
-    "home_win_prob": 0.4105,
-    "model_win_prob": 0.4105,
-    "margin_p25": -11.9,
-    "margin_p75": 6.5,
-    "total_p25": 216.3,
-    "total_p75": 241.2
+    "margin": -2.8,
+    "total": 228.4,
+    "home_win_prob": 0.3796,
+    "model_win_prob": 0.4062,
+    "margin_p25": -12.0,
+    "margin_p75": 6.4,
+    "total_p25": 215.9,
+    "total_p75": 240.8
    },
    "rest": {
     "home": 3.0,
     "away": 3.0
+   },
+   "market": {
+    "margin": -4.5,
+    "total": 230.5,
+    "moneyline": null
+   },
+   "flags": [],
+   "dfs": {
+    "home_avail": null,
+    "away_avail": null,
+    "home_change": null,
+    "away_change": null,
+    "home_out": [],
+    "away_out": []
+   }
+  },
+  {
+   "game_id": "401910104",
+   "date": "2026-12-14",
+   "when": "Mon 7:00 PM ET",
+   "home": "CHA",
+   "away": "TOR",
+   "forecast": {
+    "home_points": 108.0,
+    "away_points": 109.0,
+    "margin": -1.2,
+    "total": 216.8,
+    "home_win_prob": 0.4585,
+    "model_win_prob": 0.4585,
+    "margin_p25": -10.4,
+    "margin_p75": 8.0,
+    "total_p25": 204.4,
+    "total_p75": 229.3
+   },
+   "rest": {
+    "home": 2.0,
+    "away": 1.0
+   },
+   "market": {
+    "margin": null,
+    "total": null,
+    "moneyline": null
+   },
+   "flags": [],
+   "dfs": {
+    "home_avail": 196.2,
+    "away_avail": null,
+    "home_change": 0.6,
+    "away_change": null,
+    "home_out": [
+     "Kon Knueppel"
+    ],
+    "away_out": []
+   }
+  },
+  {
+   "game_id": "401910105",
+   "date": "2026-12-14",
+   "when": "Mon 7:00 PM ET",
+   "home": "DET",
+   "away": "BKN",
+   "forecast": {
+    "home_points": 115.0,
+    "away_points": 104.0,
+    "margin": 10.9,
+    "total": 219.2,
+    "home_win_prob": 0.8073,
+    "model_win_prob": 0.8073,
+    "margin_p25": 1.7,
+    "margin_p75": 20.0,
+    "total_p25": 206.8,
+    "total_p75": 231.7
+   },
+   "rest": {
+    "home": 1.0,
+    "away": 1.0
+   },
+   "market": {
+    "margin": null,
+    "total": null,
+    "moneyline": null
+   },
+   "flags": [],
+   "dfs": {
+    "home_avail": null,
+    "away_avail": null,
+    "home_change": null,
+    "away_change": null,
+    "home_out": [],
+    "away_out": []
+   }
+  },
+  {
+   "game_id": "401910106",
+   "date": "2026-12-14",
+   "when": "Mon 7:00 PM ET",
+   "home": "ORL",
+   "away": "PHI",
+   "forecast": {
+    "home_points": 109.0,
+    "away_points": 107.0,
+    "margin": 1.9,
+    "total": 216.7,
+    "home_win_prob": 0.5624,
+    "model_win_prob": 0.5624,
+    "margin_p25": -7.2,
+    "margin_p75": 11.1,
+    "total_p25": 204.2,
+    "total_p75": 229.2
+   },
+   "rest": {
+    "home": 2.0,
+    "away": 2.0
+   },
+   "market": {
+    "margin": null,
+    "total": null,
+    "moneyline": null
+   },
+   "flags": [],
+   "dfs": {
+    "home_avail": 214.0,
+    "away_avail": 208.5,
+    "home_change": -0.7,
+    "away_change": -1.9,
+    "home_out": [
+     "Paolo Banchero"
+    ],
+    "away_out": [
+     "Jaylen Brown"
+    ]
+   }
+  },
+  {
+   "game_id": "401910107",
+   "date": "2026-12-14",
+   "when": "Mon 7:30 PM ET",
+   "home": "BOS",
+   "away": "WAS",
+   "forecast": {
+    "home_points": 113.0,
+    "away_points": 101.0,
+    "margin": 11.3,
+    "total": 214.3,
+    "home_win_prob": 0.817,
+    "model_win_prob": 0.817,
+    "margin_p25": 2.2,
+    "margin_p75": 20.5,
+    "total_p25": 201.8,
+    "total_p75": 226.7
+   },
+   "rest": {
+    "home": 1.0,
+    "away": 2.0
+   },
+   "market": {
+    "margin": null,
+    "total": null,
+    "moneyline": null
+   },
+   "flags": [],
+   "dfs": {
+    "home_avail": null,
+    "away_avail": 209.1,
+    "home_change": null,
+    "away_change": 0.1,
+    "home_out": [],
+    "away_out": []
+   }
+  },
+  {
+   "game_id": "401910108",
+   "date": "2026-12-14",
+   "when": "Mon 8:00 PM ET",
+   "home": "CHI",
+   "away": "MIA",
+   "forecast": {
+    "home_points": 114.0,
+    "away_points": 121.0,
+    "margin": -7.4,
+    "total": 234.4,
+    "home_win_prob": 0.2716,
+    "model_win_prob": 0.2716,
+    "margin_p25": -16.6,
+    "margin_p75": 1.8,
+    "total_p25": 222.0,
+    "total_p75": 246.9
+   },
+   "rest": {
+    "home": 1.0,
+    "away": 2.0
+   },
+   "market": {
+    "margin": null,
+    "total": null,
+    "moneyline": null
+   },
+   "flags": [],
+   "dfs": {
+    "home_avail": null,
+    "away_avail": 217.3,
+    "home_change": null,
+    "away_change": 1.1,
+    "home_out": [],
+    "away_out": []
+   }
+  },
+  {
+   "game_id": "401910109",
+   "date": "2026-12-14",
+   "when": "Mon 8:00 PM ET",
+   "home": "DAL",
+   "away": "MIL",
+   "forecast": {
+    "home_points": 119.0,
+    "away_points": 110.0,
+    "margin": 8.9,
+    "total": 229.8,
+    "home_win_prob": 0.7649,
+    "model_win_prob": 0.7649,
+    "margin_p25": -0.2,
+    "margin_p75": 18.1,
+    "total_p25": 217.3,
+    "total_p75": 242.3
+   },
+   "rest": {
+    "home": 4.0,
+    "away": 2.0
+   },
+   "market": {
+    "margin": null,
+    "total": null,
+    "moneyline": null
+   },
+   "flags": [],
+   "dfs": {
+    "home_avail": null,
+    "away_avail": null,
+    "home_change": null,
+    "away_change": null,
+    "home_out": [],
+    "away_out": []
+   }
+  },
+  {
+   "game_id": "401910110",
+   "date": "2026-12-14",
+   "when": "Mon 8:00 PM ET",
+   "home": "MEM",
+   "away": "GSW",
+   "forecast": {
+    "home_points": 112.0,
+    "away_points": 108.0,
+    "margin": 4.2,
+    "total": 219.5,
+    "home_win_prob": 0.6333,
+    "model_win_prob": 0.6333,
+    "margin_p25": -5.0,
+    "margin_p75": 13.4,
+    "total_p25": 207.0,
+    "total_p75": 232.0
+   },
+   "rest": {
+    "home": 2.0,
+    "away": 2.0
+   },
+   "market": {
+    "margin": null,
+    "total": null,
+    "moneyline": null
+   },
+   "flags": [],
+   "dfs": {
+    "home_avail": null,
+    "away_avail": 191.2,
+    "home_change": null,
+    "away_change": -7.1,
+    "home_out": [],
+    "away_out": [
+     "Jimmy Butler"
+    ]
+   }
+  },
+  {
+   "game_id": "401910111",
+   "date": "2026-12-14",
+   "when": "Mon 8:30 PM ET",
+   "home": "HOU",
+   "away": "NYK",
+   "forecast": {
+    "home_points": 111.0,
+    "away_points": 108.0,
+    "margin": 2.9,
+    "total": 218.1,
+    "home_win_prob": 0.5948,
+    "model_win_prob": 0.5948,
+    "margin_p25": -6.2,
+    "margin_p75": 12.1,
+    "total_p25": 205.7,
+    "total_p75": 230.6
+   },
+   "rest": {
+    "home": 1.0,
+    "away": 2.0
+   },
+   "market": {
+    "margin": null,
+    "total": null,
+    "moneyline": null
+   },
+   "flags": [],
+   "dfs": {
+    "home_avail": null,
+    "away_avail": 197.3,
+    "home_change": null,
+    "away_change": -3.6,
+    "home_out": [],
+    "away_out": []
+   }
+  },
+  {
+   "game_id": "401910112",
+   "date": "2026-12-14",
+   "when": "Mon 9:00 PM ET",
+   "home": "PHX",
+   "away": "ATL",
+   "forecast": {
+    "home_points": 111.0,
+    "away_points": 114.0,
+    "margin": -2.7,
+    "total": 224.7,
+    "home_win_prob": 0.4101,
+    "model_win_prob": 0.4101,
+    "margin_p25": -11.9,
+    "margin_p75": 6.5,
+    "total_p25": 212.3,
+    "total_p75": 237.2
+   },
+   "rest": {
+    "home": 2.0,
+    "away": 2.0
+   },
+   "market": {
+    "margin": null,
+    "total": null,
+    "moneyline": null
+   },
+   "flags": [],
+   "dfs": {
+    "home_avail": 195.2,
+    "away_avail": 220.3,
+    "home_change": -9.7,
+    "away_change": 2.7,
+    "home_out": [],
+    "away_out": [
+     "CJ McCollum"
+    ]
+   }
+  },
+  {
+   "game_id": "401910113",
+   "date": "2026-12-14",
+   "when": "Mon 9:00 PM ET",
+   "home": "UTA",
+   "away": "MIN",
+   "forecast": {
+    "home_points": 108.0,
+    "away_points": 115.0,
+    "margin": -7.4,
+    "total": 223.3,
+    "home_win_prob": 0.2721,
+    "model_win_prob": 0.2721,
+    "margin_p25": -16.6,
+    "margin_p75": 1.8,
+    "total_p25": 210.8,
+    "total_p75": 235.7
+   },
+   "rest": {
+    "home": 2.0,
+    "away": 2.0
+   },
+   "market": {
+    "margin": null,
+    "total": null,
+    "moneyline": null
+   },
+   "flags": [],
+   "dfs": {
+    "home_avail": 209.3,
+    "away_avail": 206.7,
+    "home_change": 6.4,
+    "away_change": -11.6,
+    "home_out": [
+     "Jaren Jackson Jr."
+    ],
+    "away_out": [
+     "Anthony Edwards",
+     "LaMelo Ball"
+    ]
+   }
+  },
+  {
+   "game_id": "401910114",
+   "date": "2026-12-14",
+   "when": "Mon 10:00 PM ET",
+   "home": "LAL",
+   "away": "NOP",
+   "forecast": {
+    "home_points": 121.0,
+    "away_points": 110.0,
+    "margin": 11.6,
+    "total": 231.4,
+    "home_win_prob": 0.8224,
+    "model_win_prob": 0.8224,
+    "margin_p25": 2.4,
+    "margin_p75": 20.8,
+    "total_p25": 218.9,
+    "total_p75": 243.9
+   },
+   "rest": {
+    "home": 4.0,
+    "away": 1.0
    },
    "market": {
     "margin": null,
@@ -540,11 +648,11 @@
   }
  ],
  "model_metrics": {
-  "n_games": 9703,
-  "margin_mae": 10.840496289078681,
-  "total_mae": 14.709029618072366,
-  "win_accuracy": 0.661444913944141,
-  "win_brier": 0.21452304335291167,
+  "n_games": 9711,
+  "margin_mae": 10.841121699191158,
+  "total_mae": 14.712492354658682,
+  "win_accuracy": 0.661208938317372,
+  "win_brier": 0.21452760202389803,
   "seasons": [
    2018,
    2019,
@@ -559,51 +667,51 @@
   "dfs_layer": "DFS team strength (who is playing, from the DFS player projections)",
   "vs_line": {
    "season": 2026,
-   "games_forecast": 278,
-   "games_with_line": 277,
+   "games_forecast": 286,
+   "games_with_line": 286,
    "spread": [
     {
      "gap": "0\u20132 pts",
      "lo": 0,
      "hi": 2,
-     "n": 149,
-     "won": 80,
-     "lost": 69,
-     "pct": 0.537
+     "n": 154,
+     "won": 81,
+     "lost": 73,
+     "pct": 0.526
     },
     {
      "gap": "2\u20134 pts",
      "lo": 2,
      "hi": 4,
-     "n": 88,
-     "won": 43,
-     "lost": 45,
-     "pct": 0.489
+     "n": 92,
+     "won": 46,
+     "lost": 46,
+     "pct": 0.5
     },
     {
      "gap": "4\u20136 pts",
      "lo": 4,
      "hi": 6,
-     "n": 29,
-     "won": 13,
+     "n": 30,
+     "won": 14,
      "lost": 16,
-     "pct": 0.448
+     "pct": 0.467
     },
     {
      "gap": "6+ pts",
      "lo": 6,
      "hi": 99,
-     "n": 11,
-     "won": 7,
+     "n": 10,
+     "won": 6,
      "lost": 4,
-     "pct": 0.636
+     "pct": 0.6
     },
     {
      "gap": "all games",
-     "n": 277,
-     "won": 143,
-     "lost": 134,
-     "pct": 0.516
+     "n": 286,
+     "won": 147,
+     "lost": 139,
+     "pct": 0.514
     }
    ],
    "total": [
@@ -611,47 +719,47 @@
      "gap": "0\u20133 pts",
      "lo": 0,
      "hi": 3,
-     "n": 127,
+     "n": 128,
      "won": 59,
-     "lost": 68,
-     "pct": 0.465
+     "lost": 69,
+     "pct": 0.461
     },
     {
      "gap": "3\u20136 pts",
      "lo": 3,
      "hi": 6,
-     "n": 102,
-     "won": 44,
-     "lost": 58,
-     "pct": 0.431
+     "n": 107,
+     "won": 46,
+     "lost": 61,
+     "pct": 0.43
     },
     {
      "gap": "6\u201310 pts",
      "lo": 6,
      "hi": 10,
-     "n": 36,
-     "won": 15,
-     "lost": 21,
-     "pct": 0.417
+     "n": 40,
+     "won": 16,
+     "lost": 24,
+     "pct": 0.4
     },
     {
      "gap": "10+ pts",
      "lo": 10,
      "hi": 99,
-     "n": 12,
+     "n": 11,
      "won": 6,
-     "lost": 6,
-     "pct": 0.5
+     "lost": 5,
+     "pct": 0.545
     },
     {
      "gap": "all games",
-     "n": 277,
-     "won": 124,
-     "lost": 153,
-     "pct": 0.448
+     "n": 286,
+     "won": 127,
+     "lost": 159,
+     "pct": 0.444
     }
    ],
-   "avg_abs_gap_spread": 2.18
+   "avg_abs_gap_spread": 2.15
   },
   "vs_line_last_season": {
    "season": 2025,
@@ -755,9 +863,9 @@
      "lo": 0,
      "hi": 2,
      "gap": "0\u20132 pts",
-     "n": 598,
-     "model_pct": 0.498,
-     "lower": 0.451,
+     "n": 603,
+     "model_pct": 0.496,
+     "lower": 0.454,
      "flag": null,
      "early": false,
      "hit": null
@@ -766,9 +874,9 @@
      "lo": 2,
      "hi": 4,
      "gap": "2\u20134 pts",
-     "n": 415,
-     "model_pct": 0.46,
-     "lower": 0.479,
+     "n": 419,
+     "model_pct": 0.463,
+     "lower": 0.476,
      "flag": null,
      "early": false,
      "hit": null
@@ -777,9 +885,9 @@
      "lo": 4,
      "hi": 6,
      "gap": "4\u20136 pts",
-     "n": 202,
-     "model_pct": 0.465,
-     "lower": 0.447,
+     "n": 203,
+     "model_pct": 0.468,
+     "lower": 0.445,
      "flag": null,
      "early": false,
      "hit": null
@@ -788,9 +896,9 @@
      "lo": 6,
      "hi": 99,
      "gap": "6+ pts",
-     "n": 127,
-     "model_pct": 0.528,
-     "lower": 0.418,
+     "n": 126,
+     "model_pct": 0.524,
+     "lower": 0.414,
      "flag": null,
      "early": false,
      "hit": null
@@ -801,8 +909,8 @@
      "lo": 0,
      "hi": 3,
      "gap": "0\u20133 pts",
-     "n": 692,
-     "model_pct": 0.509,
+     "n": 693,
+     "model_pct": 0.508,
      "lower": 0.461,
      "flag": null,
      "early": false,
@@ -812,9 +920,9 @@
      "lo": 3,
      "hi": 6,
      "gap": "3\u20136 pts",
-     "n": 429,
-     "model_pct": 0.501,
-     "lower": 0.441,
+     "n": 434,
+     "model_pct": 0.5,
+     "lower": 0.44,
      "flag": null,
      "early": false,
      "hit": null
@@ -823,9 +931,9 @@
      "lo": 6,
      "hi": 10,
      "gap": "6\u201310 pts",
-     "n": 182,
-     "model_pct": 0.434,
-     "lower": 0.473,
+     "n": 186,
+     "model_pct": 0.43,
+     "lower": 0.478,
      "flag": null,
      "early": false,
      "hit": null
@@ -834,9 +942,9 @@
      "lo": 10,
      "hi": 99,
      "gap": "10+ pts",
-     "n": 39,
-     "model_pct": 0.462,
-     "lower": 0.348,
+     "n": 38,
+     "model_pct": 0.474,
+     "lower": 0.335,
      "flag": null,
      "early": true,
      "hit": null
@@ -845,31 +953,31 @@
   },
   "coefficients": {
    "margin": {
-    "rate_margin": 1.217,
-    "home_b2b": -1.999,
-    "away_b2b": 1.962,
-    "rest_diff": 0.183,
-    "dfs_avail_diff": 0.04,
+    "rate_margin": 1.219,
+    "home_b2b": -1.981,
+    "away_b2b": 1.951,
+    "rest_diff": 0.194,
+    "dfs_avail_diff": 0.039,
     "dfs_change_diff": -0.033,
-    "dfs_missing_diff": 0.039,
-    "dfs_avail_diff_na": 0.209,
-    "dfs_change_diff_na": 0.209,
-    "dfs_missing_diff_na": -0.403
+    "dfs_missing_diff": 0.04,
+    "dfs_avail_diff_na": 0.182,
+    "dfs_change_diff_na": 0.182,
+    "dfs_missing_diff_na": -0.373
    },
    "total": {
     "rate_total": 0.905,
-    "home_b2b": -0.278,
-    "away_b2b": -0.286,
-    "playoff_f": -7.313,
+    "home_b2b": -0.279,
+    "away_b2b": -0.287,
+    "playoff_f": -7.312,
     "dfs_avail_sum": 0.038,
-    "dfs_change_sum": 0.01,
-    "dfs_avail_sum_na": 7.936,
-    "dfs_change_sum_na": 7.936
+    "dfs_change_sum": 0.011,
+    "dfs_avail_sum_na": 7.83,
+    "dfs_change_sum_na": 7.83
    }
   },
   "total_offset": {
-   "points": -2.07,
-   "games": 278
+   "points": -2.0,
+   "games": 286
   },
   "win_prob_blend": {
    "model_weight": 0.5,
