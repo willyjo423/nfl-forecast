@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated_at": "2026-12-14T04:13:28.303070-05:00",
+ "generated_at": "2026-12-14T05:41:13.932642-05:00",
  "games": [
   {
    "game_id": "2026020531",
@@ -67,8 +67,8 @@
     "away_points": 3.2,
     "margin": -0.2,
     "total": 6.2,
-    "home_win_prob": 0.4509,
-    "model_win_prob": 0.458,
+    "home_win_prob": 0.4503,
+    "model_win_prob": 0.4554,
     "margin_p25": -1.9,
     "margin_p75": 1.5,
     "total_p25": 4.6,
@@ -88,10 +88,10 @@
    },
    "flags": [],
    "skaters": {
-    "home_avail": 103.8,
-    "away_avail": 110.0,
-    "home_change": -20.5,
-    "away_change": -16.9,
+    "home_avail": 103.1,
+    "away_avail": 110.5,
+    "home_change": -21.2,
+    "away_change": -16.3,
     "home_out": [],
     "away_out": []
    },
@@ -121,8 +121,8 @@
     "away_points": 3.2,
     "margin": -0.1,
     "total": 6.4,
-    "home_win_prob": 0.5018,
-    "model_win_prob": 0.4748,
+    "home_win_prob": 0.5019,
+    "model_win_prob": 0.4752,
     "margin_p25": -1.8,
     "margin_p75": 1.6,
     "total_p25": 4.8,
@@ -142,10 +142,10 @@
    },
    "flags": [],
    "skaters": {
-    "home_avail": 120.9,
-    "away_avail": 116.1,
-    "home_change": -0.7,
-    "away_change": -6.9,
+    "home_avail": 121.2,
+    "away_avail": 116.2,
+    "home_change": -0.4,
+    "away_change": -6.8,
     "home_out": [],
     "away_out": []
    },
@@ -172,11 +172,11 @@
    "away": "UTA",
    "forecast": {
     "home_points": 3.8,
-    "away_points": 2.8,
+    "away_points": 2.9,
     "margin": 1.0,
     "total": 6.7,
-    "home_win_prob": 0.5958,
-    "model_win_prob": 0.6669,
+    "home_win_prob": 0.5952,
+    "model_win_prob": 0.6648,
     "margin_p25": -0.7,
     "margin_p75": 2.7,
     "total_p25": 5.1,
@@ -196,10 +196,10 @@
    },
    "flags": [],
    "skaters": {
-    "home_avail": 136.2,
-    "away_avail": 115.9,
-    "home_change": 6.0,
-    "away_change": -5.0,
+    "home_avail": 136.1,
+    "away_avail": 116.9,
+    "home_change": 5.9,
+    "away_change": -4.0,
     "home_out": [],
     "away_out": []
    },
@@ -229,8 +229,8 @@
     "away_points": 2.9,
     "margin": 1.2,
     "total": 7.0,
-    "home_win_prob": 0.6679,
-    "model_win_prob": 0.6991,
+    "home_win_prob": 0.6677,
+    "model_win_prob": 0.6984,
     "margin_p25": -0.5,
     "margin_p75": 2.9,
     "total_p25": 5.5,
@@ -250,10 +250,10 @@
    },
    "flags": [],
    "skaters": {
-    "home_avail": 162.3,
-    "away_avail": 108.4,
-    "home_change": 45.5,
-    "away_change": 4.9,
+    "home_avail": 162.1,
+    "away_avail": 108.6,
+    "home_change": 45.3,
+    "away_change": 5.1,
     "home_out": [],
     "away_out": []
    },
@@ -302,9 +302,9 @@
    "flags": [],
    "skaters": {
     "home_avail": null,
-    "away_avail": 110.0,
+    "away_avail": 110.5,
     "home_change": null,
-    "away_change": -14.4,
+    "away_change": -13.9,
     "home_out": [],
     "away_out": []
    },
@@ -760,9 +760,9 @@
    },
    "flags": [],
    "skaters": {
-    "home_avail": 115.9,
+    "home_avail": 116.9,
     "away_avail": null,
-    "home_change": -4.0,
+    "home_change": -3.1,
     "away_change": null,
     "home_out": [],
     "away_out": []
@@ -839,7 +839,7 @@
   "margin_mae": 2.106703418669995,
   "total_mae": 1.840931725397034,
   "win_accuracy": 0.5889020303567909,
-  "win_brier": 0.2369196357423218,
+  "win_brier": 0.23691963574232186,
   "seasons": [
    2018,
    2019,
