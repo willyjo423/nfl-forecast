@@ -1,9 +1,9 @@
 {
  "n_games": 10151,
- "margin_mae": 2.106596909169784,
- "total_mae": 1.8404719485756682,
- "win_accuracy": 0.5893015466456507,
- "win_brier": 0.23694137208191846,
+ "margin_mae": 2.1066138039954843,
+ "total_mae": 1.8404279164777755,
+ "win_accuracy": 0.5881193971037336,
+ "win_brier": 0.23694401473585933,
  "seasons": [
   2018,
   2019,
@@ -25,19 +25,19 @@
     "gap": "0\u20134 % win-prob",
     "lo": 0,
     "hi": 4,
-    "n": 54,
+    "n": 55,
     "won": 28,
-    "lost": 26,
-    "pct": 0.519
+    "lost": 27,
+    "pct": 0.509
    },
    {
     "gap": "4+ % win-prob",
     "lo": 4,
     "hi": 99,
-    "n": 68,
+    "n": 67,
     "won": 38,
-    "lost": 30,
-    "pct": 0.559
+    "lost": 29,
+    "pct": 0.567
    },
    {
     "gap": "all games",
@@ -111,9 +111,9 @@
     "lo": 0,
     "hi": 4,
     "gap": "0\u20134 % win-prob",
-    "n": 54,
-    "model_pct": 0.519,
-    "lower": 0.371,
+    "n": 55,
+    "model_pct": 0.509,
+    "lower": 0.364,
     "flag": null,
     "early": false,
     "hit": null
@@ -122,9 +122,9 @@
     "lo": 4,
     "hi": 99,
     "gap": "4+ % win-prob",
-    "n": 68,
-    "model_pct": 0.559,
-    "lower": 0.424,
+    "n": 67,
+    "model_pct": 0.567,
+    "lower": 0.432,
     "flag": null,
     "early": false,
     "hit": null
@@ -134,26 +134,26 @@
  "coefficients": {
   "margin": {
    "rate_margin": 1.336,
-   "home_b2b": -0.284,
-   "away_b2b": 0.254,
+   "home_b2b": -0.285,
+   "away_b2b": 0.252,
    "rest_diff": 0.032,
-   "goalie_q_diff": 0.417,
-   "home_backup": 0.018,
-   "away_backup": -0.037,
+   "goalie_q_diff": 0.416,
+   "home_backup": 0.022,
+   "away_backup": -0.031,
    "sk_avail_diff": 0.006,
    "sk_change_diff": 0.006,
    "sk_avail_diff_na": 0.059,
    "sk_change_diff_na": 0.059
   },
   "total": {
-   "rate_total": 0.73,
-   "home_b2b": -0.025,
+   "rate_total": 0.729,
+   "home_b2b": -0.026,
    "away_b2b": -0.07,
-   "goalie_q_sum": -0.289,
+   "goalie_q_sum": -0.301,
    "sk_avail_sum": 0.002,
    "sk_change_sum": -0.0,
-   "sk_avail_sum_na": 0.114,
-   "sk_change_sum_na": 0.114
+   "sk_avail_sum_na": 0.116,
+   "sk_change_sum_na": 0.116
   }
  },
  "win_prob_blend": {
