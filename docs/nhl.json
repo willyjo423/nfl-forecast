@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated_at": "2026-12-16T02:25:06.544191-05:00",
+ "generated_at": "2026-12-16T04:22:09.030251-05:00",
  "games": [
   {
    "game_id": "2026020547",
@@ -13,7 +13,7 @@
     "away_points": 2.7,
     "margin": 0.5,
     "total": 5.8,
-    "home_win_prob": 0.5833,
+    "home_win_prob": 0.5749,
     "model_win_prob": 0.5833,
     "margin_p25": -1.2,
     "margin_p75": 2.2,
@@ -26,8 +26,11 @@
    },
    "market": {
     "margin": null,
-    "total": null,
-    "moneyline": null
+    "total": 5.5,
+    "moneyline": [
+     -148.0,
+     124.0
+    ]
    },
    "flags": [],
    "skaters": {
@@ -64,7 +67,7 @@
     "away_points": 2.2,
     "margin": 1.4,
     "total": 5.8,
-    "home_win_prob": 0.7292,
+    "home_win_prob": 0.7041,
     "model_win_prob": 0.7292,
     "margin_p25": -0.3,
     "margin_p75": 3.1,
@@ -77,8 +80,11 @@
    },
    "market": {
     "margin": null,
-    "total": null,
-    "moneyline": null
+    "total": 6.5,
+    "moneyline": [
+     -265.0,
+     215.0
+    ]
    },
    "flags": [],
    "skaters": {
@@ -115,7 +121,7 @@
     "away_points": 3.0,
     "margin": 1.2,
     "total": 7.1,
-    "home_win_prob": 0.6932,
+    "home_win_prob": 0.6951,
     "model_win_prob": 0.6932,
     "margin_p25": -0.5,
     "margin_p75": 2.8,
@@ -128,8 +134,11 @@
    },
    "market": {
     "margin": null,
-    "total": null,
-    "moneyline": null
+    "total": 6.5,
+    "moneyline": [
+     -265.0,
+     215.0
+    ]
    },
    "flags": [],
    "skaters": {
@@ -166,7 +175,7 @@
     "away_points": 2.7,
     "margin": 1.2,
     "total": 6.6,
-    "home_win_prob": 0.6941,
+    "home_win_prob": 0.6753,
     "model_win_prob": 0.6941,
     "margin_p25": -0.5,
     "margin_p75": 2.8,
@@ -179,8 +188,11 @@
    },
    "market": {
     "margin": null,
-    "total": null,
-    "moneyline": null
+    "total": 6.5,
+    "moneyline": [
+     -230.0,
+     190.0
+    ]
    },
    "flags": [],
    "skaters": {
