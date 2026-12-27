@@ -7,9 +7,8 @@ name: NBA and NHL forecasts
 # late scratches and goalie confirmations land.
 on:
   schedule:
-    - cron: "17 15 * * *"    # ~7am PT
-    - cron: "43 20 * * *"    # ~12:45pm PT
-    - cron: "7 23 * * *"     # ~3pm PT, before the 7pm ET puck drops / tips
+    - cron: "7,22,37,52 8-21 * * *"
+      timezone: "America/Los_Angeles"
   workflow_dispatch:
     inputs:
       sports:
