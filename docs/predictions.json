@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:14:29.961319-05:00",
+  "generated_at": "2026-12-28T16:18:10.988640-05:00",
   "season": 2026,
   "week": 16,
   "games": [
@@ -369,14 +369,14 @@
         "home_rest": 7.0,
         "away_rest": 7.0,
         "div_game": 1.0,
-        "is_dome": 0.0,
+        "is_dome": 1.0,
         "games_played": 14
       },
       "weather": {
         "temp_f": 68.0,
         "wind_mph": 0.0
       },
-      "weather_text": "68\u00b0F",
+      "weather_text": "Indoors",
       "dfs": {
         "home_core": null,
         "away_core": null,
@@ -399,16 +399,16 @@
       "forecast": {
         "home_points": 22,
         "away_points": 21,
-        "margin": 1.5,
-        "total": 42.9,
+        "margin": 1.4,
+        "total": 42.5,
         "home_win_prob": 0.6,
-        "model_win_prob": 0.5231,
+        "model_win_prob": 0.5228,
         "sigma": 11.2,
         "margin_p25": -6.1,
         "margin_p75": 9.0,
         "total_sigma": 11.4,
-        "total_p25": 35.2,
-        "total_p75": 50.6
+        "total_p25": 34.8,
+        "total_p75": 50.2
       },
       "quarterbacks": {
         "home": "Jacoby Brissett",
@@ -428,10 +428,10 @@
         "games_played": 14
       },
       "weather": {
-        "temp_f": 33.0,
-        "wind_mph": 1.7
+        "temp_f": null,
+        "wind_mph": null
       },
-      "weather_text": "33\u00b0F",
+      "weather_text": "",
       "dfs": {
         "home_core": null,
         "away_core": null,
@@ -440,7 +440,7 @@
       },
       "market_margin": 3.0,
       "market_total": 42.5,
-      "vs_market": -1.5,
+      "vs_market": -1.6,
       "flags": []
     },
     {
@@ -452,18 +452,18 @@
       "away_team": "LAC",
       "neutral_site": false,
       "forecast": {
-        "home_points": 21,
-        "away_points": 23,
-        "margin": -1.9,
-        "total": 43.1,
-        "home_win_prob": 0.3529,
-        "model_win_prob": 0.4119,
+        "home_points": 20,
+        "away_points": 22,
+        "margin": -1.7,
+        "total": 42.7,
+        "home_win_prob": 0.3536,
+        "model_win_prob": 0.4189,
         "sigma": 11.2,
-        "margin_p25": -9.5,
-        "margin_p75": 5.7,
+        "margin_p25": -9.3,
+        "margin_p75": 5.9,
         "total_sigma": 11.4,
-        "total_p25": 35.5,
-        "total_p75": 50.8
+        "total_p25": 35.0,
+        "total_p75": 50.3
       },
       "quarterbacks": {
         "home": "Kyle McCord",
@@ -483,10 +483,10 @@
         "games_played": 14
       },
       "weather": {
-        "temp_f": 66.4,
-        "wind_mph": 3.6
+        "temp_f": null,
+        "wind_mph": null
       },
-      "weather_text": "66\u00b0F",
+      "weather_text": "",
       "dfs": {
         "home_core": null,
         "away_core": null,
@@ -495,7 +495,7 @@
       },
       "market_margin": -4.5,
       "market_total": 42.5,
-      "vs_market": 2.6,
+      "vs_market": 2.8,
       "flags": []
     },
     {
@@ -563,17 +563,17 @@
       "neutral_site": false,
       "forecast": {
         "home_points": 19,
-        "away_points": 23,
-        "margin": -3.1,
-        "total": 42.0,
-        "home_win_prob": 0.5686,
-        "model_win_prob": 0.374,
+        "away_points": 22,
+        "margin": -3.4,
+        "total": 41.3,
+        "home_win_prob": 0.5677,
+        "model_win_prob": 0.3654,
         "sigma": 11.2,
-        "margin_p25": -10.7,
-        "margin_p75": 4.5,
+        "margin_p25": -10.9,
+        "margin_p75": 4.2,
         "total_sigma": 11.4,
-        "total_p25": 34.4,
-        "total_p75": 49.7
+        "total_p25": 33.6,
+        "total_p75": 49.0
       },
       "quarterbacks": {
         "home": "Geno Smith",
@@ -593,10 +593,10 @@
         "games_played": 14
       },
       "weather": {
-        "temp_f": 34.1,
-        "wind_mph": 1.7
+        "temp_f": null,
+        "wind_mph": null
       },
-      "weather_text": "34\u00b0F",
+      "weather_text": "",
       "dfs": {
         "home_core": null,
         "away_core": null,
@@ -605,7 +605,7 @@
       },
       "market_margin": 2.5,
       "market_total": 41.5,
-      "vs_market": -5.6,
+      "vs_market": -5.9,
       "flags": []
     },
     {
@@ -619,16 +619,16 @@
       "forecast": {
         "home_points": 20,
         "away_points": 26,
-        "margin": -6.2,
-        "total": 46.8,
-        "home_win_prob": 0.3838,
-        "model_win_prob": 0.2826,
+        "margin": -5.8,
+        "total": 46.2,
+        "home_win_prob": 0.385,
+        "model_win_prob": 0.2928,
         "sigma": 11.2,
-        "margin_p25": -13.8,
-        "margin_p75": 1.4,
+        "margin_p25": -13.4,
+        "margin_p75": 1.7,
         "total_sigma": 11.4,
-        "total_p25": 39.1,
-        "total_p75": 54.5
+        "total_p25": 38.6,
+        "total_p75": 53.9
       },
       "quarterbacks": {
         "home": "Will Howard",
@@ -648,10 +648,10 @@
         "games_played": 14
       },
       "weather": {
-        "temp_f": 32.3,
-        "wind_mph": 3.5
+        "temp_f": null,
+        "wind_mph": null
       },
-      "weather_text": "32\u00b0F",
+      "weather_text": "",
       "dfs": {
         "home_core": null,
         "away_core": null,
@@ -660,7 +660,7 @@
       },
       "market_margin": -3.0,
       "market_total": 42.5,
-      "vs_market": -3.2,
+      "vs_market": -2.8,
       "flags": []
     },
     {
@@ -676,7 +676,7 @@
         "away_points": 25,
         "margin": -0.4,
         "total": 50.3,
-        "home_win_prob": 0.5936,
+        "home_win_prob": 0.5779,
         "model_win_prob": 0.4605,
         "sigma": 11.2,
         "margin_p25": -8.0,
@@ -713,9 +713,9 @@
         "home_change": null,
         "away_change": null
       },
-      "market_margin": 3.0,
-      "market_total": 51.5,
-      "vs_market": -3.4,
+      "market_margin": 2.5,
+      "market_total": 52.5,
+      "vs_market": -2.9,
       "flags": []
     },
     {
@@ -730,15 +730,15 @@
         "home_points": 24,
         "away_points": 26,
         "margin": -2.3,
-        "total": 50.7,
-        "home_win_prob": 0.4127,
-        "model_win_prob": 0.3996,
+        "total": 50.2,
+        "home_win_prob": 0.4441,
+        "model_win_prob": 0.3991,
         "sigma": 11.2,
         "margin_p25": -9.9,
         "margin_p75": 5.3,
         "total_sigma": 11.4,
-        "total_p25": 43.0,
-        "total_p75": 58.4
+        "total_p25": 42.6,
+        "total_p75": 57.9
       },
       "quarterbacks": {
         "home": "Patrick Mahomes",
@@ -758,19 +758,19 @@
         "games_played": 14
       },
       "weather": {
-        "temp_f": 35.3,
-        "wind_mph": 4.4
+        "temp_f": null,
+        "wind_mph": null
       },
-      "weather_text": "35\u00b0F",
+      "weather_text": "",
       "dfs": {
         "home_core": null,
         "away_core": null,
         "home_change": null,
         "away_change": null
       },
-      "market_margin": -2.5,
+      "market_margin": -1.5,
       "market_total": 47.5,
-      "vs_market": 0.2,
+      "vs_market": -0.8,
       "flags": []
     },
     {
@@ -809,14 +809,14 @@
         "home_rest": 7.0,
         "away_rest": 7.0,
         "div_game": 0.0,
-        "is_dome": 0.0,
+        "is_dome": 1.0,
         "games_played": 14
       },
       "weather": {
         "temp_f": 68.0,
         "wind_mph": 0.0
       },
-      "weather_text": "68\u00b0F",
+      "weather_text": "Indoors",
       "dfs": {
         "home_core": null,
         "away_core": null,
@@ -824,7 +824,7 @@
         "away_change": null
       },
       "market_margin": -3.0,
-      "market_total": 55.5,
+      "market_total": 57.5,
       "vs_market": -1.2,
       "flags": []
     },
@@ -841,7 +841,7 @@
         "away_points": 21,
         "margin": 7.8,
         "total": 50.5,
-        "home_win_prob": 0.7088,
+        "home_win_prob": 0.7357,
         "model_win_prob": 0.7179,
         "sigma": 11.2,
         "margin_p25": 0.2,
@@ -878,9 +878,9 @@
         "home_change": null,
         "away_change": null
       },
-      "market_margin": 6.0,
+      "market_margin": 7.0,
       "market_total": 50.5,
-      "vs_market": 1.8,
+      "vs_market": 0.8,
       "flags": []
     }
   ],
